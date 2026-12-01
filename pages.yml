@@ -1,0 +1,37 @@
+# Configurazione di Pages CMS (https://pagescms.org): editor visuale per gli articoli
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: articoli-it
+    label: Articoli (italiano)
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+    fields:
+      - { name: title, label: Titolo, type: string, required: true }
+      - { name: date, label: Data, type: date }
+      - { name: description, label: Sommario (1-2 frasi), type: text }
+      - { name: tag, label: Etichetta (es. Pay Transparency), type: string }
+      - { name: image, label: Immagine di copertina, type: image }
+      - { name: translation, label: "Link alla versione inglese (es. /en/blog/titolo/)", type: string }
+      - { name: body, label: Testo, type: rich-text }
+
+  - name: articles-en
+    label: Articles (English)
+    type: collection
+    path: en/_posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date }
+      - { name: description, label: Summary (1-2 sentences), type: text }
+      - { name: tag, label: Tag, type: string }
+      - { name: image, label: Cover image, type: image }
+      - { name: translation, label: "Link to Italian version (e.g. /blog/titolo/)", type: string }
+      - { name: body, label: Text, type: rich-text }

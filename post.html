@@ -1,0 +1,39 @@
+---
+layout: base
+---
+{%- if page.lang == "en" -%}{%- assign blog = "/en/blog/" | relative_url -%}{%- assign home = "/en/" | relative_url -%}{%- else -%}{%- assign blog = "/blog/" | relative_url -%}{%- assign home = "/" | relative_url -%}{%- endif -%}
+<article class="article">
+  <div class="wrap narrow">
+    <a class="back" href="{{ blog }}">&larr; Insights</a>
+    {%- if page.tag %}<span class="post-meta">{{ page.tag }}</span>{% endif %}
+    <h1 class="article-title">{{ page.title }}</h1>
+    {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+    {%- if page.image %}<img class="article-img" src="{{ page.image | relative_url }}" alt="">{% endif %}
+    <div class="prose">
+      {{ content }}
+    </div>
+    <div class="article-cta">
+      {%- if page.lang == "en" %}
+      <b>Want to discuss your case?</b>
+      <p>Tell us where you stand. We will tell you honestly where we would start.</p>
+      <a class="btn" href="mailto:hello@ovoral.com">hello@ovoral.com</a>
+      {%- else %}
+      <b>Volete parlarne per il vostro caso?</b>
+      <p>Raccontateci la vostra situazione. Vi diremo con franchezza da dove partiremmo.</p>
+      <a class="btn" href="mailto:hello@ovoral.com">hello@ovoral.com</a>
+      {%- endif %}
+    </div>
+  </div>
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "inLanguage": "{{ page.lang }}",
+  "mainEntityOfPage": "{{ page.url | absolute_url }}",
+  "author": { "@type": "Organization", "name": "Ovoral", "url": "https://ovoral.com" },
+  "publisher": { "@type": "Organization", "name": "Ovoral", "logo": { "@type": "ImageObject", "url": "{{ '/assets/icon-512.png' | absolute_url }}" } }
+}
+</script>
