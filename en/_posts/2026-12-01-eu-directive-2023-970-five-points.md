@@ -2,6 +2,7 @@
 title: "EU Directive 2023/970: five points to know"
 description: "What the EU Pay Transparency Directive changes for employers, from hiring to gender pay gap reporting."
 tag: Pay Transparency
+date: 2026-12-01 08:00:00 +0100
 translation: /blog/direttiva-2023-970-cinque-punti/
 ---
 

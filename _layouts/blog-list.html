@@ -18,7 +18,7 @@ layout: base
       {%- for post in posts %}
       <a class="post-card" href="{{ post.url | relative_url }}">
         {%- if post.image %}<img class="post-img" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
-        <span class="post-meta">{% include date.html date=post.date lang=page.lang %}{% if post.tag %} &middot; {{ post.tag }}{% endif %}</span>
+        {%- if post.tag %}<span class="post-meta">{{ post.tag }}</span>{% endif %}
         <h2>{{ post.title }}</h2>
         <p>{{ post.description | default: post.excerpt | strip_html | truncate: 180 }}</p>
         <span class="read">{% if page.lang == "en" %}Read the article{% else %}Leggi l'articolo{% endif %} &rarr;</span>

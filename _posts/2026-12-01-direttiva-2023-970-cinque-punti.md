@@ -2,6 +2,7 @@
 title: "Direttiva UE 2023/970: cinque punti da conoscere"
 description: "Cosa cambia per le aziende con la Direttiva europea sulla trasparenza retributiva, dalla selezione del personale alla rendicontazione del divario."
 tag: Pay Transparency
+date: 2026-12-01 08:00:00 +0100
 translation: /en/blog/eu-directive-2023-970-five-points/
 ---
 

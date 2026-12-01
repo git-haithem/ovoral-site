@@ -5,7 +5,7 @@ layout: base
 <article class="article">
   <div class="wrap narrow">
     <a class="back" href="{{ blog }}">&larr; Insights</a>
-    <span class="post-meta">{% include date.html date=page.date lang=page.lang %}{% if page.tag %} &middot; {{ page.tag }}{% endif %}</span>
+    {%- if page.tag %}<span class="post-meta">{{ page.tag }}</span>{% endif %}
     <h1 class="article-title">{{ page.title }}</h1>
     {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     {%- if page.image %}<img class="article-img" src="{{ page.image | relative_url }}" alt="">{% endif %}
@@ -25,3 +25,15 @@ layout: base
     </div>
   </div>
 </article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "inLanguage": "{{ page.lang }}",
+  "mainEntityOfPage": "{{ page.url | absolute_url }}",
+  "author": { "@type": "Organization", "name": "Ovoral", "url": "https://ovoral.com" },
+  "publisher": { "@type": "Organization", "name": "Ovoral", "logo": { "@type": "ImageObject", "url": "{{ '/assets/icon-512.png' | absolute_url }}" } }
+}
+</script>
