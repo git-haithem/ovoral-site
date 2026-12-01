@@ -1,0 +1,7 @@
+{%- if include.lang == "en" -%}
+{{ include.date | date: "%-d %B %Y" }}
+{%- else -%}
+{%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
+{%- assign mi = include.date | date: "%-m" | minus: 1 -%}
+{{ include.date | date: "%-d" }} {{ mesi[mi] }} {{ include.date | date: "%Y" }}
+{%- endif -%}

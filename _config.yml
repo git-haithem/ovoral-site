@@ -1,0 +1,18 @@
+# Impostazioni del sito Ovoral (Jekyll, usato da GitHub Pages)
+title: Ovoral
+email: hello@ovoral.com
+url: "https://ovoral.com"
+permalink: /:categories/blog/:title/
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, lang: it }
+  - scope: { path: "en", type: posts }
+    values: { layout: post, lang: en }
+
+exclude:
+  - README.md
+  - .pages.yml
