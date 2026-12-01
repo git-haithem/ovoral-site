@@ -3,7 +3,8 @@ layout: base
 ---
 {%- if page.lang == "en" -%}{%- assign blog = "/en/blog/" | relative_url -%}{%- assign home = "/en/" | relative_url -%}{%- else -%}{%- assign blog = "/blog/" | relative_url -%}{%- assign home = "/" | relative_url -%}{%- endif -%}
 <article class="article">
-  <div class="wrap narrow">
+  <div class="wrap article-grid">
+  <div class="article-main">
     <a class="back" href="{{ blog }}">&larr; Insights</a>
     {%- if page.tag %}<span class="post-meta">{{ page.tag }}</span>{% endif %}
     <h1 class="article-title">{{ page.title }}</h1>
@@ -23,6 +24,23 @@ layout: base
       <a class="btn" href="mailto:hello@ovoral.com">hello@ovoral.com</a>
       {%- endif %}
     </div>
+  </div>
+  <aside class="article-aside">
+    <a class="sample-side" href="{{ '/en/sample-report/' | relative_url }}">
+      <span class="sample-side-img"><img src="{{ '/assets/img/sample-cover.webp' | relative_url }}" alt="" width="496" height="702" loading="lazy"></span>
+      {%- if page.lang == "en" %}
+      <span class="sample-side-tag">Free sample report</span>
+      <b>Gender Pay Gap Analysis</b>
+      <span class="sample-side-txt">All seven indicators, categories of workers and a remediation plan, on a fictional company of 240 employees.</span>
+      <span class="sample-side-btn">Get the sample <span aria-hidden="true">&rarr;</span></span>
+      {%- else %}
+      <span class="sample-side-tag">Esempio gratuito</span>
+      <b>Report sul divario retributivo</b>
+      <span class="sample-side-txt">I sette indicatori, l'analisi per categoria e il piano di rimedio, su un'azienda fittizia di 240 dipendenti. In inglese.</span>
+      <span class="sample-side-btn">Scarica l'esempio <span aria-hidden="true">&rarr;</span></span>
+      {%- endif %}
+    </a>
+  </aside>
   </div>
 </article>
 <script type="application/ld+json">
