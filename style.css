@@ -1,3 +1,4 @@
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/montserrat-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 :root {
   --blue: #1434CB;
   --blue-dark: #0C2391;
@@ -258,3 +259,43 @@ footer .social a { width: 38px; height: 38px; border-radius: 50%; border: 1px so
 footer .social a:hover { background: var(--gold-soft); border-color: var(--gold-soft); color: var(--ink); }
 footer .social svg { width: 17px; height: 17px; }
 @media (max-width: 640px) { footer .social { margin: 0; order: 2; } footer .wrap > span:last-child { order: 3; width: 100%; } }
+
+/* ===== Sample report landing ===== */
+.sr-hero { padding: 72px 0 104px; }
+.sr-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: start; }
+.sr-title { font-size: clamp(34px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -1.3px; font-weight: 300; margin: 20px 0 20px; }
+.sr-title strong { font-weight: 700; color: var(--blue); }
+.sr-list { list-style: none; margin: 30px 0 0; }
+.sr-list li { position: relative; padding: 12px 0 12px 30px; border-bottom: 1px solid var(--line); font-size: 15px; color: var(--grey); }
+.sr-list li::before { content: ""; position: absolute; left: 0; top: 19px; width: 14px; height: 8px; border-left: 2px solid var(--blue); border-bottom: 2px solid var(--blue); transform: rotate(-45deg); }
+.sr-list b { color: var(--ink); font-weight: 600; }
+.sr-previews { display: flex; gap: 16px; margin-top: 40px; }
+.sr-previews img { width: 31%; height: auto; border-radius: 6px; box-shadow: 0 18px 40px -22px rgba(14,15,20,.45); border: 1px solid var(--line); }
+.sr-previews img:nth-child(2) { transform: translateY(18px); }
+.sr-card { position: sticky; top: 100px; background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 36px 34px; box-shadow: 0 30px 60px -40px rgba(20,52,203,.45); }
+.sr-card h2 { font-size: 24px; font-weight: 600; letter-spacing: -.4px; }
+.sr-note { font-size: 14px; color: var(--grey); margin: 6px 0 22px; }
+.sr-card label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 14px; color: var(--ink); }
+.sr-card input:not([type=checkbox]), .sr-card select { display: block; width: 100%; margin-top: 6px; font: inherit; font-weight: 400; font-size: 15px; padding: 12px 14px; border: 1px solid #D5D7DF; border-radius: 10px; background: #fff; color: var(--ink); transition: border-color .15s, box-shadow .15s; }
+.sr-card input:focus, .sr-card select:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(20,52,203,.12); }
+.sr-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.sr-check { display: flex !important; gap: 10px; align-items: flex-start; font-weight: 400 !important; color: var(--grey) !important; line-height: 1.5; margin: 6px 0 20px !important; }
+.sr-check input { margin-top: 3px; accent-color: var(--blue); width: 16px; height: 16px; flex: none; }
+.sr-check a { color: var(--blue); text-decoration: underline; }
+.sr-btn { width: 100%; }
+.sr-btn:disabled { opacity: .6; cursor: wait; }
+.sr-hp { position: absolute; left: -9999px; }
+.sr-error { margin-top: 14px; font-size: 14px; color: #A3204F; }
+.sr-done { text-align: center; padding: 10px 0; }
+.sr-done p { color: var(--grey); margin: 10px 0 24px; }
+.sr-done a:not(.btn) { color: var(--blue); }
+.sr-tick { display: inline-flex; width: 58px; height: 58px; border-radius: 50%; background: var(--blue); color: #fff; align-items: center; justify-content: center; margin-bottom: 18px; }
+.sr-tick svg { width: 28px; height: 28px; }
+.sample-cta { background: var(--soft); border-radius: var(--radius); padding: 30px 34px; display: flex; gap: 24px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-top: 36px; }
+.band .sample-cta { background: rgba(255,255,255,.08); }
+.sample-cta b { font-size: 18px; font-weight: 600; display: block; margin-bottom: 4px; }
+.sample-cta span { color: #D6DCFF; font-size: 15px; }
+.sample-cta .btn { background: var(--white); color: var(--blue); border-color: var(--white); }
+.sample-cta .btn:hover { background: var(--gold-soft); border-color: var(--gold-soft); color: var(--ink); }
+@media (max-width: 980px) { .sr-grid { grid-template-columns: 1fr; gap: 48px; } .sr-card { position: static; } }
+@media (max-width: 560px) { .sr-row { grid-template-columns: 1fr; gap: 0; } .sr-card { padding: 28px 22px; } .sr-hero { padding: 48px 0 76px; } }
