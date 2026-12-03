@@ -38,7 +38,7 @@
         prep: 'Use the Directive as your reference: national laws can add to it, but cannot go below it.'
       },
       note: 'Country notes', disclaimer: 'For guidance only. This tool reflects the Directive and the national laws known at the date of the last review; it is not legal advice.',
-      ctaT: 'Want to know what your numbers will show?', ctaP: 'See a complete sample analysis, or tell us about your case.', cta1: 'Get the sample report', cta2: 'Contact us',
+      ctaT: 'Want to know what your numbers will show?', ctaP: 'See a complete sample analysis, or tell us about your case.', cta1: 'Get the sample report', cta2: 'Contact us', sa: 'How ready is your company? Take the 2-minute self-assessment',
       empty: 'Choose a country and enter your number of employees to see your results.',
       bad: 'Enter a number of employees between 1 and 1,000,000.', all: 'All', months: ['January','February','March','April','May','June','July','August','September','October','November','December']
     },
@@ -73,7 +73,7 @@
         prep: 'Usa la Direttiva come riferimento: le leggi nazionali possono aggiungere obblighi, ma non scendere sotto quel livello.'
       },
       note: 'Note sul paese', disclaimer: 'Solo a titolo orientativo. Lo strumento riflette la Direttiva e le leggi nazionali note alla data dell\'ultimo aggiornamento; non costituisce consulenza legale.',
-      ctaT: 'Vuoi sapere cosa mostreranno i tuoi numeri?', ctaP: 'Guarda un esempio completo di analisi, oppure raccontaci il tuo caso.', cta1: 'Scarica il report di esempio', cta2: 'Contattaci',
+      ctaT: 'Vuoi sapere cosa mostreranno i tuoi numeri?', ctaP: 'Guarda un esempio completo di analisi, oppure raccontaci il tuo caso.', cta1: 'Scarica il report di esempio', cta2: 'Contattaci', sa: 'Quanto è pronta la tua azienda? Fai il self-assessment in 2 minuti',
       empty: 'Scegli un paese e inserisci il numero di dipendenti per vedere i risultati.',
       bad: 'Inserisci un numero di dipendenti tra 1 e 1.000.000.', all: 'Tutti', months: ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']
     }
@@ -168,6 +168,7 @@
     html += '</ul></div><div><h3>' + T.actTitle + '</h3><ol class="ptc-act">';
     acts.forEach(function (a) { html += '<li>' + a + '</li>'; });
     html += '</ol></div></div>';
+    html += '<a class="psa-chk" href="' + BASE + (L === 'it' ? '' : 'en/') + 'pay-transparency-assessment/">' + T.sa + ' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>';
     html += '<div class="ptc-cta"><div><b>' + T.ctaT + '</b><span>' + T.ctaP + '</span></div><div class="ptc-cta-b"><a class="btn small" href="' + BASE + 'en/sample-report/">' + T.cta1 + '</a><a class="btn ghost small" href="mailto:hello@ovoral.com">' + T.cta2 + '</a></div></div>';
     html += '<p class="ptc-disc">' + T.disclaimer + ' ' + T.reviewed + ': ' + fmt(DATA.updated) + '.</p>';
     out.innerHTML = html;
