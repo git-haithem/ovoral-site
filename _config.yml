@@ -1,4 +1,5 @@
 # Impostazioni del sito Ovoral (Jekyll, usato da GitHub Pages)
+# Inglese = lingua principale (radice del sito), italiano sotto /it/
 title: Ovoral
 email: hello@ovoral.com
 url: "https://ovoral.com"
@@ -9,17 +10,43 @@ plugins:
   - jekyll-sitemap
 
 defaults:
+  # articoli in inglese: _posts  ->  /blog/titolo/
   - scope: { path: "", type: posts }
-    values: { layout: post, lang: it }
-  - scope: { path: "en", type: posts }
     values: { layout: post, lang: en }
+  # articoli in italiano: it/_posts  ->  /it/blog/titolo/
+  - scope: { path: "it", type: posts }
+    values: { layout: post, lang: it }
+  # pagine di reindirizzamento dai vecchi indirizzi: fuori dalla sitemap
+  - scope: { path: "en" }
+    values: { sitemap: false }
+  - scope: { path: "blog/benchmark-retributivi-p25-p50-p75" }
+    values: { sitemap: false }
+  - scope: { path: "blog/costo-del-lavoro-dipendente" }
+    values: { sitemap: false }
+  - scope: { path: "blog/direttiva-2023-970-cinque-punti" }
+    values: { sitemap: false }
+  - scope: { path: "blog/divario-retributivo-oltre-5-per-cento" }
+    values: { sitemap: false }
+  - scope: { path: "blog/fasce-retributive-come-costruirle" }
+    values: { sitemap: false }
+  - scope: { path: "blog/lti-retention-figure-chiave" }
+    values: { sitemap: false }
+  - scope: { path: "blog/mbo-obiettivi-che-funzionano" }
+    values: { sitemap: false }
+  - scope: { path: "blog/pesatura-posizioni-job-evaluation" }
+    values: { sitemap: false }
+  - scope: { path: "blog/piani-incentivazione-vendite-errori" }
+    values: { sitemap: false }
+  - scope: { path: "blog/sette-indicatori-gender-pay-gap" }
+    values: { sitemap: false }
+  - scope: { path: "blog/total-rewards-oltre-lo-stipendio" }
+    values: { sitemap: false }
 
 exclude:
   - README.md
   - .pages.yml
   - Gemfile
   - Gemfile.lock
-  # file doppioni finiti per errore nella cartella principale
   - "index (1).html"
   - "index (2).html"
   - "index (3).html"

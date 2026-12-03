@@ -1,7 +1,7 @@
 ---
 layout: base
 ---
-{%- if page.lang == "en" -%}{%- assign blog = "/en/blog/" | relative_url -%}{%- assign home = "/en/" | relative_url -%}{%- else -%}{%- assign blog = "/blog/" | relative_url -%}{%- assign home = "/" | relative_url -%}{%- endif -%}
+{%- if page.lang == "it" -%}{%- assign blog = "/it/blog/" | relative_url -%}{%- assign home = "/it/" | relative_url -%}{%- else -%}{%- assign blog = "/blog/" | relative_url -%}{%- assign home = "/" | relative_url -%}{%- endif -%}
 <article class="article">
   <div class="wrap article-grid">
   <div class="article-main">
@@ -26,7 +26,7 @@ layout: base
     </div>
   </div>
   <aside class="article-aside">
-    <a class="sample-side" href="{{ '/en/sample-report/' | relative_url }}">
+    <a class="sample-side" href="{{ '/sample-report/' | relative_url }}">
       <span class="sample-side-img"><img src="{{ '/assets/img/sample-cover.webp' | relative_url }}" alt="" width="496" height="702" loading="lazy"></span>
       {%- if page.lang == "en" %}
       <span class="sample-side-tag">Free sample report</span>

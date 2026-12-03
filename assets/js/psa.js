@@ -52,7 +52,7 @@
       mailB: function (s, l, a) { return 'Hi,\n\nI completed the Pay Transparency Self-Assessment on ovoral.com.\n\nScore: ' + s + '/100 (' + l + ')\n' + a + '\nI would like to book a consultation to understand where to start.\n\nCompany:\nNumber of employees:\nCountry:\n'; },
       chk: 'Check your deadlines with the Pay Transparency Checker',
       disc: 'Indicative self-assessment based on EU Directive 2023/970. It does not replace a legal or technical review. Your answers stay in your browser and are not stored.',
-      contact: 'mailto:hello@ovoral.com', sample: '../sample-report/', checker: '../pay-transparency-checker/'
+      contact: 'mailto:hello@ovoral.com', sample: '/sample-report/', checker: '/pay-transparency-checker/'
     },
     it: {
       start: 'Inizia il self-assessment', of: function (i, n) { return 'Domanda ' + i + ' di ' + n; },
@@ -98,7 +98,7 @@
       mailB: function (s, l, a) { return 'Buongiorno,\n\nho completato il self-assessment sulla pay transparency su ovoral.com.\n\nPunteggio: ' + s + '/100 (' + l + ')\n' + a + '\nVorrei fissare una consulenza per capire da dove partire.\n\nAzienda:\nNumero di dipendenti:\nPaese:\n'; },
       chk: 'Verifica le tue scadenze con il Pay Transparency Checker',
       disc: 'Self-assessment indicativo basato sulla Direttiva UE 2023/970. Non sostituisce una verifica legale o tecnica. Le risposte restano nel tuo browser e non vengono salvate.',
-      contact: 'mailto:hello@ovoral.com', sample: '../en/sample-report/', checker: '../pay-transparency-checker/'
+      contact: 'mailto:hello@ovoral.com', sample: '/sample-report/', checker: '/it/pay-transparency-checker/'
     }
   };
   var t = T[L];

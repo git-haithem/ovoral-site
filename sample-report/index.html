@@ -1,0 +1,97 @@
+---
+layout: "base"
+lang: "en"
+permalink: "/sample-report/"
+full_title: "Free sample: Gender Pay Gap Analysis report | Ovoral"
+description: "Download a sample Gender Pay Gap Analysis under EU Directive 2023/970: all seven indicators, analysis by category of workers and a six-month remediation plan."
+og_title: "Sample report: Gender Pay Gap Analysis under EU Directive 2023/970"
+og_description: "See what a complete pay gap analysis looks like: seven indicators, categories of workers, remediation plan."
+image: "/assets/img/sample-cover.webp"
+---
+<section class="sr-hero">
+    <div class="wrap sr-grid">
+      <div class="sr-copy">
+        <span class="eyebrow">Free sample report</span>
+        <h1 class="sr-title">See what a complete <strong>pay gap analysis</strong> looks like.</h1>
+        <p class="lead">A sample report prepared under EU Pay Transparency Directive 2023/970, built on a fictional company of 240 employees. Every figure calculated, every difference explained or corrected.</p>
+        <ul class="sr-list">
+          <li><i>1</i><b>All seven indicators</b>Mean and median, hourly and annual, as required by Article 9.</li>
+          <li><i>2</i><b>Categories of workers</b>The 5% threshold and the gap adjusted for objective factors.</li>
+          <li><i>3</i><b>The category at risk</b>What would trigger a joint pay assessment, and why.</li>
+          <li><i>4</i><b>Remediation plan</b>Six months, with cost and timeline.</li>
+        </ul>
+        <div class="sr-doc" aria-hidden="true">
+          <img src="/assets/img/sample-cover.webp" alt="" width="496" height="702">
+          <div class="sr-badge"><b>9 pages</b>PDF · English</div>
+        </div>
+      </div>
+
+      <div class="sr-card" id="get">
+        <div class="sr-card-head">
+          <span>Free download</span>
+          <h2>Get the sample report</h2>
+          <div class="sr-meta"><em>PDF</em><em>9 pages</em><em>Instant access</em></div>
+        </div>
+        <form id="sr-form" class="sr-body" action="https://formspree.io/f/meagyevo" method="POST" novalidate>
+          <div class="sr-row">
+            <label class="fl"><input name="first_name" placeholder=" " required autocomplete="given-name"><span>First name</span></label>
+            <label class="fl"><input name="last_name" placeholder=" " required autocomplete="family-name"><span>Last name</span></label>
+          </div>
+          <label class="fl"><input type="email" name="email" placeholder=" " required autocomplete="email"><span>Work email</span></label>
+          <div class="sr-row">
+            <label class="fl"><input name="company" placeholder=" " required autocomplete="organization"><span>Company</span></label>
+            <label class="fl"><input name="role" placeholder=" " autocomplete="organization-title"><span>Role</span></label>
+          </div>
+          <label class="fl"><input name="country" placeholder=" " autocomplete="country-name"><span>Country</span></label>
+          <fieldset class="sr-sizes">
+            <legend>Company size</legend>
+            <div class="chips">
+              <label><input type="radio" name="company_size" value="Under 100" required><span>Under 100</span></label>
+              <label><input type="radio" name="company_size" value="100-149"><span>100–149</span></label>
+              <label><input type="radio" name="company_size" value="150-249"><span>150–249</span></label>
+              <label><input type="radio" name="company_size" value="250-499"><span>250–499</span></label>
+              <label><input type="radio" name="company_size" value="500+"><span>500+</span></label>
+            </div>
+          </fieldset>
+          <input type="text" name="_gotcha" class="sr-hp" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="_subject" value="Sample report request (ovoral.com)">
+          <label class="sr-check"><input type="checkbox" name="privacy_consent" value="yes" required><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>I have read the <a href="/privacy/" target="_blank">privacy notice</a> and agree that Ovoral may contact me about this request.</span></label>
+          <button type="submit" class="btn sr-btn">Download the report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></button>
+          <p class="sr-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Your details are used only for this request and never shared.</p>
+          <p class="sr-error" role="alert" hidden></p>
+        </form>
+        <div class="sr-done" hidden>
+          <span class="sr-tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <h2>Your report is ready</h2>
+          <p>Thank you. The download should start automatically. If it does not, use the button below.</p>
+          <a class="btn sr-btn" href="/assets/downloads/Ovoral-Gender-Pay-Gap-Sample-Report.pdf" download>Download the PDF</a>
+          <p class="sr-note" style="margin-top:20px">Want to see this for your company? Write to <a href="mailto:hello@ovoral.com">hello@ovoral.com</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+<script>
+  (function () {
+    var form = document.getElementById('sr-form');
+    var done = document.querySelector('.sr-done'); var head = document.querySelector('.sr-card-head');
+    var err = form.querySelector('.sr-error');
+    var btn = form.querySelector('button');
+    var pdf = '/assets/downloads/Ovoral-Gender-Pay-Gap-Sample-Report.pdf';
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      err.hidden = true;
+      if (!form.checkValidity()) { form.reportValidity(); err.textContent = 'Please complete the required fields, choose a company size and accept the privacy notice.'; err.hidden = false; return; }
+      btn.disabled = true; btn.dataset.label = btn.innerHTML; btn.textContent = 'Sending...';
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) throw new Error();
+          form.hidden = true; head.hidden = true; done.hidden = false;
+          var a = document.createElement('a'); a.href = pdf; a.download = ''; document.body.appendChild(a); a.click(); a.remove();
+        })
+        .catch(function () {
+          err.textContent = 'Something went wrong. Please try again, or write to hello@ovoral.com and we will send you the report.';
+          err.hidden = false; btn.disabled = false; btn.innerHTML = btn.dataset.label;
+        });
+    });
+  })();
+</script>

@@ -1,0 +1,61 @@
+---
+layout: "base"
+lang: "it"
+permalink: "/it/pay-transparency-checker/"
+full_title: "Pay Transparency Checker: cosa significa la Direttiva UE per la tua azienda | Ovoral"
+description: "Scegli il paese e inserisci il numero di dipendenti: scopri quali obblighi della Direttiva UE sulla trasparenza retributiva si applicano, cosa fare e quando scade il primo termine."
+og_title: "Pay Transparency Checker | Ovoral"
+og_description: "Scegli il paese e inserisci il numero di dipendenti: scopri quali obblighi della Direttiva UE sulla trasparenza retributiva si applicano, cosa fare e quando scade il primo termine."
+translation: "/pay-transparency-checker/"
+scripts:
+  - /assets/js/ptc.js
+---
+<section class="ptc-hero">
+    <div class="wrap">
+      <div class="ptc-intro">
+        <span class="eyebrow">Pay Transparency Checker</span>
+        <h1 class="sr-title">Cosa significa la Direttiva <strong>per la tua azienda?</strong></h1>
+        <p class="lead">Scegli il paese e inserisci il numero di dipendenti. In pochi secondi vedi quali obblighi si applicano, cosa devi fare e quando scade la tua prima scadenza.</p>
+      </div>
+      <div id="ptc" class="ptc-card" data-lang="it" data-base="/">
+        <form class="ptc-form" novalidate>
+          <label class="ptc-f"><span>Paese</span>
+            <select id="ptc-country" required><option value="" disabled selected>Seleziona un paese</option></select>
+          </label>
+          <label class="ptc-f"><span>Numero di dipendenti</span>
+            <input id="ptc-emp" type="number" inputmode="numeric" min="1" max="1000000" placeholder="es. 180" required>
+          </label>
+          <button type="submit" class="btn ptc-go">Verifica <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="ptc-quick"><span>Scelta rapida:</span><button type="button" data-n="80">&lt; 100</button><button type="button" data-n="120">100–149</button><button type="button" data-n="200">150–249</button><button type="button" data-n="400">250+</button></div>
+        </form>
+        <p class="ptc-hint">Usa la media dei dipendenti. Dati dei paesi aggiornati al <span data-ptc-reviewed></span>.</p>
+      </div>
+      <div id="ptc-result" class="ptc-result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="soft ptc-why">
+    <div class="wrap ptc-why-grid">
+      <div>
+        <span class="eyebrow">Perché conta</span>
+        <h2>La Direttiva fissa il minimo. <strong>Il resto lo decide ogni paese.</strong></h2>
+        <p class="lead" style="margin-top:18px">Soglie, scadenze e sanzioni cambiano da uno Stato membro all'altro, e in molti casi sono ancora in via di definizione. Cosa si applica alla tua azienda dipende da dove operi e da quante persone impieghi.</p>
+      </div>
+      <div>
+        <p class="ptc-why-k">A seconda del paese e della dimensione, potresti dover:</p>
+        <ul class="ptc-may"><li><i>01</i>Indicare la retribuzione o la fascia negli annunci o prima del colloquio</li><li><i>02</i>Smettere di chiedere ai candidati le retribuzioni passate</li><li><i>03</i>Rispondere alle richieste di informazioni retributive dei dipendenti</li><li><i>04</i>Comunicare il divario retributivo di genere</li><li><i>05</i>Svolgere una valutazione congiunta se un divario raggiunge il 5% e non è giustificato</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:28px">
+        <span class="eyebrow">Paese per paese</span>
+        <h2>A che punto è <strong>ogni Stato membro</strong></h2>
+        <p>Seleziona un paese per vedere cosa si applica. Situazione al <span data-ptc-reviewed></span>.</p>
+      </div>
+      <div id="ptc-filters" class="ptc-filters"></div>
+      <div id="ptc-grid" class="ptc-cgrid"></div>
+    </div>
+  </section>

@@ -1,57 +1,93 @@
-{%- if page.lang == "en" -%}
-  {%- assign home = "/en/" | relative_url -%}
-  {%- assign blog = "/en/blog/" | relative_url -%}
-  {%- assign other_home = "/blog/" | relative_url -%}
+{%- if page.lang == "it" -%}
+  {%- assign home = "/it/" | relative_url -%}
+  {%- assign blog = "/it/blog/" | relative_url -%}
+  {%- assign other_home = "/" | relative_url -%}
 {%- else -%}
   {%- assign home = "/" | relative_url -%}
   {%- assign blog = "/blog/" | relative_url -%}
-  {%- assign other_home = "/en/blog/" | relative_url -%}
+  {%- assign other_home = "/it/" | relative_url -%}
 {%- endif -%}
 {%- if page.translation -%}{%- assign other = page.translation | relative_url -%}{%- else -%}{%- assign other = other_home -%}{%- endif -%}
+{%- assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 170 -%}
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'it' }}">
+<html lang="{{ page.lang | default: 'en' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} | Ovoral</title>
-  <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 }}">
+  <title>{% if page.full_title %}{{ page.full_title }}{% else %}{{ page.title }} | Ovoral{% endif %}</title>
+  <meta name="description" content="{{ desc }}">
+  {%- if page.robots %}
+  <meta name="robots" content="{{ page.robots }}">
+  {%- endif %}
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {%- if page.translation %}
-  <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
-  <link rel="alternate" hreflang="{% if page.lang == "en" %}it{% else %}en{% endif %}" href="{{ page.translation | absolute_url }}">
+  {%- if page.lang == "it" %}
+  <link rel="alternate" hreflang="en" href="{{ page.translation | absolute_url }}">
+  <link rel="alternate" hreflang="it" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ page.translation | absolute_url }}">
+  {%- else %}
+  <link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="it" href="{{ page.translation | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}">
+  {%- endif %}
   {%- endif %}
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{{ page.title }}">
-  <meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 }}">
+  <meta property="og:title" content="{{ page.og_title | default: page.full_title | default: page.title }}">
+  <meta property="og:description" content="{{ page.og_description | default: desc }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  {%- if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
+  {%- if page.image %}
+  <meta property="og:image" content="{{ page.image | absolute_url }}">
+  {%- endif %}
   <meta name="theme-color" content="#1434CB">
   <link rel="icon" href="{{ '/assets/favicon-48.png' | relative_url }}" type="image/png">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/montserrat-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
 </head>
 <body>
-<header id="top" class="scrolled">
+<header id="top"{% unless page.home %} class="scrolled"{% endunless %}>
   <div class="wrap nav">
-    <a href="{{ home }}" class="logo"><img src="{{ '/assets/logo-ovoral.png' | relative_url }}" alt="Ovoral" width="148" height="30"></a>
+    <a href="{{ home }}" class="logo" aria-label="Ovoral"><img src="{{ '/assets/logo-ovoral.png' | relative_url }}" alt="Ovoral" width="148" height="30"></a>
     <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
     <ul class="menu">
-    {%- if page.lang == "en" %}
-      <li><a href="{{ home }}#services">Services</a></li>
-      <li class="dd"><a href="{{ home }}#transparency" class="dd-t">Pay transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a><ul class="dd-m"><li><a href="{{ home }}#transparency"><b>The Directive</b><span>What changes for employers</span></a></li><li><a href="{{ home }}pay-transparency-checker/"><b>Pay Transparency Checker</b><span>What applies to your company</span></a></li><li><a href="{{ home }}pay-transparency-assessment/"><b>Self-assessment</b><span>How ready is your company</span></a></li><li><a href="{{ home }}sample-report/"><b>Sample report</b><span>A complete analysis, free</span></a></li></ul></li>
-      <li><a href="{{ home }}#approach">Approach</a></li>
-      <li><a href="{{ home }}#about">About</a></li>
-      <li><a href="{{ blog }}">Insights</a></li>
-      <li class="lang-li"><span class="lang"><a href="{{ other }}" lang="it">IT</a><a href="{{ page.url | relative_url }}" class="on" lang="en">EN</a></span></li>
-      <li><a href="{{ home }}#contact" class="btn small">Contact us</a></li>
-    {%- else %}
+    {%- if page.lang == "it" %}
       <li><a href="{{ home }}#servizi">Servizi</a></li>
-      <li class="dd"><a href="{{ home }}#trasparenza" class="dd-t">Trasparenza retributiva <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a><ul class="dd-m"><li><a href="{{ home }}#trasparenza"><b>La Direttiva</b><span>Cosa cambia per le aziende</span></a></li><li><a href="{{ home }}pay-transparency-checker/"><b>Pay Transparency Checker</b><span>Cosa si applica alla tua azienda</span></a></li><li><a href="{{ home }}pay-transparency-assessment/"><b>Self-assessment</b><span>Quanto è pronta la tua azienda</span></a></li><li><a href="{{ home }}en/sample-report/"><b>Report di esempio</b><span>Un'analisi completa, gratuita</span></a></li></ul></li>
-      <li><a href="{{ home }}#metodo">Metodo</a></li>
-      <li><a href="{{ home }}#chi-siamo">Chi siamo</a></li>
+      <li class="dd"><a href="{{ home }}#trasparenza" class="dd-t">Pay Transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-m dd-2">
+          <div class="dd-col"><span class="dd-h">EU Pay Transparency</span><ul>
+            <li><a href="{{ home }}#trasparenza"><b>La Direttiva</b><span>Cosa cambia per le aziende</span></a></li>
+            <li><a href="{{ home }}pay-transparency-checker/"><b>Pay Transparency Checker</b><span>Cosa si applica alla tua azienda</span></a></li>
+            <li><a href="{{ home }}pay-transparency-assessment/"><b>Self-assessment</b><span>Quanto è pronta la tua azienda</span></a></li>
+            <li><a href="{{ '/sample-report/' | relative_url }}"><b>Report di esempio</b><span>Un'analisi completa, gratuita</span></a></li>
+          </ul></div>
+          <div class="dd-col"><span class="dd-h">UK &amp; Cross-Border</span><ul>
+            <li><a href="{{ home }}uk-cross-border/"><b>Regno Unito e UE</b><span>Due sistemi, regole diverse</span></a></li>
+            <li><a href="{{ home }}uk-gender-pay-gap-checker/"><b>UK Gender Pay Gap Checker</b><span>Obblighi, date e Action Plan 2027</span></a></li>
+          </ul></div>
+        </div></li>
       <li><a href="{{ blog }}">Insights</a></li>
-      <li class="lang-li"><span class="lang"><a href="{{ page.url | relative_url }}" class="on" lang="it">IT</a><a href="{{ other }}" lang="en">EN</a></span></li>
+      <li><a href="{{ home }}#chi-siamo">Chi siamo</a></li>
+      <li class="lang-li"><span class="lang"><a href="{{ other }}" lang="en">EN</a><a href="{{ page.url | relative_url }}" class="on" lang="it">IT</a></span></li>
       <li><a href="{{ home }}#contatti" class="btn small">Contattaci</a></li>
+    {%- else %}
+      <li><a href="{{ home }}#services">Services</a></li>
+      <li class="dd"><a href="{{ home }}#transparency" class="dd-t">Pay Transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-m dd-2">
+          <div class="dd-col"><span class="dd-h">EU Pay Transparency</span><ul>
+            <li><a href="{{ home }}#transparency"><b>The Directive</b><span>What changes for employers</span></a></li>
+            <li><a href="{{ home }}pay-transparency-checker/"><b>Pay Transparency Checker</b><span>What applies to your company</span></a></li>
+            <li><a href="{{ home }}pay-transparency-assessment/"><b>Self-assessment</b><span>How ready is your company</span></a></li>
+            <li><a href="{{ home }}sample-report/"><b>Sample report</b><span>A complete analysis, free</span></a></li>
+          </ul></div>
+          <div class="dd-col"><span class="dd-h">UK &amp; Cross-Border</span><ul>
+            <li><a href="{{ home }}uk-cross-border/"><b>UK vs EU</b><span>Two regimes, different rules</span></a></li>
+            <li><a href="{{ home }}uk-gender-pay-gap-checker/"><b>UK Gender Pay Gap Checker</b><span>Duties, dates and the 2027 Action Plan</span></a></li>
+          </ul></div>
+        </div></li>
+      <li><a href="{{ blog }}">Insights</a></li>
+      <li><a href="{{ home }}#about">About</a></li>
+      <li class="lang-li"><span class="lang"><a href="{{ page.url | relative_url }}" class="on" lang="en">EN</a><a href="{{ other }}" lang="it">IT</a></span></li>
+      <li><a href="{{ home }}#contact" class="btn small">Contact us</a></li>
     {%- endif %}
     </ul>
   </div>
@@ -68,9 +104,12 @@
       <a href="https://www.linkedin.com/company/ovoral" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
       <a href="mailto:hello@ovoral.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6l9 7 9-7"/></svg></a>
     </span>
-    <span>&copy; <span id="y">2026</span> Ovoral. {% if page.lang == "en" %}All rights reserved.{% else %}Tutti i diritti riservati.{% endif %}</span>
+    <span>&copy; <span id="y">2026</span> Ovoral. {% if page.lang == "it" %}Tutti i diritti riservati.{% else %}All rights reserved.{% endif %} <a class="foot-link" href="{{ '/privacy/' | relative_url }}">Privacy</a></span>
   </div>
 </footer>
 <script src="{{ '/main.js' | relative_url }}"></script>
+{%- for s in page.scripts %}
+<script src="{{ s | relative_url }}"></script>
+{%- endfor %}
 </body>
 </html>
