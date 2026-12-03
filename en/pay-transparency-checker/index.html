@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pay Transparency Checker: what the EU Directive means for your company | Ovoral</title>
+  <meta name="description" content="Pick your country and enter your number of employees: see which EU Pay Transparency Directive obligations apply, what to do and when your first deadline is.">
+  <link rel="canonical" href="https://ovoral.com/en/pay-transparency-checker/">
+  <link rel="alternate" hreflang="it" href="https://ovoral.com/pay-transparency-checker/">
+  <link rel="alternate" hreflang="en" href="https://ovoral.com/en/pay-transparency-checker/">
+  <link rel="icon" href="../../assets/favicon-48.png" type="image/png">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pay Transparency Checker | Ovoral">
+  <meta property="og:description" content="Pick your country and enter your number of employees: see which EU Pay Transparency Directive obligations apply, what to do and when your first deadline is.">
+  <meta name="theme-color" content="#1434CB">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header id="top" class="scrolled">
+  <div class="wrap nav">
+    <a href="../" class="logo" aria-label="Ovoral home"><img src="../../assets/logo-ovoral.png" alt="Ovoral" width="148" height="30"></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    <ul class="menu">
+      <li><a href="../#services">Services</a></li>
+      <li class="dd"><a href="../#transparency" class="dd-t">Pay transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a><ul class="dd-m"><li><a href="../#transparency"><b>The Directive</b><span>What changes for employers</span></a></li><li><a href="../pay-transparency-checker/"><b>Pay Transparency Checker</b><span>What applies to your company</span></a></li><li><a href="../sample-report/"><b>Sample report</b><span>A complete analysis, free</span></a></li></ul></li>
+      <li><a href="../#approach">Approach</a></li>
+      <li><a href="../#about">About</a></li>
+      <li><a href="../blog/">Insights</a></li>
+      <li class="lang-li"><span class="lang"><a href="../../pay-transparency-checker/" lang="it">IT</a><a href="../" class="on" lang="en">EN</a></span></li>
+      <li><a href="../#contact" class="btn small">Contact us</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="ptc-hero">
+    <div class="wrap">
+      <div class="ptc-intro">
+        <span class="eyebrow">Pay Transparency Checker</span>
+        <h1 class="sr-title">What does the Directive <strong>mean for your company?</strong></h1>
+        <p class="lead">Pick your country and enter your number of employees. In a few seconds you will see which obligations apply, what you need to do and when your first deadline is.</p>
+      </div>
+      <div id="ptc" class="ptc-card" data-lang="en" data-base="../../">
+        <form class="ptc-form" novalidate>
+          <label class="ptc-f"><span>Country</span>
+            <select id="ptc-country" required><option value="" disabled selected>Select a country</option></select>
+          </label>
+          <label class="ptc-f"><span>Number of employees</span>
+            <input id="ptc-emp" type="number" inputmode="numeric" min="1" max="1000000" placeholder="e.g. 180" required>
+          </label>
+          <button type="submit" class="btn ptc-go">Check <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="ptc-quick"><span>Quick pick:</span><button type="button" data-n="80">&lt; 100</button><button type="button" data-n="120">100–149</button><button type="button" data-n="200">150–249</button><button type="button" data-n="400">250+</button></div>
+        </form>
+        <p class="ptc-hint">Use your average headcount. Country data last reviewed: <span data-ptc-reviewed></span>.</p>
+      </div>
+      <div id="ptc-result" class="ptc-result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="soft ptc-why">
+    <div class="wrap ptc-why-grid">
+      <div>
+        <span class="eyebrow">Why it matters</span>
+        <h2>The Directive sets the minimum. <strong>Each country decides the rest.</strong></h2>
+        <p class="lead" style="margin-top:18px">Thresholds, deadlines and penalties change from one member state to another, and many are still being defined. What applies to you depends on where you operate and how many people you employ.</p>
+      </div>
+      <div>
+        <p class="ptc-why-k">Depending on your country and size, you may need to:</p>
+        <ul class="ptc-may"><li><i>01</i>Show the pay range in job ads or before the interview</li><li><i>02</i>Stop asking candidates about their pay history</li><li><i>03</i>Answer employees' requests for pay information</li><li><i>04</i>Report your gender pay gap</li><li><i>05</i>Run a joint pay assessment if a gap reaches 5% and cannot be justified</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:28px">
+        <span class="eyebrow">Country by country</span>
+        <h2>Where each member state <strong>stands</strong></h2>
+        <p>Select a country to check what applies. Status as of <span data-ptc-reviewed></span>.</p>
+      </div>
+      <div id="ptc-filters" class="ptc-filters"></div>
+      <div id="ptc-grid" class="ptc-cgrid"></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span class="logo"><img src="../../assets/logo-ovoral-white.png" alt="Ovoral" width="118" height="24"></span>
+    <span class="social">
+      <a href="https://www.linkedin.com/company/ovoral" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+      <a href="mailto:hello@ovoral.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6l9 7 9-7"/></svg></a>
+    </span>
+    <span>&copy; <span id="y">2026</span> Ovoral. All rights reserved.</span>
+  </div>
+</footer>
+<script src="../../main.js"></script>
+<script src="../../assets/js/ptc.js"></script>
+</body>
+</html>

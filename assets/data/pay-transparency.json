@@ -1,0 +1,559 @@
+{
+ "updated": "2026-12-03",
+ "directive_reporting": [
+  {
+   "min": 250,
+   "freq": "annual",
+   "first": "2027-06-07"
+  },
+  {
+   "min": 150,
+   "freq": "3y",
+   "first": "2027-06-07"
+  },
+  {
+   "min": 100,
+   "freq": "3y",
+   "first": "2031-06-07"
+  }
+ ],
+ "countries": [
+  {
+   "code": "AT",
+   "name": {
+    "en": "Austria",
+    "it": "Austria"
+   },
+   "status": "partial",
+   "note": {
+    "en": "Only the City of Vienna has transposed the Directive, for its own employees. Private employers are waiting for federal law. Job ads already have to show minimum pay.",
+    "it": "Solo la Città di Vienna ha recepito la Direttiva, per i propri dipendenti. I datori privati attendono la legge federale. Gli annunci devono già indicare la retribuzione minima."
+   },
+   "expected": {
+    "en": "Federal law pending",
+    "it": "Legge federale in attesa"
+   }
+  },
+  {
+   "code": "BE",
+   "name": {
+    "en": "Belgium",
+    "it": "Belgio"
+   },
+   "status": "partial",
+   "note": {
+    "en": "Partial transposition for the public sector only. No federal law for private employers yet.",
+    "it": "Recepimento parziale solo per il settore pubblico. Nessuna legge federale per i datori privati."
+   },
+   "expected": {
+    "en": "Not yet announced",
+    "it": "Non ancora annunciata"
+   }
+  },
+  {
+   "code": "BG",
+   "name": {
+    "en": "Bulgaria",
+    "it": "Bulgaria"
+   },
+   "status": "bill",
+   "note": {
+    "en": "A revised draft law was submitted to the National Assembly in September 2026, targeting 1 January 2027.",
+    "it": "Un disegno di legge rivisto è stato presentato all'Assemblea nazionale a settembre 2026, con obiettivo 1° gennaio 2027."
+   },
+   "expected": {
+    "en": "Target 1 January 2027",
+    "it": "Obiettivo 1° gennaio 2027"
+   }
+  },
+  {
+   "code": "HR",
+   "name": {
+    "en": "Croatia",
+    "it": "Croazia"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Draft transposition published on 2 November 2026. Reporting proposed from 100 employees.",
+    "it": "Bozza di recepimento pubblicata il 2 novembre 2026. Rendicontazione proposta da 100 dipendenti."
+   },
+   "expected": {
+    "en": "Draft under consultation",
+    "it": "Bozza in consultazione"
+   }
+  },
+  {
+   "code": "CY",
+   "name": {
+    "en": "Cyprus",
+    "it": "Cipro"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Draft bill foresees entry into force on 1 January 2027, with first reporting in 2028.",
+    "it": "Il disegno di legge prevede l'entrata in vigore il 1° gennaio 2027 e la prima rendicontazione nel 2028."
+   },
+   "expected": {
+    "en": "Target 1 January 2027",
+    "it": "Obiettivo 1° gennaio 2027"
+   }
+  },
+  {
+   "code": "CZ",
+   "name": {
+    "en": "Czechia",
+    "it": "Repubblica Ceca"
+   },
+   "status": "bill",
+   "note": {
+    "en": "The ban on pay secrecy clauses already applies. The Labour Code amendment has passed first and second readings; adoption by end-2026 is uncertain.",
+    "it": "Il divieto di clausole di riservatezza retributiva è già in vigore. La modifica al Codice del lavoro ha superato prima e seconda lettura; l'approvazione entro fine 2026 è incerta."
+   },
+   "expected": {
+    "en": "Third reading pending",
+    "it": "In attesa della terza lettura"
+   }
+  },
+  {
+   "code": "DK",
+   "name": {
+    "en": "Denmark",
+    "it": "Danimarca"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Bill in progress. Reporting proposed from 100 employees.",
+    "it": "Disegno di legge in corso. Rendicontazione proposta da 100 dipendenti."
+   },
+   "expected": {
+    "en": "Bill in progress",
+    "it": "Disegno di legge in corso"
+   }
+  },
+  {
+   "code": "EE",
+   "name": {
+    "en": "Estonia",
+    "it": "Estonia"
+   },
+   "status": "partial",
+   "lawname": "Employment Contracts Act amendments",
+   "since": "2026-07-13",
+   "note": {
+    "en": "Recruitment rules apply since 13 July 2026: pay or pay range before the interview and no questions on pay history. Reporting and the other obligations are still to be transposed.",
+    "it": "Dal 13 luglio 2026 valgono le regole sulla selezione: retribuzione o fascia prima del colloquio e divieto di chiedere le retribuzioni precedenti. Rendicontazione e altri obblighi devono ancora essere recepiti."
+   },
+   "inforce": [
+    "range",
+    "history"
+   ],
+   "expected": {
+    "en": "Remaining obligations pending",
+    "it": "Altri obblighi in attesa"
+   }
+  },
+  {
+   "code": "FI",
+   "name": {
+    "en": "Finland",
+    "it": "Finlandia"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Parliament approved the law on 11 November 2026; presidential confirmation is pending. Target entry into force: 1 January 2027.",
+    "it": "Il Parlamento ha approvato la legge l'11 novembre 2026; manca la conferma presidenziale. Entrata in vigore prevista: 1° gennaio 2027."
+   },
+   "expected": {
+    "en": "Expected 1 January 2027",
+    "it": "Prevista 1° gennaio 2027"
+   }
+  },
+  {
+   "code": "FR",
+   "name": {
+    "en": "France",
+    "it": "Francia"
+   },
+   "status": "bill",
+   "note": {
+    "en": "A revised bill was presented in September 2026. It keeps the existing 50-employee threshold for reporting.",
+    "it": "Un disegno di legge rivisto è stato presentato a settembre 2026. Mantiene l'attuale soglia di 50 dipendenti per la rendicontazione."
+   },
+   "expected": {
+    "en": "Bill in Parliament",
+    "it": "Disegno di legge in Parlamento"
+   }
+  },
+  {
+   "code": "DE",
+   "name": {
+    "en": "Germany",
+    "it": "Germania"
+   },
+   "status": "notyet",
+   "note": {
+    "en": "A draft act has been prepared but not yet adopted. The existing Pay Transparency Act (Entgelttransparenzgesetz) remains in force.",
+    "it": "È stata preparata una bozza ma non ancora approvata. Resta in vigore l'attuale legge sulla trasparenza retributiva (Entgelttransparenzgesetz)."
+   },
+   "expected": {
+    "en": "Draft not yet adopted",
+    "it": "Bozza non ancora approvata"
+   }
+  },
+  {
+   "code": "GR",
+   "name": {
+    "en": "Greece",
+    "it": "Grecia"
+   },
+   "status": "inforce",
+   "lawname": "Law 5316/2026",
+   "since": "2026-11-01",
+   "note": {
+    "en": "In force since 6 July 2026; the main employer obligations apply from 1 November 2026.",
+    "it": "In vigore dal 6 luglio 2026; i principali obblighi per i datori di lavoro si applicano dal 1° novembre 2026."
+   },
+   "reporting": [
+    {
+     "min": 250,
+     "freq": "annual",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 150,
+     "freq": "3y",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 100,
+     "freq": "3y",
+     "first": "2031-06-07"
+    }
+   ]
+  },
+  {
+   "code": "HU",
+   "name": {
+    "en": "Hungary",
+    "it": "Ungheria"
+   },
+   "status": "notyet",
+   "note": {
+    "en": "No draft legislation published yet.",
+    "it": "Nessuna bozza pubblicata."
+   },
+   "expected": {
+    "en": "Not yet announced",
+    "it": "Non ancora annunciata"
+   }
+  },
+  {
+   "code": "IE",
+   "name": {
+    "en": "Ireland",
+    "it": "Irlanda"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Gender pay gap reporting already applies to employers with 50 or more employees under current law. The Directive bill is in progress.",
+    "it": "La rendicontazione del divario si applica già ai datori con almeno 50 dipendenti secondo la legge attuale. Il disegno di legge sulla Direttiva è in corso."
+   },
+   "expected": {
+    "en": "Bill in progress",
+    "it": "Disegno di legge in corso"
+   }
+  },
+  {
+   "code": "IT",
+   "name": {
+    "en": "Italy",
+    "it": "Italia"
+   },
+   "status": "inforce",
+   "lawname": "Legislative Decree 96/2026",
+   "since": "2026-06-07",
+   "note": {
+    "en": "In force since 7 June 2026. Initial pay or pay range and the applicable collective agreement must appear in the job advert itself.",
+    "it": "In vigore dal 7 giugno 2026. La retribuzione iniziale o la fascia e il contratto collettivo applicato vanno indicati nell'annuncio stesso."
+   },
+   "reporting": [
+    {
+     "min": 250,
+     "freq": "annual",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 150,
+     "freq": "3y",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 100,
+     "freq": "3y",
+     "first": "2031-06-07"
+    }
+   ]
+  },
+  {
+   "code": "LV",
+   "name": {
+    "en": "Latvia",
+    "it": "Lettonia"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Pay in job ads has been required since 2018. Bill in progress, reporting proposed from 100 employees.",
+    "it": "L'indicazione della retribuzione negli annunci è obbligatoria dal 2018. Disegno di legge in corso, rendicontazione proposta da 100 dipendenti."
+   },
+   "inforce": [
+    "range"
+   ],
+   "expected": {
+    "en": "Bill in progress",
+    "it": "Disegno di legge in corso"
+   }
+  },
+  {
+   "code": "LT",
+   "name": {
+    "en": "Lithuania",
+    "it": "Lituania"
+   },
+   "status": "inforce",
+   "lawname": "Labour Code amendments",
+   "since": "2026-06-07",
+   "note": {
+    "en": "In force since 7 June 2026, with most new duties from 1 January 2027. Reporting runs through Sodra, which calculates the gaps: first data for 150+ employers by 1 March 2028. Fines from €460 to €6,000.",
+    "it": "In vigore dal 7 giugno 2026, con gran parte dei nuovi obblighi dal 1° gennaio 2027. La rendicontazione passa da Sodra, che calcola i divari: primi dati per i datori con 150+ dipendenti entro il 1° marzo 2028. Sanzioni da 460 a 6.000 €."
+   },
+   "reporting": [
+    {
+     "min": 250,
+     "freq": "annual",
+     "first": "2028-03-01"
+    },
+    {
+     "min": 150,
+     "freq": "3y",
+     "first": "2028-03-01"
+    },
+    {
+     "min": 100,
+     "freq": "3y",
+     "first": "2031-03-01"
+    }
+   ]
+  },
+  {
+   "code": "LU",
+   "name": {
+    "en": "Luxembourg",
+    "it": "Lussemburgo"
+   },
+   "status": "notyet",
+   "note": {
+    "en": "No draft legislation published yet.",
+    "it": "Nessuna bozza pubblicata."
+   },
+   "expected": {
+    "en": "Not yet announced",
+    "it": "Non ancora annunciata"
+   }
+  },
+  {
+   "code": "MT",
+   "name": {
+    "en": "Malta",
+    "it": "Malta"
+   },
+   "status": "inforce",
+   "lawname": "Legal Notice 173 of 2026",
+   "since": "2026-06-05",
+   "note": {
+    "en": "In force since 5 June 2026. Pay must be disclosed to candidates before hiring is concluded.",
+    "it": "In vigore dal 5 giugno 2026. La retribuzione va comunicata ai candidati prima della conclusione dell'assunzione."
+   },
+   "reporting": [
+    {
+     "min": 250,
+     "freq": "annual",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 150,
+     "freq": "3y",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 100,
+     "freq": "3y",
+     "first": "2031-06-07"
+    }
+   ]
+  },
+  {
+   "code": "NL",
+   "name": {
+    "en": "Netherlands",
+    "it": "Paesi Bassi"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Bill in Parliament. The government has moved the target date from 1 January 2027 to 1 July 2027.",
+    "it": "Disegno di legge in Parlamento. Il governo ha spostato la data obiettivo dal 1° gennaio 2027 al 1° luglio 2027."
+   },
+   "expected": {
+    "en": "Target 1 July 2027",
+    "it": "Obiettivo 1° luglio 2027"
+   }
+  },
+  {
+   "code": "PL",
+   "name": {
+    "en": "Poland",
+    "it": "Polonia"
+   },
+   "status": "partial",
+   "lawname": "Labour Code amendment (recruitment)",
+   "since": "2025-12-24",
+   "note": {
+    "en": "Recruitment transparency applies since 24 December 2025: pay or range before hiring and no questions on pay history. Reporting is still to be transposed.",
+    "it": "La trasparenza in fase di selezione vale dal 24 dicembre 2025: retribuzione o fascia prima dell'assunzione e divieto di chiedere le retribuzioni precedenti. La rendicontazione deve ancora essere recepita."
+   },
+   "inforce": [
+    "range",
+    "history"
+   ],
+   "expected": {
+    "en": "Remaining obligations pending",
+    "it": "Altri obblighi in attesa"
+   }
+  },
+  {
+   "code": "PT",
+   "name": {
+    "en": "Portugal",
+    "it": "Portogallo"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Bill in progress. Reporting proposed from 50 employees.",
+    "it": "Disegno di legge in corso. Rendicontazione proposta da 50 dipendenti."
+   },
+   "expected": {
+    "en": "Bill in progress",
+    "it": "Disegno di legge in corso"
+   }
+  },
+  {
+   "code": "RO",
+   "name": {
+    "en": "Romania",
+    "it": "Romania"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Bill in progress.",
+    "it": "Disegno di legge in corso."
+   },
+   "expected": {
+    "en": "Bill in progress",
+    "it": "Disegno di legge in corso"
+   }
+  },
+  {
+   "code": "SK",
+   "name": {
+    "en": "Slovakia",
+    "it": "Slovacchia"
+   },
+   "status": "inforce",
+   "lawname": "Equal Pay Act",
+   "since": "2026-06-07",
+   "note": {
+    "en": "In force since 7 June 2026. Pay must be communicated before the interview (not necessarily in the advert). Fines up to €100,000.",
+    "it": "In vigore dal 7 giugno 2026. La retribuzione va comunicata prima del colloquio (non necessariamente nell'annuncio). Sanzioni fino a 100.000 €."
+   },
+   "reporting": [
+    {
+     "min": 250,
+     "freq": "annual",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 150,
+     "freq": "3y",
+     "first": "2027-06-07"
+    },
+    {
+     "min": 100,
+     "freq": "3y",
+     "first": "2031-06-07"
+    }
+   ]
+  },
+  {
+   "code": "SI",
+   "name": {
+    "en": "Slovenia",
+    "it": "Slovenia"
+   },
+   "status": "bill",
+   "note": {
+    "en": "Bill in progress.",
+    "it": "Disegno di legge in corso."
+   },
+   "expected": {
+    "en": "Bill in progress",
+    "it": "Disegno di legge in corso"
+   }
+  },
+  {
+   "code": "ES",
+   "name": {
+    "en": "Spain",
+    "it": "Spagna"
+   },
+   "status": "inforce",
+   "lawname": "Royal Decree-Law 39/2026",
+   "since": "2026-11-19",
+   "note": {
+    "en": "In force since 19 November 2026. Job ads must state initial pay and the collective agreement. Reporting starts at 50 employees. As a decree-law, it must be validated by Congress. For companies with 50 to 99 employees, unexplained differences must be justified from 25% instead of 5%.",
+    "it": "In vigore dal 19 novembre 2026. Gli annunci devono indicare retribuzione iniziale e contratto collettivo. La rendicontazione parte da 50 dipendenti. Essendo un decreto-legge, deve essere convalidato dal Congresso. Per le aziende tra 50 e 99 dipendenti, le differenze vanno giustificate a partire dal 25% invece che dal 5%."
+   },
+   "reporting": [
+    {
+     "min": 250,
+     "freq": "annual",
+     "first": "2027-06-08"
+    },
+    {
+     "min": 150,
+     "freq": "3y",
+     "first": "2027-06-08"
+    },
+    {
+     "min": 50,
+     "freq": "3y",
+     "first": "2031-06-08"
+    }
+   ]
+  },
+  {
+   "code": "SE",
+   "name": {
+    "en": "Sweden",
+    "it": "Svezia"
+   },
+   "status": "paused",
+   "note": {
+    "en": "Sweden has paused transposition and is seeking to renegotiate or postpone. Existing national equal pay rules apply.",
+    "it": "La Svezia ha sospeso il recepimento e chiede di rinegoziare o rinviare. Restano in vigore le regole nazionali sulla parità retributiva."
+   },
+   "expected": {
+    "en": "Paused",
+    "it": "Sospeso"
+   }
+  }
+ ]
+}
