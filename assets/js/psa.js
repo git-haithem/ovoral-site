@@ -11,7 +11,7 @@
     en: {
       start: 'Start the assessment', of: function (i, n) { return 'Question ' + i + ' of ' + n; },
       back: 'Back', restart: 'Start again',
-      opts: ['Yes', 'Partly', 'No / not sure'],
+      opts: [['Yes', 'Done and documented'], ['Partly', 'Work in progress'], ['No / not sure', 'Not yet, or I don\'t know']], keys: 'Tip: press 1, 2 or 3',
       areas: ['Roles and criteria', 'Hiring', 'Pay structure and data', 'Measuring the gap', 'Governance and employees'],
       q: [
         ['Have you grouped all roles into levels or job families, using clear and gender-neutral criteria?', 'This is the basis for deciding which roles count as work of equal value.'],
@@ -57,7 +57,7 @@
     it: {
       start: 'Inizia il self-assessment', of: function (i, n) { return 'Domanda ' + i + ' di ' + n; },
       back: 'Indietro', restart: 'Ricomincia',
-      opts: ['Sì', 'In parte', 'No / non so'],
+      opts: [['Sì', 'Fatto e documentato'], ['In parte', 'Ci stiamo lavorando'], ['No / non so', 'Non ancora, o non saprei']], keys: 'Suggerimento: premi 1, 2 o 3',
       areas: ['Ruoli e criteri', 'Selezione', 'Struttura retributiva e dati', 'Misura del divario', 'Governance e dipendenti'],
       q: [
         ['Avete raggruppato tutti i ruoli in livelli o famiglie professionali, con criteri chiari e neutri rispetto al genere?', 'È la base per stabilire quali ruoli svolgono un lavoro di pari valore.'],
@@ -105,6 +105,7 @@
   var N = t.q.length;
   var ans = [];
   var cur = 0;
+  var busy = false;
   var stage = root.querySelector('.psa-stage');
   var out = document.getElementById('psa-result');
 
@@ -113,28 +114,31 @@
 
   function renderQ(dir) {
     var q = t.q[cur];
-    var pct = Math.round(cur / N * 100);
-    var html = '<div class="psa-top"><span class="psa-count">' + t.of(cur + 1, N) + '</span><span class="psa-area">' + esc(t.areas[Math.floor(cur / 2)]) + '</span></div>' +
-      '<div class="psa-bar"><i style="width:' + pct + '%"></i></div>' +
+    var seg = '';
+    for (var s = 0; s < N; s++) seg += '<i class="' + (s < cur ? 'done' : s === cur ? 'cur' : '') + '"></i>';
+    var html = '<div class="psa-top"><span class="psa-count"><b>' + (cur + 1) + '</b>/' + N + '</span><span class="psa-area">' + esc(t.areas[Math.floor(cur / 2)]) + '</span></div>' +
+      '<div class="psa-seg" aria-label="' + esc(t.of(cur + 1, N)) + '">' + seg + '</div>' +
       '<div class="psa-q ' + (dir === -1 ? 'in-back' : 'in') + '"><h2>' + esc(q[0]) + '</h2><p>' + esc(q[1]) + '</p>' +
-      '<div class="psa-opts" role="group">';
+      '<div class="psa-opts" role="radiogroup">';
     for (var i = 0; i < 3; i++) {
-      var sel = ans[cur] === 2 - i ? ' sel' : '';
-      html += '<button type="button" class="psa-o' + sel + '" data-v="' + (2 - i) + '"><i>' + 'ABC'[i] + '</i>' + esc(t.opts[i]) + '</button>';
+      var v = 2 - i, on = ans[cur] === v;
+      html += '<button type="button" role="radio" aria-checked="' + on + '" class="psa-o' + (on ? ' sel' : '') + '" data-v="' + v + '"><span class="psa-r"></span><span class="psa-ot"><b>' + esc(t.opts[i][0]) + '</b><small>' + esc(t.opts[i][1]) + '</small></span><kbd>' + (i + 1) + '</kbd></button>';
     }
-    html += '</div></div><div class="psa-nav">' + (cur > 0 ? '<button type="button" class="psa-back">&larr; ' + t.back + '</button>' : '<span></span>') + '</div>';
+    html += '</div></div><div class="psa-nav">' + (cur > 0 ? '<button type="button" class="psa-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>' + t.back + '</button>' : '<span></span>') + '<span class="psa-keys">' + esc(t.keys) + '</span></div>';
     stage.innerHTML = html;
   }
 
   function pick(v) {
     ans[cur] = v;
     var b = stage.querySelector('.psa-o[data-v="' + v + '"]');
-    stage.querySelectorAll('.psa-o').forEach(function (x) { x.classList.remove('sel'); });
-    if (b) b.classList.add('sel');
+    stage.querySelectorAll('.psa-o').forEach(function (x) { x.classList.remove('sel'); x.setAttribute('aria-checked', 'false'); });
+    if (b) { b.classList.add('sel'); b.setAttribute('aria-checked', 'true'); }
+    busy = true;
     setTimeout(function () {
+      busy = false;
       if (cur < N - 1) { cur++; renderQ(1); }
       else { finish(); }
-    }, 260);
+    }, 280);
   }
 
   function finish() {
@@ -186,10 +190,17 @@
 
   root.addEventListener('click', function (e) {
     var o = e.target.closest('.psa-o');
-    if (o) { pick(parseInt(o.getAttribute('data-v'), 10)); return; }
+    if (o) { if (busy) return; pick(parseInt(o.getAttribute('data-v'), 10)); return; }
     if (e.target.closest('.psa-go')) { cur = 0; ans = []; renderQ(1); return; }
     if (e.target.closest('.psa-back')) { if (cur > 0) { cur--; renderQ(-1); } return; }
     if (e.target.closest('.psa-restart')) { root.classList.remove('psa-fin'); cur = 0; ans = []; out.innerHTML = ''; renderQ(1); root.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (busy || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (!stage.querySelector('.psa-o')) return;
+    var k = { '1': 2, '2': 1, '3': 0 }[e.key];
+    if (k !== undefined) { e.preventDefault(); pick(k); }
   });
 
   intro();
