@@ -4,6 +4,13 @@ description: "What P25, P50 and P75 mean in a salary benchmark, how to choose th
 tag: Benchmarking
 date: 2026-12-01 10:20:00 +0100
 translation: /it/blog/benchmark-retributivi-p25-p50-p75/
+rank: 1
+cluster: c4
+key_points:
+  - "P25, P50 and P75 show where 25%, 50% and 75% of the market pay sits."
+  - "Decide your positioning policy before looking at the data."
+  - "Compare roles by content and level, not by job title."
+  - "Pay transparency will make market pay more visible to candidates and employees."
 ---
 
 "Are we paying in line with the market?" is one of the most frequent questions in any pay discussion. The answer depends on three things that are often taken for granted: which market, which data and which role. Percentiles P25, P50 and P75 are the standard tool for answering it, but they need to be read carefully.
@@ -17,6 +24,16 @@ Sort all the salaries collected for a role from lowest to highest:
 - **P75** is the value below which 75% of salaries fall.
 
 The median is used instead of the mean because a few extreme values do not distort it. One company paying unusually can shift the mean, while the median stays stable.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Choosing a market position</caption>
+<thead><tr><th>Position</th><th>Meaning</th><th>When it makes sense</th></tr></thead>
+<tbody>
+<tr><td>P25 (lag)</td><td>Pay below most of the market</td><td>Strong non-pay offer, low turnover, entry roles with structured growth</td></tr>
+<tr class="hl"><td>P50 (match)</td><td>Pay at the market median</td><td>Default for most roles</td></tr>
+<tr><td>P75 (lead)</td><td>Pay above most of the market</td><td>Scarce, critical skills or roles hard to fill</td></tr>
+<tr><td>Mixed</td><td>Different positions by role family</td><td>When some families are critical and others are not</td></tr>
+</tbody></table></div></div>
 
 ## Positioning policy comes before the data
 

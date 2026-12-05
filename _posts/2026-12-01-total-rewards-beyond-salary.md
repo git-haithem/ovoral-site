@@ -4,6 +4,13 @@ description: "What total rewards means, which components it includes and how to 
 tag: Total Rewards
 date: 2026-12-01 09:40:00 +0100
 translation: /it/blog/total-rewards-oltre-lo-stipendio/
+rank: 5
+cluster: c4
+key_points:
+  - "Total rewards includes pay, benefits, wellbeing, development and recognition."
+  - "Employees often value benefits less than they cost: perceived value matters."
+  - "In some countries, well-designed benefits deliver more net value per euro spent."
+  - "Benefits are part of pay under the Directive and count in the gap analysis."
 ---
 
 Ask an employee what they earn and they will almost always quote their monthly take-home pay. Ask the company what it spends on them and you will get a much higher number. In between is everything the company provides that people often do not see, or do not value. Total rewards exists to give that whole a name and a strategy.
@@ -19,6 +26,17 @@ The most widely cited model, from WorldatWork, groups rewards into five areas:
 - **recognition**: how the organisation values people's contribution.
 
 There is no need to apply the model to the letter. Its use is as a reminder that people join and stay for a combination of reasons, and pay is only one of them.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>The components of total rewards</caption>
+<thead><tr><th>Component</th><th>Examples</th><th>Often undervalued by employees?</th></tr></thead>
+<tbody>
+<tr><td>Pay</td><td>Base, bonus, incentives, LTI</td><td>No</td></tr>
+<tr><td>Benefits</td><td>Pension, health cover, company car, meal vouchers</td><td><span class="pill warn">Yes</span></td></tr>
+<tr><td>Wellbeing</td><td>Flexible hours, remote work, leave</td><td><span class="pill warn">Sometimes</span></td></tr>
+<tr><td>Development</td><td>Training, career paths, mobility</td><td><span class="pill warn">Yes</span></td></tr>
+<tr><td>Recognition</td><td>Awards, visibility, feedback</td><td><span class="pill info">Depends on culture</span></td></tr>
+</tbody></table></div></div>
 
 ## The perceived value problem
 

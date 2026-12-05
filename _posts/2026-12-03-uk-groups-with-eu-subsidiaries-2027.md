@@ -3,6 +3,14 @@ title: "UK groups with EU subsidiaries: what changes in 2027"
 description: "Why a compliant UK gender pay gap report doesn't cover your EU entities, what the EU Pay Transparency Directive asks of them, and how to run one programme for both."
 tag: Cross-border
 date: 2026-12-03 08:00:00 +0100
+rank: 4
+cluster: c2
+translation: /it/blog/gruppi-uk-con-filiali-ue-2027/
+key_points:
+  - "A compliant UK gender pay gap report does not cover EU entities of the same group."
+  - "2027 brings mandatory UK action plans and the first EU pay gap reports in the same year."
+  - "The usual gaps: no common job evaluation, central hiring practices, two data cuts that never reconcile."
+  - "One dataset, one job architecture and one set of hiring rules serve both regimes."
 ---
 
 Many UK-headquartered groups have done gender pay gap reporting since 2018. The process is known, the data is extracted every spring and the numbers go online by 4 April. It is natural to assume that the EU entities of the same group are covered by the same work.
@@ -22,6 +30,17 @@ The two systems measure different things.
 The UK report is a **snapshot of each employer**: six company-level figures, with no breakdown by role. The EU report adds the indicator that matters most: the gap **within each category of workers doing work of equal value**. If one of those categories shows an unexplained gap of 5% or more that is not fixed within six months, a joint pay assessment with workers' representatives follows.
 
 So a UK entity with a modest headline gap tells you nothing about a French or Irish entity of the same group, and even less about the gap between two roles of equal value in that entity.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>What your UK report covers, and what EU entities still need</caption>
+<thead><tr><th>Requirement</th><th>Covered by UK report?</th><th>Needed in EU entities</th></tr></thead>
+<tbody>
+<tr><td>Company-level mean and median gap</td><td><span class="pill ok">Yes, for the UK employer</span></td><td>Recalculated for each EU employer, on national pay definitions</td></tr>
+<tr><td>Gap by category of equal-value work</td><td><span class="pill bad">No</span></td><td>Required, with the 5% threshold</td></tr>
+<tr><td>Job evaluation method</td><td><span class="pill bad">Not required</span></td><td>Needed to build categories</td></tr>
+<tr><td>Pay ranges in hiring</td><td><span class="pill bad">Not required</span></td><td>Required before interview</td></tr>
+<tr><td>Employee pay information requests</td><td><span class="pill bad">No</span></td><td>Answer within two months</td></tr>
+</tbody></table></div></div>
 
 ## Where groups get caught out
 

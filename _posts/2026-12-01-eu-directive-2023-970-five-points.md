@@ -4,9 +4,27 @@ description: "What the EU Pay Transparency Directive changes for employers, from
 tag: Pay Transparency
 date: 2026-12-01 08:00:00 +0100
 translation: /it/blog/direttiva-2023-970-cinque-punti/
+rank: 1
+cluster: c1
+key_points:
+  - "Pay transparency starts before hiring: candidates get the pay range before the interview."
+  - "Pay criteria and progression rules must be accessible to employees."
+  - "Every employee can ask for their pay level and the category average by sex."
+  - "Companies with 100+ employees report the gender pay gap; a 5% unexplained gap in a category can trigger a joint pay assessment."
 ---
 
 The EU Pay Transparency Directive 2023/970 is about more than calculating one indicator. It covers the whole pay cycle: how pay is set, how it is communicated and how it is justified.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>The five obligations at a glance</caption>
+<thead><tr><th>Obligation</th><th>Who it applies to</th><th>What it changes</th></tr></thead>
+<tbody>
+<tr><td>Pay range before the interview</td><td>All employers</td><td>No more "competitive salary" and no pay history questions</td></tr>
+<tr><td>Accessible pay criteria</td><td>All employers (progression: member states may exempt under 50)</td><td>Pay rules must be written and visible</td></tr>
+<tr><td>Right to information</td><td>All employers</td><td>Answers within two months</td></tr>
+<tr><td>Gender pay gap reporting</td><td>100+ employees, phased to 2031</td><td>Seven indicators, first reports from June 2027</td></tr>
+<tr class="hl"><td>Joint pay assessment</td><td>Reporting employers</td><td>Mandatory if a category gap of 5%+ is unjustified and not fixed in six months</td></tr>
+</tbody></table></div><p class="tbl-note">National transposition laws set the exact dates and details.</p></div>
 
 ## 1. Transparency starts at hiring
 

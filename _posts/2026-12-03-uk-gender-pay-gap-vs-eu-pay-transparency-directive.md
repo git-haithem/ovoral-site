@@ -3,6 +3,14 @@ title: "UK gender pay gap reporting vs the EU Pay Transparency Directive: what's
 description: "Six measures against seven indicators, a company snapshot against a role-by-role audit. A clear comparison of UK gender pay gap reporting and EU Directive 2023/970 for HR and Reward teams."
 tag: UK & EU
 date: 2026-12-03 09:00:00 +0100
+rank: 1
+cluster: c2
+translation: /it/blog/gender-pay-gap-uk-vs-direttiva-ue/
+key_points:
+  - "The UK asks employers to describe their gap; the EU asks them to explain it role by role and fix what they can't justify."
+  - "UK reporting starts at 250 employees per employer; EU reporting starts at 100, phased in to 2031."
+  - "Only the EU measures the gap within categories of workers doing work of equal value."
+  - "EU hiring rules (pay ranges, no pay history questions) have no national equivalent in the UK."
 ---
 
 On paper, the UK and the EU are chasing the same goal: closing the gap between what men and women are paid. In practice, the two systems ask employers for very different things. The UK asks you to **describe** your gap. The EU asks you to **explain it, role by role, and fix what you can't justify**.
@@ -56,13 +64,17 @@ In the EU, national laws are still arriving one country at a time. Our [Pay Tran
 
 ## The short version
 
-| | United Kingdom | European Union |
-|---|---|---|
-| Threshold | 250+ per employer | 100+ (phased to 2031) |
-| Measures | 6, company level | 7, including gaps by category of equal-value work |
-| Gap above threshold | Action plan from 2027 | Joint pay assessment above 5% if not fixed |
-| Pay ranges for candidates | Not required | Required before interview |
-| Pay history questions | Allowed | Banned |
+<div class="tbl"><div class="tbl-s"><table>
+<caption>UK vs EU at a glance</caption>
+<thead><tr><th></th><th>United Kingdom</th><th class="hl">European Union</th></tr></thead>
+<tbody>
+<tr><td>Threshold</td><td>250+ per employer</td><td class="hl">100+ (phased to 2031)</td></tr>
+<tr><td>Measures</td><td>6, company level</td><td class="hl">7, including gaps by category of equal-value work</td></tr>
+<tr><td>Gap above threshold</td><td>Action plan from 2027</td><td class="hl">Joint pay assessment above 5% if not fixed</td></tr>
+<tr><td>Pay ranges for candidates</td><td><span class="pill warn">Not required</span></td><td class="hl"><span class="pill ok">Required before interview</span></td></tr>
+<tr><td>Pay history questions</td><td><span class="pill warn">Allowed</span></td><td class="hl"><span class="pill bad">Banned</span></td></tr>
+<tr><td>Employee right to pay data</td><td>No general right</td><td class="hl">Own pay plus category average by sex, within two months</td></tr>
+</tbody></table></div></div>
 
 If you employ people in both, a compliant UK report is a good starting point, not the finish line. Our [UK & Cross-Border page]({{ '/uk-cross-border/' | relative_url }}) explains how to handle both with one dataset, and the [UK Gender Pay Gap Checker]({{ '/uk-gender-pay-gap-checker/' | relative_url }}) gives you your own dates in thirty seconds.
 

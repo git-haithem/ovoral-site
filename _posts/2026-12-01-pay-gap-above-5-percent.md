@@ -4,6 +4,13 @@ description: "When a gender pay gap reaches 5%, the EU Pay Transparency Directiv
 tag: Pay Transparency
 date: 2026-12-01 10:50:00 +0100
 translation: /it/blog/divario-retributivo-oltre-5-per-cento/
+rank: 5
+cluster: c1
+key_points:
+  - "The 5% threshold applies to each category of workers, not to the company-wide gap."
+  - "A joint pay assessment needs three conditions: 5%+ gap, no objective justification, no fix within six months."
+  - "A high company gap can be fine; a 0% company gap can hide category gaps."
+  - "Use the six months after reporting to explain or correct."
 ---
 
 The 5% threshold is the most talked-about part of EU Directive 2023/970, and the most misunderstood. Many read it as "if our gender pay gap is above 5%, we have a problem". That is not how it works, and understanding the difference changes how you prepare.
@@ -17,6 +24,16 @@ Article 10 requires a joint pay assessment when three conditions are met togethe
 3. the gap has not been remedied within six months of reporting.
 
 The first point is the key one: the threshold is measured category by category, not across the company as a whole.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Company gap vs category gap: when a joint assessment is required</caption>
+<thead><tr><th>Situation</th><th>Company gap</th><th>Worst category gap</th><th>Joint assessment?</th></tr></thead>
+<tbody>
+<tr><td>Women concentrated in lower-paid roles, equal pay within roles</td><td>15%</td><td>2%</td><td><span class="pill ok">No</span></td></tr>
+<tr><td>Balanced company, one category with unexplained gap, fixed in 4 months</td><td>0.5%</td><td>7%</td><td><span class="pill ok">No</span></td></tr>
+<tr class="hl"><td>Same as above, not fixed within six months</td><td>0.5%</td><td>7%</td><td><span class="pill bad">Yes</span></td></tr>
+<tr><td>Category gap of 6%, fully explained by documented shift allowance</td><td>4%</td><td>6%</td><td><span class="pill ok">No</span></td></tr>
+</tbody></table></div><p class="tbl-note">Illustrative situations.</p></div>
 
 ## A company with a 15% gap can be fine. One with 0% may not be
 

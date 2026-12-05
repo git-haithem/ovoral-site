@@ -4,6 +4,13 @@ description: "From gross salary to total employer cost: social charges, mandator
 tag: Labour Cost
 date: 2026-12-01 10:10:00 +0100
 translation: /it/blog/costo-del-lavoro-dipendente/
+rank: 2
+cluster: c4
+key_points:
+  - "Gross salary is only part of what an employee costs the company."
+  - "In Italy, total employer cost for a typical employee rarely falls below 1.3 times gross annual salary."
+  - "The cost of an hour actually worked is higher still, once holidays and absences are counted."
+  - "Compare people and countries on total cost, not on gross pay."
 ---
 
 When a pay rise or a new hire is discussed, the number on the table is almost always gross annual salary. But gross salary is only part of what the company spends, and depending on country, collective agreement and how work is organised, the gap between the two can vary a great deal. Knowing the real cost of each person is the basis for deciding pay rises, incentives and headcount with the right numbers.
@@ -17,6 +24,17 @@ On top of gross pay, employers typically bear:
 - **Insurance and levies** linked to the risk of the activity, negligible for office roles and significant in production or construction.
 
 In Italy, for a typical employee, total employer cost rarely falls below 1.3 times gross annual salary. Elsewhere the ratio can be lower or higher, which is why cross-border pay comparisons should always be made on total cost, not on gross pay.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>From gross salary to total employer cost: an Italian example</caption>
+<thead><tr><th>Item</th><th class="n">Approx. % of gross</th><th class="n">On €35,000</th></tr></thead>
+<tbody>
+<tr><td>Gross annual salary</td><td class="n">100%</td><td class="n">€35,000</td></tr>
+<tr><td>Employer social security contributions</td><td class="n">about 30%</td><td class="n">€10,500</td></tr>
+<tr><td>TFR severance accrual (pay ÷ 13.5)</td><td class="n">about 7.4%</td><td class="n">€2,590</td></tr>
+<tr><td>Workplace accident insurance (office role)</td><td class="n">under 1%</td><td class="n">€200</td></tr>
+<tr class="hl"><td>Total employer cost</td><td class="n">about 138%</td><td class="n">€48,290</td></tr>
+</tbody></table></div><p class="tbl-note">Indicative figures for a white-collar employee in a private company. Contribution rates vary by sector, company size, collective agreement and incentives.</p></div>
 
 ## The cost almost nobody calculates: the hour actually worked
 

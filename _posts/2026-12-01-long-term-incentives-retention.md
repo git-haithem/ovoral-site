@@ -4,6 +4,13 @@ description: "LTI plans, phantom shares, performance shares and retention bonuse
 tag: Executive Incentives
 date: 2026-12-01 09:30:00 +0100
 translation: /it/blog/lti-retention-figure-chiave/
+rank: 4
+cluster: c5
+key_points:
+  - "Long-term incentives tie part of the reward to value created over several years."
+  - "Private companies can use phantom shares or cash LTI without diluting ownership."
+  - "Vesting, leaver rules, malus and clawback decide whether the plan really retains people."
+  - "LTIs are pay: they count in pay transparency analysis too."
 ---
 
 Losing a key person costs far more than their salary: client relationships, process knowledge and months of productivity go with them. Long-term incentives, or LTIs, tie part of the reward to value created over time and make leaving more expensive. They are not reserved for large listed companies.
@@ -15,6 +22,17 @@ Losing a key person costs far more than their salary: client relationships, proc
 - **Phantom shares**: they replicate the value of shares without actually granting them. At maturity, the holder receives cash equal to the value, or the increase in value, of the virtual shares.
 - **Cash LTI**: a cash award tied to multi-year targets, for example cumulative EBITDA over three years.
 - **Retention bonus**: an amount paid to people who stay until a given date, usually at specific moments such as an acquisition or a reorganisation.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Long-term incentive instruments compared</caption>
+<thead><tr><th>Instrument</th><th>What the holder receives</th><th>Dilution</th><th>Suits private companies</th></tr></thead>
+<tbody>
+<tr><td>Stock options</td><td>Right to buy shares at a set price</td><td>Yes</td><td><span class="pill warn">With care</span></td></tr>
+<tr><td>Restricted / performance shares</td><td>Shares at the end of the period, possibly subject to targets</td><td>Yes</td><td><span class="pill warn">With care</span></td></tr>
+<tr class="hl"><td>Phantom shares</td><td>Cash equal to the value or growth of virtual shares</td><td>No</td><td><span class="pill ok">Yes</span></td></tr>
+<tr><td>Cash LTI</td><td>Cash tied to multi-year targets</td><td>No</td><td><span class="pill ok">Yes</span></td></tr>
+<tr><td>Retention bonus</td><td>Cash for staying until a date</td><td>No</td><td><span class="pill ok">Yes, for specific moments</span></td></tr>
+</tbody></table></div><p class="tbl-note">Tax and legal treatment varies by country and must be checked before launch.</p></div>
 
 ## For private companies
 

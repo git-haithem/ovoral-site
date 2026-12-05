@@ -4,6 +4,13 @@ description: "The seven gender pay gap indicators required by the EU Pay Transpa
 tag: Pay Transparency
 date: 2026-12-01 11:00:00 +0100
 translation: /it/blog/sette-indicatori-gender-pay-gap/
+rank: 4
+cluster: c1
+key_points:
+  - "There are seven indicators, not one: the value lies in reading them together."
+  - "Mean and median gaps tell different stories about how pay is distributed."
+  - "The share of women and men receiving variable pay often reveals more than the amount."
+  - "The seventh indicator, the gap by category of workers, is the one that can trigger a joint pay assessment."
 ---
 
 Most companies approaching the reporting required by Article 9 of the EU Pay Transparency Directive expect to calculate one number: the gender pay gap. There are in fact seven indicators, each looking at the gap from a different angle. The value lies in reading them together. Comparing one with another is what tells you whether there is a problem, and where it sits.
@@ -17,6 +24,19 @@ Most companies approaching the reporting required by Article 9 of the EU Pay Tra
 5. The proportion of female and male workers receiving complementary or variable components.
 6. The proportion of female and male workers in each pay quartile.
 7. The gender pay gap by category of workers, broken down by ordinary basic pay and complementary or variable components.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>The seven indicators of Article 9</caption>
+<thead><tr><th class="n"></th><th>Indicator</th><th>What it reveals</th></tr></thead>
+<tbody>
+<tr><td class="n">a</td><td>Mean gender pay gap</td><td>Overall difference, sensitive to high earners</td></tr>
+<tr><td class="n">b</td><td>Mean gap in complementary or variable components</td><td>Differences in bonuses and extras</td></tr>
+<tr><td class="n">c</td><td>Median gender pay gap</td><td>Difference for the typical employee</td></tr>
+<tr><td class="n">d</td><td>Median gap in complementary or variable components</td><td>Typical bonus difference</td></tr>
+<tr><td class="n">e</td><td>Share of women and men receiving variable pay</td><td>Unequal access to bonuses</td></tr>
+<tr><td class="n">f</td><td>Share of women and men in each pay quartile</td><td>Where women and men sit in the pay distribution</td></tr>
+<tr class="hl"><td class="n">g</td><td>Gap by category of workers, split into basic and variable pay</td><td>Whether equal value is paid equally: the basis for the 5% threshold</td></tr>
+</tbody></table></div></div>
 
 ## Mean and median tell different stories
 

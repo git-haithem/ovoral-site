@@ -4,6 +4,13 @@ description: "Job evaluation is the foundation of job architecture and pay trans
 tag: Job Architecture
 date: 2026-12-01 10:40:00 +0100
 translation: /it/blog/pesatura-posizioni-job-evaluation/
+rank: 2
+cluster: c3
+key_points:
+  - "Job evaluation values the role, never the person in it."
+  - "Point-factor methods are the most widely used because they are structured and explainable."
+  - "Directive 2023/970 requires gender-neutral criteria: skills, effort, responsibility, working conditions."
+  - "Collective agreement grades are a starting point, not a job evaluation."
 ---
 
 Every pay decision assumes an answer to a simple question: how much is this role worth compared with the others? Job evaluation is the structured way to answer it. Without it, pay ends up reflecting the history of individual negotiations more than the value of the work.
@@ -11,6 +18,16 @@ Every pay decision assumes an answer to a simple question: how much is this role
 ## Evaluate the role, not the person
 
 Everything else follows from this rule. Job evaluation assesses the content of the position: what it requires, what it is accountable for, the conditions it is performed in. The skill, tenure and performance of the person in the role come later, when positioning them within the salary band. Mixing the two is the most common mistake, and it inflates the weight of roles held by well-regarded people.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Job evaluation methods compared</caption>
+<thead><tr><th>Method</th><th>How it works</th><th>Strength</th><th>Limit</th></tr></thead>
+<tbody>
+<tr><td>Ranking</td><td>Roles ordered from most to least valuable</td><td>Fast for small organisations</td><td>No measure of how much more one role is worth</td></tr>
+<tr><td>Classification</td><td>Roles matched to predefined grade descriptions</td><td>Simple to communicate</td><td>Broad grades hide real differences</td></tr>
+<tr class="hl"><td>Point-factor</td><td>Roles scored on weighted factors</td><td>Objective, comparable, defensible</td><td>Needs a documented method and calibration</td></tr>
+<tr><td>Market pricing</td><td>Roles valued by external pay data</td><td>Reflects the market</td><td>Can reproduce market biases; not a test of equal value</td></tr>
+</tbody></table></div></div>
 
 ## Methods: why most organisations use point-factor systems
 
