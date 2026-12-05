@@ -140,7 +140,7 @@
       function v(p) { if (p < 50) return 0; if (p >= 75) return 100; return 25 + (p - 50) / 25 * 75; }
       bind(root, function () {
         var g = get(root, 'g'), pr = get(root, 'pr'), p = get(root, 'p'), pct = v(p), val = g * pct / 100 * (1 + pr / 100);
-        root.querySelector('[data-o="pv"]').textContent = nf.format(p) + '°';
+        root.querySelector('[data-o="pv"]').textContent = IT ? nf.format(p) + '°' : (function (n) { var s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); })(Math.round(p));
         root.querySelector('[data-o="v"]').textContent = eur(val);
         root.querySelector('[data-o="t"]').textContent = (IT ? 'Matura il ' : 'Vesting: ') + nf.format(pct) + (IT ? '% delle azioni assegnate. ' : '% of the shares granted. ') + (pct === 0 ? (IT ? 'Sotto la mediana: l\'assegnazione decade.' : 'Below median: the award lapses.') : (IT ? 'Rispetto al valore di assegnazione: ' : 'Against grant value: ') + (val >= g ? '+' : '') + nf.format((val / g - 1) * 100) + '%.');
         var X = function (q) { return 20 + q / 100 * 270; }, Y = function (q) { return 135 - q / 100 * 120; };
