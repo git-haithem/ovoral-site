@@ -11,6 +11,7 @@ key_points:
   - "I criteri devono essere oggettivi e neutri rispetto al genere."
   - "Gli Stati membri possono esentare i datori di lavoro con meno di 50 dipendenti dalla parte sulla progressione."
   - "Una policy breve e chiara funziona meglio di una lunga che nessuno sa applicare."
+meta_description: "Criteri di retribuzione e progressione (art. 6 Direttiva UE 2023/970): cosa rendere accessibile, come scriverli ed esempi."
 ---
 
 L'articolo più sottovalutato della Direttiva è il 6. Non chiede numeri. Chiede ai datori di lavoro di spiegare **come si decide la retribuzione**. Per molte aziende è più difficile di qualsiasi calcolo, perché le regole non sono mai state scritte.

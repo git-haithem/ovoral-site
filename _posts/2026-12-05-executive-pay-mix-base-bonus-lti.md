@@ -12,6 +12,7 @@ key_points:
   - "Total direct compensation (base + STI + LTI) is the figure to benchmark, not base salary alone."
   - "The higher the role, the larger the variable share and the larger the long-term part within it."
   - "Always check the maximum: a package that looks fair at target can pay out far more at maximum."
+meta_description: "Executive pay structure: base salary, annual bonus, LTI and the right pay mix by level, with a calculator for target and maximum pay."
 ---
 
 Most executive pay discussions start with the base salary and stop there. That is a mistake. At senior levels base salary is often less than half of the package, and two executives with the same base can have very different pay once the bonus and long-term incentive are counted.

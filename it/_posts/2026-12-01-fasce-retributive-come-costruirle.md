@@ -11,6 +11,7 @@ key_points:
   - "L'ampiezza cresce con il livello: più stretta per i ruoli d'ingresso, più larga per quelli senior."
   - "Un po' di sovrapposizione tra livelli è normale; troppa rende inutili le promozioni."
   - "Le fasce funzionano solo con regole chiare per chi ne resta fuori."
+meta_description: "Come costruire fasce retributive solide: punto medio, ampiezza, sovrapposizione tra livelli e compa-ratio."
 ---
 
 Le fasce retributive sono il punto in cui la job architecture diventa concreta. Dicono quanto può guadagnare una persona in un certo livello, dal minimo al massimo, e permettono di prendere decisioni coerenti su assunzioni, aumenti e promozioni. Con la Direttiva UE 2023/970, che chiede di comunicare ai candidati la retribuzione iniziale o la fascia prevista, diventano anche un obbligo di fatto.

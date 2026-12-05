@@ -11,6 +11,7 @@ key_points:
   - "Complementary and variable components must be included and some are reported separately."
   - "Benefits in kind need a value, and the method must be the same for everyone."
   - "Agree one definition of pay and use it for reporting, employee requests and pay equity checks."
+meta_description: "What counts as pay under EU Directive 2023/970: base salary, bonuses, allowances, overtime, benefits in kind and pensions."
 ---
 
 Ask three people in the same company what "pay" means and you will get three answers. For the Directive, there is only one, and it is wide.

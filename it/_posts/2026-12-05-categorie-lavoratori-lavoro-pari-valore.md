@@ -11,6 +11,7 @@ key_points:
   - "Il pari valore si valuta su quattro fattori: competenze, impegno, responsabilità e condizioni di lavoro."
   - "Job title e livelli del CCNL sono un punto di partenza, non la risposta."
   - "Categorie troppo ampie nascondono i divari; troppo strette rendono inutile ogni confronto."
+meta_description: "Categorie di lavoratori e lavoro di pari valore nella Direttiva UE 2023/970: come costruirle con competenze, impegno e responsabilità."
 ---
 
 Il settimo indicatore della Direttiva, il divario all'interno di ogni categoria di lavoratori, è quello che può portare alla valutazione congiunta. Quindi il modo in cui costruite le categorie decide gran parte del risultato. È il passaggio più tecnico della trasparenza retributiva e quello che merita più attenzione.

@@ -11,6 +11,7 @@ key_points:
   - "Un ruolo assunto in un'entità UE richiede la fascia retributiva prima del colloquio, anche se il responsabile è a Londra."
   - "Un'unica job architecture tra paesi semplifica sia il reporting UK sia quello UE; un'unica fascia retributiva tra paesi di solito non funziona."
   - "Flussi di dati e responsabilità vanno definiti prima del primo report UE e del primo action plan UK obbligatorio."
+meta_description: "Team divisi tra Regno Unito e Italia: come si applicano le regole UK e UE su selezione, fasce retributive e report nel 2026 e 2027."
 ---
 
 Molti team oggi sono cross-border per definizione: un head of finance a Londra, controller a Milano e Madrid, una payroll specialist a Dublino. Sulla carta è un solo team. Per la trasparenza retributiva, ricade sotto due sistemi molto diversi.

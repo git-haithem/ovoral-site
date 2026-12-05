@@ -11,6 +11,7 @@ key_points:
   - "It is carried out with workers' representatives and must cover causes, measures and their effectiveness."
   - "It is not a fine. It is a structured review that becomes visible to employees and authorities."
   - "The best preparation is the same work that prevents it: clean categories, documented criteria, a costed remediation plan."
+meta_description: "Joint pay assessment under EU Directive 2023/970: when it is triggered, who is involved, what it must contain and how to prepare."
 ---
 
 The joint pay assessment is the part of the Directive that worries HR directors most, mostly because few people know what it actually involves. It is not a sanction. It is a formal review of pay, done together with workers' representatives, when a company reports a gap it cannot explain and does not fix.

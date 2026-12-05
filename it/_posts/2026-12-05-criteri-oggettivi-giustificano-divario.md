@@ -11,6 +11,7 @@ key_points:
   - "Il criterio deve essere pertinente al ruolo, applicato a tutti allo stesso modo e documentato prima che qualcuno lo chieda."
   - "Esperienza, prestazione misurata, turni e sede possono funzionare. Trattativa, stipendio precedente e 'era stato concordato' no."
   - "La scarsità sul mercato è la zona grigia: servono prove e non può durare per sempre."
+meta_description: "Quali criteri oggettivi e neutri possono giustificare un divario retributivo secondo la Direttiva UE 2023/970, e quali no."
 ---
 
 Ogni azienda ha differenze retributive tra persone nello stesso ruolo. La Direttiva non le vieta. Chiede che, tra donne e uomini che svolgono un lavoro di pari valore, si basino su **criteri oggettivi e neutri rispetto al genere**. La domanda che gli HR fanno più spesso è semplice: quali valgono?

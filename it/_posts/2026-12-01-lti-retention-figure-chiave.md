@@ -11,6 +11,7 @@ key_points:
   - "Le aziende non quotate possono usare phantom shares o LTI monetari senza diluire la proprietà."
   - "Vesting, regole per chi lascia, malus e clawback decidono se il piano trattiene davvero le persone."
   - "Gli LTI sono retribuzione: contano anche nell'analisi della trasparenza retributiva."
+meta_description: "Piani LTI, phantom share, performance share e bonus di retention: come trattenere le figure chiave, anche nelle aziende non quotate."
 ---
 
 Perdere una figura chiave costa molto più del suo stipendio: si perdono relazioni con i clienti, conoscenza dei processi, mesi di produttività. Gli incentivi di lungo termine, o LTI, servono a legare una parte della ricompensa al valore creato nel tempo e a rendere più costoso andarsene. Non sono uno strumento riservato alle grandi società quotate.

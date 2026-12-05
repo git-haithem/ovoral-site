@@ -11,6 +11,7 @@ key_points:
   - "Companies with 100 to 1,000 employees usually work well with 6 to 10 levels."
   - "Separate specialist and management tracks let people grow without having to manage a team."
   - "Internal levels sit on top of collective agreement grades; they don't replace them."
+meta_description: "Job levelling framework: how many levels you need, how to define them and how they support salary bands and pay transparency."
 ---
 
 Without levels, every pay question becomes a comparison between individuals. With levels, it becomes a question of where a role sits and what that level pays. That is why levelling is the first step of any job architecture and the basis for categories of workers under the EU Pay Transparency Directive.

@@ -11,6 +11,7 @@ key_points:
   - "In Italia il costo aziendale di un dipendente tipico raramente scende sotto 1,3 volte la RAL."
   - "Il costo di un'ora effettivamente lavorata è ancora più alto, contando ferie e assenze."
   - "Confrontate persone e paesi sul costo totale, non sul lordo."
+meta_description: "Quanto costa davvero un dipendente: dalla RAL al costo azienda, con contributi, TFR, ratei e ore effettivamente lavorate."
 ---
 
 Quando si discute di un aumento o di una nuova assunzione, il numero di cui si parla quasi sempre è la RAL. Ma la RAL è solo una parte di quello che l'azienda spende, e a seconda di contratto, settore e organizzazione del lavoro la distanza tra i due numeri può cambiare parecchio. Conoscere il costo reale di ogni persona è la base per decidere aumenti, incentivi e organici con i numeri giusti.

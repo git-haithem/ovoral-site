@@ -12,6 +12,7 @@ key_points:
   - "Relative TSR measures share performance against peers; financial measures such as cumulative EBITDA or ROCE measure the business."
   - "Typical vesting starts at the peer median and reaches 100% at the upper quartile, with a straight line in between."
   - "Under the UK Corporate Governance Code, vesting plus holding should total at least five years."
+meta_description: "How to design an executive LTI plan: relative TSR, vesting curves, holding periods, leaver rules, malus and clawback. With a calculator."
 ---
 
 A long-term incentive is the part of an executive package that should pay only if the company is worth more after several years. Many plans fail at that one job: they pay out in weak years, they pay nothing in good years because of a badly chosen measure, or nobody can explain how the payout was calculated. A good plan comes down to seven decisions.

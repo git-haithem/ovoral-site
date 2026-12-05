@@ -11,6 +11,7 @@ key_points:
   - "Hourly pay uses the pay period that includes the snapshot date; bonus pay uses the 12 months ending on it."
   - "Hourly pay and quartiles cover full-pay relevant employees; bonus measures cover all relevant employees."
   - "From April 2027, the figures must come with an equality action plan."
+meta_description: "UK gender pay gap reporting: the six measures explained with a worked example, snapshot dates and publication deadlines."
 ---
 
 UK gender pay gap reporting has existed since 2017, and its six measures look simple. The details of who to include and which pay period to use are where most reports go wrong.

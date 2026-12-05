@@ -11,6 +11,7 @@ key_points:
   - "Il divario sui bonus è spesso più ampio di quello sulla base perché l'accesso al variabile è diseguale."
   - "Part-time, congedi e composizione dei ruoli sono le cause abituali, non la formula del bonus."
   - "Prima si corregge l'accesso, poi la formula."
+meta_description: "Il divario nei bonus nella Direttiva UE 2023/970: come funzionano gli indicatori sul variabile e perché conta chi lo riceve."
 ---
 
 La retribuzione base tende a muoversi lentamente e dentro regole precise. Il variabile si muove in fretta e spesso con più discrezionalità. Per questo in molte aziende il divario sui bonus è due o tre volte quello sulla base.

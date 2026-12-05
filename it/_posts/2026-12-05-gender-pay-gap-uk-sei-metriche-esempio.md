@@ -11,6 +11,7 @@ key_points:
   - "La retribuzione oraria si basa sul periodo di paga che comprende la data di riferimento; i bonus sui 12 mesi che terminano in quella data."
   - "Retribuzione oraria e quartili riguardano i dipendenti a retribuzione piena; le metriche sui bonus tutti i dipendenti rilevanti."
   - "Da aprile 2027 i dati devono essere accompagnati da un equality action plan."
+meta_description: "Gender pay gap nel Regno Unito: le sei metriche spiegate con un esempio, date di riferimento e scadenze di pubblicazione."
 ---
 
 Il reporting sul gender pay gap nel Regno Unito esiste dal 2017 e le sue sei metriche sembrano semplici. È nei dettagli su chi includere e quale periodo usare che molti report sbagliano.

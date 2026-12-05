@@ -12,6 +12,7 @@ key_points:
   - "La maggior parte delle persone dovrebbe stare tra 0,80 e 1,20, in base a esperienza e prestazione."
   - "Combinato con le valutazioni, guida aumenti di merito equi tramite una matrice di merito."
   - "Confrontare il compa-ratio medio di donne e uomini allo stesso livello è una delle verifiche di equità più semplici."
+meta_description: "Compa-ratio: formula, come leggerlo e come usarlo nelle revisioni salariali e nelle verifiche di equità. Con calcolatore gratuito."
 ---
 
 Il compa-ratio è il numero più utile della compensation che la maggior parte dei responsabili non ha mai sentito nominare. Risponde a una domanda: rispetto a dove l'azienda dice che questo ruolo va pagato, dove si trova questa persona?

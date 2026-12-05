@@ -11,6 +11,7 @@ key_points:
   - "Bonus gaps are often larger than base pay gaps because access to variable pay is unequal."
   - "Part-time work, leave and role mix are the usual drivers, not the bonus formula itself."
   - "Fix access first, then the formula."
+meta_description: "The bonus gap under EU Directive 2023/970: how variable pay indicators work, why access matters more than amount, and how to fix it."
 ---
 
 Base salaries tend to move slowly and within rules. Variable pay moves fast and often with more discretion. That is why, in many companies, the gap in bonuses is two or three times the gap in base pay.

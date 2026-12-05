@@ -11,6 +11,7 @@ key_points:
   - "Un buon piano corregge le persone, non le medie: ogni intervento è legato a una persona e a una ragione."
   - "Quasi sempre le correzioni costano meno di quanto le aziende temano, spesso ben sotto l'1% del monte salari."
   - "Bisogna correggere anche la causa, altrimenti il divario torna l'anno dopo."
+meta_description: "Come costruire un piano di rimedio del divario retributivo: verifica individuale, budget, tempi e criteri entro sei mesi."
 ---
 
 Trovare un divario è scomodo. Non avere un piano per correggerlo è peggio. Un piano di rimedio trasforma un numero in un report in un elenco di decisioni con nomi, importi e date.

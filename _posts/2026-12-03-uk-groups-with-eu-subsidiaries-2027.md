@@ -11,6 +11,7 @@ key_points:
   - "2027 brings mandatory UK action plans and the first EU pay gap reports in the same year."
   - "The usual gaps: no common job evaluation, central hiring practices, two data cuts that never reconcile."
   - "One dataset, one job architecture and one set of hiring rules serve both regimes."
+meta_description: "UK groups with EU subsidiaries: what the EU Pay Transparency Directive requires from 2027 and why a UK pay gap report is not enough."
 ---
 
 Many UK-headquartered groups have done gender pay gap reporting since 2018. The process is known, the data is extracted every spring and the numbers go online by 4 April. It is natural to assume that the EU entities of the same group are covered by the same work.

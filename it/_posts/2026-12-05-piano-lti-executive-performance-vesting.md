@@ -12,6 +12,7 @@ key_points:
   - "Il TSR relativo misura il rendimento per gli azionisti rispetto ai concorrenti; EBITDA cumulato o ROCE misurano il business."
   - "Lo schema più diffuso fa maturare a partire dalla mediana del peer group e arriva al 100% al quartile superiore, con una retta in mezzo."
   - "Per il UK Corporate Governance Code, vesting più holding dovrebbero durare in tutto almeno cinque anni."
+meta_description: "Come progettare un piano LTI per i manager: TSR relativo, curve di vesting, holding, good e bad leaver, malus e clawback."
 ---
 
 L'incentivo di lungo termine è la parte del pacchetto di un executive che dovrebbe pagare solo se dopo qualche anno l'azienda vale di più. Molti piani falliscono proprio qui: pagano negli anni deboli, non pagano negli anni buoni per un indicatore scelto male, oppure nessuno sa spiegare come è stato calcolato il payout. Un buon piano si riduce a sette decisioni.

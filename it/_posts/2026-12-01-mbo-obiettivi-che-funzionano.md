@@ -11,6 +11,7 @@ key_points:
   - "Da tre a cinque obiettivi con un peso vero funzionano meglio di dieci che non pesano nulla."
   - "La curva di payout orienta i comportamenti più degli obiettivi stessi."
   - "Simulate i payout sui dati passati prima di annunciare il piano."
+meta_description: "Come costruire un sistema MBO efficace: obiettivi aziendali e individuali, pesi, soglie di accesso, curva di payout e calibrazione."
 ---
 
 L'MBO, la retribuzione variabile legata al raggiungimento di obiettivi, è diffuso in quasi tutte le aziende strutturate. Eppure in molte organizzazioni viene percepito come un premio quasi automatico, o al contrario come una lotteria. Il problema raramente è lo strumento: è come viene costruito.

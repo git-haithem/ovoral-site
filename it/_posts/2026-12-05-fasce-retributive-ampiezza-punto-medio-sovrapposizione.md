@@ -12,6 +12,7 @@ key_points:
   - "La progressione dei punti medi è il salto tra un livello e il successivo; è comune tra il 10% e il 20%."
   - "Un po' di sovrapposizione tra livelli è sana; troppa rende inutili le promozioni."
   - "I tre parametri sono collegati: se ne cambiate uno, si muovono anche gli altri."
+meta_description: "Progettare le fasce retributive: ampiezza, progressione tra punti medi e sovrapposizione tra livelli. Con calcolatore gratuito."
 ---
 
 La maggior parte dei progetti sulle fasce retributive non fallisce per i dati di mercato, ma per tre scelte di progettazione fatte in un pomeriggio: quanto è larga ogni fascia, quanto distano i livelli e quanto si sovrappongono. Se le fate bene, la struttura dura anni.

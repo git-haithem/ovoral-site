@@ -11,6 +11,7 @@ key_points:
   - "Il reporting UK parte da 250 dipendenti per datore di lavoro; quello UE da 100, con un avvio graduale fino al 2031."
   - "Solo l'UE misura il divario all'interno delle categorie di lavoratori che svolgono lavoro di pari valore."
   - "Le regole UE sulla selezione (fasce retributive, niente domande sullo stipendio passato) non hanno un equivalente nazionale nel Regno Unito."
+meta_description: "Gender pay gap UK e Direttiva UE a confronto: sei metriche contro sette indicatori, e cosa chiede ciascun sistema."
 ---
 
 Sulla carta Regno Unito e UE inseguono lo stesso obiettivo: ridurre la differenza tra quanto guadagnano uomini e donne. In pratica i due sistemi chiedono ai datori di lavoro cose molto diverse. Il Regno Unito chiede di **descrivere** il divario. L'UE chiede di **spiegarlo, ruolo per ruolo, e di correggere ciò che non si può giustificare**.

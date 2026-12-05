@@ -11,6 +11,7 @@ key_points:
   - "Le componenti complementari e variabili vanno incluse e alcune vanno indicate separatamente."
   - "I fringe benefit vanno valorizzati, con lo stesso metodo per tutti."
   - "Concordate un'unica definizione di retribuzione e usatela per report, richieste dei dipendenti e verifiche di equità."
+meta_description: "Cosa rientra nella retribuzione secondo la Direttiva UE 2023/970: fisso, bonus, indennità, straordinari, benefit e previdenza."
 ---
 
 Chiedete a tre persone della stessa azienda cosa intendono per "retribuzione" e avrete tre risposte diverse. Per la Direttiva ce n'è una sola, ed è ampia.

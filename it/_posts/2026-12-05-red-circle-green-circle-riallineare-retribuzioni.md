@@ -11,6 +11,7 @@ key_points:
   - "I green circle di solito si riportano in fascia in una o due revisioni salariali; il costo è spesso contenuto."
   - "Ai red circle non si taglia la retribuzione: si congela la base o si rallentano gli aumenti finché la fascia non li raggiunge."
   - "Controllate entrambi i gruppi per sesso: spesso è lì che si nascondono i divari."
+meta_description: "Red circle e green circle: come riportare le retribuzioni dentro le fasce quando si introducono le salary band, con costi e tempi."
 ---
 
 Il giorno in cui un'azienda introduce le fasce retributive scopre che non tutti ci stanno dentro. Alcune persone sono pagate sotto il minimo della nuova fascia, altre sopra il massimo. Il modo in cui si gestiscono questi casi decide se la nuova struttura verrà accettata o subita.

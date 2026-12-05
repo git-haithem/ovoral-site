@@ -11,6 +11,7 @@ key_points:
   - "Non si può chiedere ai candidati quanto guadagnano o guadagnavano."
   - "Titoli e annunci devono essere neutri rispetto al genere e la selezione non discriminatoria."
   - "Queste regole valgono per ogni datore di lavoro, a prescindere dalle dimensioni, una volta in vigore la legge nazionale."
+meta_description: "Trasparenza retributiva negli annunci: fascia prima del colloquio, niente domande sulla retribuzione passata, linguaggio neutro."
 ---
 
 Tra tutti gli obblighi della Direttiva, le regole sulla selezione sono le prime che i candidati noteranno e le prime che i recruiter devono cambiare. Valgono per tutti i datori di lavoro, da dieci a diecimila persone.

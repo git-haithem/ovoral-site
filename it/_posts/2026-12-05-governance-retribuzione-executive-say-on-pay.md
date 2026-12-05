@@ -11,6 +11,7 @@ key_points:
   - "In Italia il voto sulla politica si tiene almeno ogni tre anni ed è vincolante salvo diversa previsione dello statuto; quello sui compensi è consultivo."
   - "Nel Regno Unito le quoted companies votano la politica in modo vincolante almeno ogni tre anni e la relazione in modo consultivo ogni anno."
   - "La Direttiva sulla trasparenza retributiva si applica ai manager di tutte le aziende, quotate o no."
+meta_description: "Governance della retribuzione dei manager: say on pay, politica di remunerazione, malus e clawback in UE, Italia e Regno Unito."
 ---
 
 La retribuzione dei manager è l'unica parte del sistema retributivo su cui votano i soci. Nelle società quotate è anche pubblica, fino al singolo amministratore. Questo articolo spiega cosa prevedono le regole in UE, in Italia e nel Regno Unito, e cosa cambia per la retribuzione degli executive con la Direttiva sulla trasparenza retributiva.

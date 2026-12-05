@@ -11,6 +11,7 @@ key_points:
   - "Il 2027 porta nello stesso anno gli action plan UK obbligatori e i primi report UE sul divario."
   - "I punti scoperti tipici: nessuna pesatura comune, selezione gestita centralmente, due estrazioni di dati che non si riconciliano."
   - "Un solo dataset, una sola job architecture e un solo insieme di regole di selezione servono entrambi i sistemi."
+meta_description: "Gruppi UK con filiali nell'UE: cosa chiede la Direttiva sulla trasparenza retributiva dal 2027 e perché il report UK non basta."
 ---
 
 Molti gruppi con sede nel Regno Unito fanno il report sul gender pay gap dal 2018. Il processo è noto, i dati si estraggono ogni primavera e i numeri vanno online entro il 4 aprile. Viene naturale pensare che le entità UE dello stesso gruppo siano coperte dallo stesso lavoro.

@@ -11,6 +11,7 @@ key_points:
   - "In Italy the policy vote is due at least every three years and is binding unless the bylaws say otherwise; the report vote is advisory."
   - "In the UK, quoted companies hold a binding policy vote at least every three years and an advisory vote on the report every year."
   - "The Pay Transparency Directive applies to executives in every company, listed or not."
+meta_description: "Executive pay governance: say on pay, remuneration policy, malus and clawback under SRD II, Italian law and UK rules."
 ---
 
 Executive pay is the only part of a company's pay system that shareholders vote on. In listed companies it is also public, down to the individual director. This article sets out what the rules require in the EU, in Italy and in the UK, and what changes for executive pay with the Pay Transparency Directive.

@@ -12,6 +12,7 @@ key_points:
   - "Il dato da confrontare con il mercato è la retribuzione totale diretta (fisso + STI + LTI), non il solo fisso."
   - "Più il ruolo è alto, più cresce la quota variabile e, al suo interno, la parte di lungo termine."
   - "Verificate sempre il massimo: un pacchetto equilibrato a target può pagare molto di più al massimo."
+meta_description: "Retribuzione degli executive: fisso, bonus, LTI e il giusto pay mix per livello. Con calcolatore di retribuzione a target e massima."
 ---
 
 Molte discussioni sulla retribuzione dei manager partono dal fisso e si fermano lì. È un errore. Ai livelli più alti il fisso è spesso meno della metà del pacchetto, e due executive con lo stesso fisso possono avere retribuzioni molto diverse una volta contati bonus e incentivo di lungo termine.

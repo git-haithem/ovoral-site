@@ -11,6 +11,7 @@ key_points:
   - "Point-factor methods are the most widely used because they are structured and explainable."
   - "Directive 2023/970 requires gender-neutral criteria: skills, effort, responsibility, working conditions."
   - "Collective agreement grades are a starting point, not a job evaluation."
+meta_description: "How to value roles with job evaluation: factors, scoring methods and how to avoid gender bias under EU Pay Transparency Directive 2023/970."
 ---
 
 Every pay decision assumes an answer to a simple question: how much is this role worth compared with the others? Job evaluation is the structured way to answer it. Without it, pay ends up reflecting the history of individual negotiations more than the value of the work.

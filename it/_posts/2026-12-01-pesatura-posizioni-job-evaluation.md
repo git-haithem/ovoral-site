@@ -11,6 +11,7 @@ key_points:
   - "I metodi a punteggio per fattori sono i più usati perché strutturati e spiegabili."
   - "La Direttiva 2023/970 chiede criteri neutri: competenze, impegno, responsabilità, condizioni di lavoro."
   - "I livelli del CCNL sono un punto di partenza, non una pesatura."
+meta_description: "Pesatura delle posizioni (job evaluation): fattori, metodi e come evitare distorsioni di genere con la Direttiva UE 2023/970."
 ---
 
 Ogni decisione retributiva presuppone una risposta a una domanda semplice: quanto vale questo ruolo rispetto agli altri? La pesatura delle posizioni, o job evaluation, è il modo strutturato di rispondere. Senza, le retribuzioni finiscono per riflettere la storia delle negoziazioni individuali più che il valore del lavoro.

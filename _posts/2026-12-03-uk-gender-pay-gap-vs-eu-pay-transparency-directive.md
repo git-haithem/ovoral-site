@@ -11,6 +11,7 @@ key_points:
   - "UK reporting starts at 250 employees per employer; EU reporting starts at 100, phased in to 2031."
   - "Only the EU measures the gap within categories of workers doing work of equal value."
   - "EU hiring rules (pay ranges, no pay history questions) have no national equivalent in the UK."
+meta_description: "UK gender pay gap reporting vs the EU Pay Transparency Directive: six measures against seven indicators, and what each regime requires."
 ---
 
 On paper, the UK and the EU are chasing the same goal: closing the gap between what men and women are paid. In practice, the two systems ask employers for very different things. The UK asks you to **describe** your gap. The EU asks you to **explain it, role by role, and fix what you can't justify**.

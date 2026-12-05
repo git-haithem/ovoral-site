@@ -12,6 +12,7 @@ key_points:
   - "Il pay mix deve riflettere quanto il risultato dipende dalla persona."
   - "Gli acceleratori funzionano meglio dei tetti rigidi che bloccano le vendite."
   - "Un piano che le persone non sanno calcolare da sole non cambia i comportamenti."
+meta_description: "Sales incentive plan: pay mix, quote, metriche, soglie e acceleratori, e gli errori più comuni da evitare. Con calcolatore."
 ---
 
 Un piano di incentivazione commerciale è uno dei pochi strumenti aziendali che cambia il comportamento delle persone già dal mese successivo. Nel bene e nel male: i venditori fanno esattamente ciò che il piano premia, anche quando non è ciò che l'azienda voleva. Ecco gli errori più comuni.

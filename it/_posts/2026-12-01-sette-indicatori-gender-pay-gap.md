@@ -11,6 +11,7 @@ key_points:
   - "Divario medio e mediano raccontano storie diverse su come è distribuita la retribuzione."
   - "La quota di donne e uomini che ricevono il variabile spesso dice più dell'importo."
   - "Il settimo indicatore, il divario per categoria di lavoratori, è quello che può far scattare la valutazione congiunta."
+meta_description: "I sette indicatori del gender pay gap previsti dalla Direttiva UE 2023/970: cosa misurano, come leggerli e gli errori da evitare."
 ---
 
 Chi affronta per la prima volta la rendicontazione prevista dall'articolo 9 della Direttiva UE 2023/970 di solito pensa a un solo numero: il gender pay gap. Gli indicatori in realtà sono sette, e ognuno guarda il divario da un'angolazione diversa. Il valore sta nel leggerli insieme: è dal confronto tra uno e l'altro che si capisce se c'è un problema e dove si trova.

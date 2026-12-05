@@ -11,6 +11,7 @@ key_points:
   - "Member states must set effective, proportionate and dissuasive penalties, including fines."
   - "The burden of proof shifts to the employer, fully so where transparency obligations were not met."
   - "Limitation periods for claims must be at least three years."
+meta_description: "Pay transparency penalties: fines, full compensation with no upper limit, shifted burden of proof and at least three years to claim."
 ---
 
 When HR directors ask what happens if they get pay transparency wrong, they usually mean the fine. The fine is the smallest part of the risk. The Directive puts much more weight on compensation, the burden of proof and time limits.

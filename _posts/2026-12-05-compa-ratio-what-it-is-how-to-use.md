@@ -12,6 +12,7 @@ key_points:
   - "Most people should sit between 0.80 and 1.20, depending on experience and performance."
   - "Combined with performance ratings, it drives fair merit increases through a merit matrix."
   - "Comparing average compa-ratios of women and men in the same level is one of the simplest pay equity checks."
+meta_description: "Compa-ratio explained: the formula, how to read it, and how to use it in merit reviews and pay equity checks. With a free calculator."
 ---
 
 Compa-ratio is the most useful number in compensation that most managers have never heard of. It answers one question: compared with where the company says this role should be paid, where does this person sit?

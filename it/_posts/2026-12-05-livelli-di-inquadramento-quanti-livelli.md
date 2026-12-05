@@ -11,6 +11,7 @@ key_points:
   - "Le aziende da 100 a 1.000 dipendenti di solito lavorano bene con 6-10 livelli."
   - "Percorsi separati per specialisti e manager permettono di crescere senza dover gestire un team."
   - "I livelli interni si appoggiano ai livelli del CCNL, non li sostituiscono."
+meta_description: "Livelli di inquadramento: quanti servono, come definirli e come sostengono fasce retributive e trasparenza retributiva."
 ---
 
 Senza livelli, ogni domanda sulla retribuzione diventa un confronto tra persone. Con i livelli diventa una domanda su dove si colloca un ruolo e quanto paga quel livello. Per questo il sistema dei livelli è il primo passo di ogni job architecture e la base delle categorie di lavoratori previste dalla Direttiva UE sulla trasparenza retributiva.

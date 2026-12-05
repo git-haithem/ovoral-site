@@ -11,6 +11,7 @@ key_points:
   - "A good plan corrects people, not averages: every adjustment is tied to an individual and a reason."
   - "Most corrections cost less than companies fear, often well under 1% of payroll."
   - "Fix the cause too, or the gap comes back next year."
+meta_description: "How to build a gender pay gap remediation plan: individual review, budget, timeline and criteria, before the six-month deadline."
 ---
 
 Finding a gap is uncomfortable. Not having a plan to fix it is worse. A remediation plan turns a number in a report into a list of decisions with names, amounts and dates.

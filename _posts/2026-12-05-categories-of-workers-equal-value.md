@@ -11,6 +11,7 @@ key_points:
   - "Equal value is assessed on four factors: skills, effort, responsibility and working conditions."
   - "Job titles and collective agreement levels are a starting point, not the answer."
   - "Categories that are too broad hide gaps; categories that are too narrow make every comparison meaningless."
+meta_description: "Categories of workers and work of equal value under EU Directive 2023/970: how to build them with skills, effort, responsibility and conditions."
 ---
 
 The seventh indicator of the Directive, the gap within each category of workers, is the one that can lead to a joint pay assessment. Which means the way you build categories decides a large part of the outcome. It is the most technical step in pay transparency, and the one that deserves most care.

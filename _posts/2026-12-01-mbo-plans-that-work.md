@@ -11,6 +11,7 @@ key_points:
   - "Three to five objectives with real weight work better than ten that weigh nothing."
   - "The payout curve decides behaviour more than the objectives themselves."
   - "Simulate payouts on past data before announcing the plan."
+meta_description: "How to build an MBO plan that works: company and individual objectives, weights, entry gates, payout curves and calibration."
 ---
 
 MBO, variable pay tied to agreed objectives, is common in almost every structured company. Yet in many organisations it is seen either as a near-automatic bonus or as a lottery. The problem is rarely the tool. It is how it is built.

@@ -11,6 +11,7 @@ key_points:
   - "Gli Stati membri devono prevedere sanzioni effettive, proporzionate e dissuasive, comprese le multe."
   - "L'onere della prova passa al datore di lavoro, del tutto se non ha rispettato gli obblighi di trasparenza."
   - "I termini di prescrizione per agire devono essere di almeno tre anni."
+meta_description: "Sanzioni sulla trasparenza retributiva: multe, risarcimento integrale senza tetto, onere della prova invertito, almeno tre anni per agire."
 ---
 
 Quando un direttore HR chiede cosa succede se sbaglia sulla trasparenza retributiva, di solito pensa alla multa. La multa è la parte più piccola del rischio. La Direttiva dà molto più peso al risarcimento, all'onere della prova e ai termini per agire.

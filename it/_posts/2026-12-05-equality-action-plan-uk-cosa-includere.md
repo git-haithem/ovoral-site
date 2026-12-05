@@ -11,6 +11,7 @@ key_points:
   - "Ogni piano deve contenere almeno un'azione sul gender pay gap e una sul supporto durante la menopausa."
   - "I piani devono spiegare come le azioni saranno realizzate e misurate, ed essere approvati da un amministratore."
   - "Le azioni migliori nascono dalle cause dietro i vostri numeri, non da un elenco generico."
+meta_description: "Equality action plan UK da aprile 2027: chi deve pubblicarlo, cosa includere su gender pay gap e menopausa, e le date chiave."
 ---
 
 Per otto anni il reporting UK sul gender pay gap ha chiesto ai datori di lavoro di pubblicare sei numeri. L'Employment Rights Act 2025 aggiunge una domanda più difficile: cosa state facendo per ridurli? La risposta deve arrivare sotto forma di equality action plan.

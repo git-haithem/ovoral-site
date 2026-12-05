@@ -11,6 +11,7 @@ key_points:
   - "The employer must reply within a reasonable time and no later than two months."
   - "Employers must remind all workers of this right every year."
   - "The answer is easy if your categories are defined. If they aren't, every request becomes a project."
+meta_description: "Employee pay information requests under EU Directive 2023/970: what employees can ask, the two-month deadline and how to answer."
 ---
 
 Most of the attention goes to reporting. But the obligation that will reach HR first, in companies of every size, is the right of each employee to ask about pay.

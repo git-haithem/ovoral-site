@@ -12,6 +12,7 @@ key_points:
   - "Si calcola sulla retribuzione oraria lorda: le ore lavorate contano quanto gli stipendi."
   - "La media risente di pochi stipendi molto alti; la mediana mostra il dipendente tipico. Servono entrambe."
   - "Gli errori più frequenti stanno nei dati, non nella formula: voci mancanti, ore sbagliate, organico errato."
+meta_description: "Come calcolare il gender pay gap medio e mediano passo per passo secondo la Direttiva UE 2023/970. Con calcolatore gratuito."
 ---
 
 Il gender pay gap è il numero più citato della trasparenza retributiva e anche uno dei più calcolati male. La formula è semplice. È tutto quello che c'è intorno a creare problemi.

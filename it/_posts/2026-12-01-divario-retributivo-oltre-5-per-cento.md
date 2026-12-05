@@ -11,6 +11,7 @@ key_points:
   - "La valutazione congiunta richiede tre condizioni: divario del 5%+, nessuna giustificazione oggettiva, nessuna correzione entro sei mesi."
   - "Un divario aziendale alto può andare bene; uno dello 0% può nascondere divari nelle categorie."
   - "Usate i sei mesi dopo il report per spiegare o correggere."
+meta_description: "Divario retributivo oltre il 5%: quando la Direttiva UE 2023/970 richiede la valutazione congiunta e come prepararsi."
 ---
 
 La soglia del 5% è la parte della Direttiva UE 2023/970 di cui si parla di più, e anche quella più fraintesa. Molti la leggono come "se il nostro gender pay gap supera il 5% abbiamo un problema". Non funziona così, e capire la differenza cambia completamente il modo di prepararsi.

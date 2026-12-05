@@ -11,6 +11,7 @@ key_points:
   - "Private companies can use phantom shares or cash LTI without diluting ownership."
   - "Vesting, leaver rules, malus and clawback decide whether the plan really retains people."
   - "LTIs are pay: they count in pay transparency analysis too."
+meta_description: "LTI plans, phantom shares, performance shares and retention bonuses: how to keep key people, including in private companies."
 ---
 
 Losing a key person costs far more than their salary: client relationships, process knowledge and months of productivity go with them. Long-term incentives, or LTIs, tie part of the reward to value created over time and make leaving more expensive. They are not reserved for large listed companies.

@@ -11,6 +11,7 @@ key_points:
   - "Il datore di lavoro deve rispondere entro un termine ragionevole e comunque entro due mesi."
   - "Ogni anno bisogna ricordare a tutti i lavoratori che hanno questo diritto."
   - "Rispondere è facile se le categorie sono definite. Se non lo sono, ogni richiesta diventa un progetto."
+meta_description: "Richieste di informazioni retributive dei dipendenti (Direttiva UE 2023/970): cosa possono chiedere, il termine di due mesi e come rispondere."
 ---
 
 Gran parte dell'attenzione va al report. Ma l'obbligo che arriverà per primo sulla scrivania dell'HR, in aziende di ogni dimensione, è il diritto di ogni dipendente a chiedere informazioni sulla retribuzione.

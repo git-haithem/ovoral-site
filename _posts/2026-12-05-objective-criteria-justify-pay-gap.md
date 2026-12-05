@@ -11,6 +11,7 @@ key_points:
   - "The criterion has to be relevant to the job, applied the same way to everyone and documented before the question is asked."
   - "Experience, measured performance, shift work and location can work. Negotiation, pay history and 'it was agreed' don't."
   - "Market scarcity is the grey area: it needs evidence and should not last forever."
+meta_description: "Which objective, gender-neutral criteria can justify a pay gap under EU Directive 2023/970, and which reasons do not hold up."
 ---
 
 Every company has pay differences between people in the same role. The Directive does not ban them. It asks that, between women and men doing work of equal value, they rest on **objective, gender-neutral criteria**. The question HR teams ask most is simple: which ones count?

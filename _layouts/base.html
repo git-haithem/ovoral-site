@@ -8,7 +8,7 @@
   {%- assign other_home = "/it/" | relative_url -%}
 {%- endif -%}
 {%- if page.translation -%}{%- assign other = page.translation | relative_url -%}{%- else -%}{%- assign other = other_home -%}{%- endif -%}
-{%- assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 170 -%}
+{%- assign desc = page.meta_description | default: page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'en' }}">
 <head>

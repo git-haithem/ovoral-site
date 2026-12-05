@@ -11,6 +11,7 @@ key_points:
   - "In Italy, total employer cost for a typical employee rarely falls below 1.3 times gross annual salary."
   - "The cost of an hour actually worked is higher still, once holidays and absences are counted."
   - "Compare people and countries on total cost, not on gross pay."
+meta_description: "The true cost of an employee: from gross salary to total employer cost, with social charges, accruals and hours actually worked."
 ---
 
 When a pay rise or a new hire is discussed, the number on the table is almost always gross annual salary. But gross salary is only part of what the company spends, and depending on country, collective agreement and how work is organised, the gap between the two can vary a great deal. Knowing the real cost of each person is the basis for deciding pay rises, incentives and headcount with the right numbers.

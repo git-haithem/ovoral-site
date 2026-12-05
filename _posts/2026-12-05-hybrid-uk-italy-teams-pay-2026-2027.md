@@ -11,6 +11,7 @@ key_points:
   - "A role hired into an EU entity needs a pay range before the interview, even if the hiring manager is in London."
   - "One job architecture across countries makes both UK and EU reporting easier; one salary band across countries usually doesn't work."
   - "Plan data flows and responsibilities before the first EU report and the first mandatory UK action plan."
+meta_description: "Teams split between the UK and Italy: how UK and EU pay transparency rules apply to hiring, pay ranges and reporting in 2026 and 2027."
 ---
 
 Many teams are now cross-border by default: a head of finance in London, controllers in Milan and Madrid, a payroll specialist in Dublin. On paper they are one team. For pay transparency, they sit under two very different regimes.

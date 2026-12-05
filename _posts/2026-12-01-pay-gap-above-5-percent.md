@@ -11,6 +11,7 @@ key_points:
   - "A joint pay assessment needs three conditions: 5%+ gap, no objective justification, no fix within six months."
   - "A high company gap can be fine; a 0% company gap can hide category gaps."
   - "Use the six months after reporting to explain or correct."
+meta_description: "Gender pay gap above 5%: when the EU Pay Transparency Directive requires a joint pay assessment, what it includes and how to prepare."
 ---
 
 The 5% threshold is the most talked-about part of EU Directive 2023/970, and the most misunderstood. Many read it as "if our gender pay gap is above 5%, we have a problem". That is not how it works, and understanding the difference changes how you prepare.

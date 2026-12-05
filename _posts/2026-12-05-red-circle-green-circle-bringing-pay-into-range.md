@@ -11,6 +11,7 @@ key_points:
   - "Green circles are usually brought into range over one or two pay reviews; the cost is often modest."
   - "Red circles are not cut: base pay is frozen or increases slowed until the band catches up."
   - "Check both groups by sex: they are often where hidden pay gaps sit."
+meta_description: "Red circle and green circle salaries: how to bring pay into range when you introduce salary bands, with cost and timing."
 ---
 
 The day a company introduces salary bands, it discovers that not everyone fits. Some people are paid below the minimum of their new band, others above the maximum. How these cases are handled decides whether the new structure is trusted or resented.

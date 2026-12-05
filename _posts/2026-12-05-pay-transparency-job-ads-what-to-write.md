@@ -11,6 +11,7 @@ key_points:
   - "Employers may not ask candidates what they earn now or earned before."
   - "Job titles and ads must be gender-neutral and the process non-discriminatory."
   - "These rules apply to every employer, whatever its size, once national law is in force."
+meta_description: "Pay transparency in job ads: pay ranges before the interview, no pay history questions, gender-neutral wording. Examples included."
 ---
 
 Of all the obligations in the Directive, the hiring rules are the first that candidates will notice and the first that recruiters need to change. They apply to every employer, from ten people to ten thousand.

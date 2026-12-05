@@ -11,6 +11,7 @@ key_points:
   - "The criteria must be objective and gender-neutral."
   - "Member states may exempt employers with fewer than 50 workers from the progression part."
   - "A short, clear pay policy is better than a long one nobody can apply."
+meta_description: "Pay and progression criteria under Article 6 of EU Directive 2023/970: what to publish, how to write it and examples that work."
 ---
 
 The most underrated article of the Directive is Article 6. It does not ask for numbers. It asks employers to explain **how pay is decided**. For many companies, this is harder than any calculation, because the rules have never been written down.

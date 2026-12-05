@@ -12,6 +12,7 @@ key_points:
   - "Midpoint progression is the step between one level and the next; 10% to 20% is common."
   - "Some overlap between levels is healthy; too much makes promotions meaningless."
   - "The three parameters interact: change one and the others move."
+meta_description: "Salary band design: range spread, midpoint progression and overlap between levels, with a free calculator to build your structure."
 ---
 
 Most salary band projects fail not because of the market data but because of three design choices made in an afternoon: how wide each band is, how far apart the levels are and how much they overlap. Get those right and the structure lasts for years.

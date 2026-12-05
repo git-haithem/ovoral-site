@@ -12,6 +12,7 @@ key_points:
   - "It is calculated on gross hourly pay, so hours worked matter as much as salaries."
   - "The mean is pulled by a few high earners; the median shows the typical employee. You need both."
   - "Most errors come from the data, not the formula: missing pay elements, wrong hours, wrong headcount."
+meta_description: "How to calculate the gender pay gap, mean and median, step by step under EU Directive 2023/970. With a free gender pay gap calculator."
 ---
 
 The gender pay gap is the most quoted number in pay transparency and one of the most often miscalculated. The formula is simple. Everything around it is where companies go wrong.

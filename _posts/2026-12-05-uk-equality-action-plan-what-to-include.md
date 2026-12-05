@@ -11,6 +11,7 @@ key_points:
   - "Each plan needs at least one action on the gender pay gap and one on supporting employees through the menopause."
   - "Plans are expected to explain how actions will be delivered and evidenced, and be approved by a director."
   - "The best actions come from the causes behind your numbers, not from a generic list."
+meta_description: "UK equality action plans from April 2027: who must publish one, what to include on the gender pay gap and menopause, and key dates."
 ---
 
 For eight years, UK gender pay gap reporting asked employers to publish six numbers. The Employment Rights Act 2025 adds a harder question: what are you doing about them? The answer has to come in the form of an equality action plan.
