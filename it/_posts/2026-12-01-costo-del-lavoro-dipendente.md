@@ -4,6 +4,13 @@ description: "Dalla RAL al costo azienda: contributi, TFR, ratei e ore effettiva
 tag: Labour Cost
 date: 2026-12-01 10:10:00 +0100
 translation: /blog/true-cost-of-an-employee/
+rank: 2
+cluster: c4
+key_points:
+  - "La RAL è solo una parte di quanto un dipendente costa all'azienda."
+  - "In Italia il costo aziendale di un dipendente tipico raramente scende sotto 1,3 volte la RAL."
+  - "Il costo di un'ora effettivamente lavorata è ancora più alto, contando ferie e assenze."
+  - "Confrontate persone e paesi sul costo totale, non sul lordo."
 ---
 
 Quando si discute di un aumento o di una nuova assunzione, il numero di cui si parla quasi sempre è la RAL. Ma la RAL è solo una parte di quello che l'azienda spende, e a seconda di contratto, settore e organizzazione del lavoro la distanza tra i due numeri può cambiare parecchio. Conoscere il costo reale di ogni persona è la base per decidere aumenti, incentivi e organici con i numeri giusti.
@@ -18,6 +25,17 @@ Sopra la retribuzione lorda, un'azienda italiana sostiene diverse voci:
 - **Mensilità aggiuntive.** La tredicesima, e in alcuni contratti collettivi anche la quattordicesima, di solito già comprese nella RAL ma da ricordare quando si ragiona sul mensile.
 
 Per un impiegato con una RAL di 35.000 euro, in un caso tipico, il costo azienda supera facilmente i 47.000 euro. Il rapporto esatto va calcolato caso per caso, ma è raro che sia inferiore a 1,3 volte la RAL.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Dalla RAL al costo aziendale: un esempio italiano</caption>
+<thead><tr><th>Voce</th><th class="n">% indicativa della RAL</th><th class="n">Su 35.000 €</th></tr></thead>
+<tbody>
+<tr><td>RAL</td><td class="n">100%</td><td class="n">35.000 €</td></tr>
+<tr><td>Contributi previdenziali a carico azienda</td><td class="n">circa 30%</td><td class="n">10.500 €</td></tr>
+<tr><td>Accantonamento TFR (RAL ÷ 13,5)</td><td class="n">circa 7,4%</td><td class="n">2.590 €</td></tr>
+<tr><td>Premio INAIL (ruolo d'ufficio)</td><td class="n">sotto l'1%</td><td class="n">200 €</td></tr>
+<tr class="hl"><td>Costo aziendale totale</td><td class="n">circa 138%</td><td class="n">48.290 €</td></tr>
+</tbody></table></div><p class="tbl-note">Valori indicativi per un impiegato di un'azienda privata. Le aliquote variano per settore, dimensione aziendale, CCNL e agevolazioni.</p></div>
 
 ## Il costo che quasi nessuno calcola: l'ora effettivamente lavorata
 

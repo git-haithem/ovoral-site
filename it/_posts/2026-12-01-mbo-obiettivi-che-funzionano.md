@@ -4,6 +4,13 @@ description: "Struttura di un sistema MBO efficace: obiettivi aziendali e indivi
 tag: Incentive Design
 date: 2026-12-01 09:50:00 +0100
 translation: /blog/mbo-plans-that-work/
+rank: 3
+cluster: c4
+key_points:
+  - "Un buon MBO combina un cancello d'accesso, obiettivi aziendali e pochi obiettivi individuali."
+  - "Da tre a cinque obiettivi con un peso vero funzionano meglio di dieci che non pesano nulla."
+  - "La curva di payout orienta i comportamenti più degli obiettivi stessi."
+  - "Simulate i payout sui dati passati prima di annunciare il piano."
 ---
 
 L'MBO, la retribuzione variabile legata al raggiungimento di obiettivi, è diffuso in quasi tutte le aziende strutturate. Eppure in molte organizzazioni viene percepito come un premio quasi automatico, o al contrario come una lotteria. Il problema raramente è lo strumento: è come viene costruito.
@@ -17,6 +24,17 @@ Un sistema equilibrato combina di solito obiettivi su tre livelli:
 - **individuali**, legati al ruolo specifico.
 
 Il peso dei tre livelli cambia con il ruolo. Più si sale, più conta il risultato aziendale.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Esempio di scheda MBO per un responsabile intermedio</caption>
+<thead><tr><th>Elemento</th><th>Peso</th><th>Regola</th></tr></thead>
+<tbody>
+<tr class="hl"><td>Cancello d'accesso</td><td>–</td><td>EBITDA aziendale almeno al 90% del budget, altrimenti nessun payout</td></tr>
+<tr><td>Obiettivo aziendale: EBITDA</td><td>30%</td><td>Payout dal 90% al 120% del budget</td></tr>
+<tr><td>Obiettivo di funzione: consegne puntuali</td><td>30%</td><td>Payout tra il 92% e il 98% di puntualità</td></tr>
+<tr><td>Obiettivo individuale: progetto consegnato</td><td>25%</td><td>Consegnato nel perimetro e nel budget</td></tr>
+<tr><td>Obiettivo individuale: sviluppo del team</td><td>15%</td><td>Due promozioni interne o certificazioni</td></tr>
+</tbody></table></div><p class="tbl-note">Esempio illustrativo. Bonus a target pari al 15% della RAL; payout massimo al 150% del target.</p></div>
 
 ## La soglia di accesso
 

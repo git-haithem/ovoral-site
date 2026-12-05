@@ -4,6 +4,13 @@ description: "La pesatura delle posizioni (job evaluation) è la base della job 
 tag: Job Architecture
 date: 2026-12-01 10:40:00 +0100
 translation: /blog/job-evaluation-how-to-value-roles/
+rank: 2
+cluster: c3
+key_points:
+  - "La pesatura valuta il ruolo, mai la persona che lo ricopre."
+  - "I metodi a punteggio per fattori sono i più usati perché strutturati e spiegabili."
+  - "La Direttiva 2023/970 chiede criteri neutri: competenze, impegno, responsabilità, condizioni di lavoro."
+  - "I livelli del CCNL sono un punto di partenza, non una pesatura."
 ---
 
 Ogni decisione retributiva presuppone una risposta a una domanda semplice: quanto vale questo ruolo rispetto agli altri? La pesatura delle posizioni, o job evaluation, è il modo strutturato di rispondere. Senza, le retribuzioni finiscono per riflettere la storia delle negoziazioni individuali più che il valore del lavoro.
@@ -11,6 +18,16 @@ Ogni decisione retributiva presuppone una risposta a una domanda semplice: quant
 ## Si pesa il ruolo, non la persona
 
 È la regola da cui discende tutto il resto. La pesatura valuta il contenuto della posizione: cosa richiede, di cosa risponde, in quali condizioni si svolge. Bravura, anzianità e performance della persona che la ricopre entrano in gioco dopo, nel posizionamento dentro la fascia retributiva. Mescolare i due piani è l'errore più comune, e porta a gonfiare il peso dei ruoli ricoperti da persone stimate.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Metodi di pesatura a confronto</caption>
+<thead><tr><th>Metodo</th><th>Come funziona</th><th>Punto di forza</th><th>Limite</th></tr></thead>
+<tbody>
+<tr><td>Ranking</td><td>I ruoli si ordinano dal più al meno importante</td><td>Veloce nelle organizzazioni piccole</td><td>Non misura quanto vale di più un ruolo</td></tr>
+<tr><td>Classificazione</td><td>I ruoli si associano a descrizioni di livello predefinite</td><td>Semplice da comunicare</td><td>Livelli ampi nascondono differenze reali</td></tr>
+<tr class="hl"><td>A punteggio per fattori</td><td>I ruoli ricevono un punteggio su fattori pesati</td><td>Oggettivo, confrontabile, difendibile</td><td>Richiede un metodo documentato e una calibrazione</td></tr>
+<tr><td>Market pricing</td><td>I ruoli si valutano sui dati retributivi esterni</td><td>Riflette il mercato</td><td>Può riprodurre i bias del mercato; non verifica il pari valore</td></tr>
+</tbody></table></div></div>
 
 ## I metodi: perché quasi tutti usano i fattori a punti
 

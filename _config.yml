@@ -19,6 +19,9 @@ defaults:
   # pagine di reindirizzamento dai vecchi indirizzi: fuori dalla sitemap
   - scope: { path: "en" }
     values: { sitemap: false }
+  # PDF scaricabili (bloccati in robots.txt): fuori dalla sitemap
+  - scope: { path: "assets/downloads" }
+    values: { sitemap: false }
   - scope: { path: "blog/benchmark-retributivi-p25-p50-p75" }
     values: { sitemap: false }
   - scope: { path: "blog/costo-del-lavoro-dipendente" }

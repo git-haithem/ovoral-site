@@ -1,18 +1,30 @@
 ---
 layout: base
 ---
-{%- if page.lang == "it" -%}{%- assign blog = "/it/blog/" | relative_url -%}{%- assign home = "/it/" | relative_url -%}{%- else -%}{%- assign blog = "/blog/" | relative_url -%}{%- assign home = "/" | relative_url -%}{%- endif -%}
+{%- if page.lang == "it" -%}{%- assign blog = "/it/blog/" | relative_url -%}{%- assign home = "/it/" | relative_url -%}
+{%- assign cn = "Pay Transparency UE e divario retributivo|Regno Unito, UE e cross-border|Job architecture e fasce retributive|Benchmark, costo del lavoro e incentivi|Executive compensation" | split: "|" -%}{%- assign kpT = "In breve" -%}{%- assign moreT = "Altri articoli su questo tema" -%}{%- assign rd = "Leggi" -%}{%- assign ib = "Questo articolo contiene un calcolatore interattivo" -%}
+{%- else -%}{%- assign blog = "/blog/" | relative_url -%}{%- assign home = "/" | relative_url -%}
+{%- assign cn = "EU Pay Transparency & Gender Pay Gap|UK vs EU & Cross-Border|Job Architecture & Salary Bands|Benchmarking, Labour Cost & Incentives|Executive Compensation" | split: "|" -%}{%- assign kpT = "In short" -%}{%- assign moreT = "More on this topic" -%}{%- assign rd = "Read" -%}{%- assign ib = "This article includes an interactive calculator" -%}
+{%- endif -%}
+{%- assign ci = page.cluster | remove: "c" | plus: 0 | minus: 1 -%}
 <article class="article">
   <div class="wrap article-grid">
   <div class="article-main">
-    <a class="back" href="{{ blog }}">&larr; Insights</a>
-    {%- if page.tag %}<span class="post-meta">{{ page.tag }}</span>{% endif %}
+    <nav class="crumbs"><a href="{{ blog }}">Insights</a>{% if page.cluster %}<span>/</span><a href="{{ blog }}#{{ page.cluster }}">{{ cn[ci] }}</a>{% endif %}</nav>
+    {%- if page.interactive %}<a class="ix-badge ix-top" href="#calc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M8 16h2M12 16h2"/></svg>{{ ib }} &darr;</a>{% endif %}
     <h1 class="article-title">{{ page.title }}</h1>
     {%- if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
     {%- if page.image %}<img class="article-img" src="{{ page.image | relative_url }}" alt="">{% endif %}
+    {%- if page.key_points %}
+    <div class="kp"><span class="kp-t">{{ kpT }}</span><ul>{% for k in page.key_points %}<li>{{ k }}</li>{% endfor %}</ul></div>
+    {%- endif %}
     <div class="prose">
       {{ content }}
     </div>
+    {%- if page.cluster %}{%- assign rel = site.posts | where: "lang", page.lang | where: "cluster", page.cluster | sort: "rank" -%}
+    <div class="rel"><span class="rel-t">{{ moreT }}</span><div class="rel-l">{%- assign shown = 0 -%}{%- for p in rel -%}{%- if p.url != page.url and shown < 3 -%}{%- assign shown = shown | plus: 1 %}
+      <a href="{{ p.url | relative_url }}"><b>{{ p.title }}</b><span>{{ rd }} &rarr;</span></a>{%- endif -%}{%- endfor %}</div></div>
+    {%- endif %}
     <div class="article-cta">
       {%- if page.lang == "en" %}
       <b>Want to discuss your case?</b>
@@ -43,6 +55,7 @@ layout: base
   </aside>
   </div>
 </article>
+<script src="{{ '/assets/js/widgets.js' | relative_url }}" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

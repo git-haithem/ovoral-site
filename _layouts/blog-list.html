@@ -1,30 +1,62 @@
 ---
 layout: base
 ---
+{%- if page.lang == "it" -%}
+  {%- assign cn = "Pay Transparency UE e divario retributivo|Regno Unito, UE e cross-border|Job architecture e fasce retributive|Benchmark, costo del lavoro e incentivi|Executive compensation" | split: "|" -%}
+  {%- assign cd = "Calcolo del divario, valutazione congiunta, annunci, richieste dei dipendenti, sanzioni: tutto ciò che serve per la Direttiva 2023/970.|Gender pay gap UK, equality action plan e gruppi con sedi su entrambi i fronti.|Pesatura dei ruoli, livelli, fasce e compa-ratio: come si costruisce una struttura retributiva che regge.|Percentili di mercato, costo reale del lavoro, MBO e incentivi commerciali che funzionano.|Pay mix, incentivi di lungo termine e say on pay: come si costruiscono e si governano i pacchetti dei manager." | split: "|" -%}
+  {%- assign all = "Tutti" -%}{%- assign ib = "Calcolo interattivo" -%}{%- assign rd = "Leggi l'articolo" -%}{%- assign art = "articoli" -%}{%- assign exp = "Esplora" -%}
+{%- else -%}
+  {%- assign cn = "EU Pay Transparency & Gender Pay Gap|UK vs EU & Cross-Border|Job Architecture & Salary Bands|Benchmarking, Labour Cost & Incentives|Executive Compensation" | split: "|" -%}
+  {%- assign cd = "Calculating the gap, joint pay assessments, job ads, employee requests, penalties: everything Directive 2023/970 asks for.|UK gender pay gap reporting, equality action plans and groups operating on both sides.|Job evaluation, levels, salary bands and compa-ratio: how to build a pay structure that holds up.|Market percentiles, the real cost of labour, MBO and sales incentives that work.|Pay mix, long-term incentives and say on pay: how executive packages are built and governed." | split: "|" -%}
+  {%- assign all = "All" -%}{%- assign ib = "Interactive calculator" -%}{%- assign rd = "Read the article" -%}{%- assign art = "articles" -%}{%- assign exp = "Explore" -%}
+{%- endif -%}
+{%- assign mine = site.posts | where: "lang", page.lang -%}
+{%- assign order = "1,3,4,5,2" | split: "," -%}
 <section class="blog-hero">
   <div class="wrap">
     <span class="eyebrow">Insights</span>
     <h1 class="blog-title">{{ page.heading }}</h1>
     <p class="lead">{{ page.intro }}</p>
+    <div class="cl-cards">
+      {%- for i in order -%}{%- assign k = "c" | append: i -%}{%- assign n = mine | where: "cluster", k -%}{%- assign j = i | plus: 0 | minus: 1 %}
+      <a class="cl-card" href="#{{ k }}" data-go="{{ k }}"><span class="cl-n">0{{ forloop.index }}</span><b>{{ cn[j] }}</b><span class="cl-d">{{ cd[j] }}</span><span class="cl-c">{{ n.size }} {{ art }} &rarr;</span></a>
+      {%- endfor %}
+    </div>
   </div>
 </section>
 <section class="blog-list">
   <div class="wrap">
-    {%- assign posts = site.posts | where: "lang", page.lang -%}
-    {%- if posts.size == 0 -%}
-      <p class="empty">{% if page.lang == "en" %}New articles coming soon.{% else %}I primi articoli arriveranno a breve.{% endif %}</p>
-    {%- else -%}
-    <div class="posts">
-      {%- for post in posts %}
-      <a class="post-card" href="{{ post.url | relative_url }}">
-        {%- if post.image %}<img class="post-img" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
-        {%- if post.tag %}<span class="post-meta">{{ post.tag }}</span>{% endif %}
-        <h2>{{ post.title }}</h2>
-        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 180 }}</p>
-        <span class="read">{% if page.lang == "en" %}Read the article{% else %}Leggi l'articolo{% endif %} &rarr;</span>
-      </a>
+    <div class="cl-chips" role="tablist">
+      <button type="button" class="on" data-f="all">{{ all }} <i>{{ mine.size }}</i></button>
+      {%- for i in order -%}{%- assign k = "c" | append: i -%}{%- assign n = mine | where: "cluster", k -%}{%- assign j = i | plus: 0 | minus: 1 %}
+      <button type="button" data-f="{{ k }}">{{ cn[j] }} <i>{{ n.size }}</i></button>
       {%- endfor %}
     </div>
+    {%- for i in order -%}{%- assign k = "c" | append: i -%}{%- assign ps = mine | where: "cluster", k | sort: "rank" -%}{%- assign j = i | plus: 0 | minus: 1 -%}
+    {%- if ps.size > 0 %}
+    <div class="cl-sec" id="{{ k }}" data-c="{{ k }}">
+      <div class="cl-head"><span class="cl-n">0{{ forloop.index }}</span><h2>{{ cn[j] }}</h2><span class="cl-cnt">{{ ps.size }} {{ art }}</span></div>
+      <div class="posts">
+        {%- for post in ps %}
+        <a class="post-card" href="{{ post.url | relative_url }}">
+          <span class="post-top">{%- if post.tag %}<span class="post-meta">{{ post.tag }}</span>{% endif %}{%- if post.interactive %}<span class="ix-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"/></svg>{{ ib }}</span>{% endif %}</span>
+          <h2>{{ post.title }}</h2>
+          <p>{{ post.description | default: post.excerpt | strip_html | truncate: 170 }}</p>
+          <span class="read">{{ rd }} &rarr;</span>
+        </a>
+        {%- endfor %}
+      </div>
+    </div>
     {%- endif -%}
+    {%- endfor %}
   </div>
 </section>
+<script>
+(function(){
+  var chips=document.querySelectorAll('.cl-chips button'), secs=document.querySelectorAll('.cl-sec');
+  function show(f){ chips.forEach(function(c){c.classList.toggle('on',c.getAttribute('data-f')===f);}); secs.forEach(function(s){s.style.display=(f==='all'||s.getAttribute('data-c')===f)?'':'none';}); }
+  chips.forEach(function(c){c.addEventListener('click',function(){var f=c.getAttribute('data-f'); show(f); history.replaceState(null,'',f==='all'?location.pathname:'#'+f);});});
+  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var f=a.getAttribute('data-go');show(f);history.replaceState(null,'','#'+f);document.querySelector('.cl-chips').scrollIntoView({behavior:'smooth',block:'start'});});});
+  var h=location.hash.replace('#',''); if(/^c[1-5]$/.test(h)) show(h);
+})();
+</script>

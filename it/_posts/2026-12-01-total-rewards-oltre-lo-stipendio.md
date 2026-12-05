@@ -4,6 +4,13 @@ description: "Cosa significa total rewards, quali componenti include e come cost
 tag: Total Rewards
 date: 2026-12-01 09:40:00 +0100
 translation: /blog/total-rewards-beyond-salary/
+rank: 5
+cluster: c4
+key_points:
+  - "Il total reward comprende retribuzione, benefit, benessere, sviluppo e riconoscimento."
+  - "Spesso i dipendenti attribuiscono ai benefit meno valore di quanto costano: conta il valore percepito."
+  - "In alcuni paesi benefit ben progettati danno più valore netto per euro speso."
+  - "I benefit sono retribuzione per la Direttiva e contano nell'analisi del divario."
 ---
 
 Chiedete a un dipendente quanto guadagna e vi dirà, quasi sempre, il netto mensile. Chiedete all'azienda quanto spende per lui e vi darà un numero molto più alto. In mezzo c'è tutto ciò che l'azienda offre e la persona spesso non vede, o non valuta. Il concetto di total rewards nasce per dare un nome e una strategia a questo insieme.
@@ -19,6 +26,17 @@ Il modello più citato, quello di WorldatWork, raggruppa le ricompense in cinque
 - **riconoscimento**: come l'organizzazione valorizza il contributo delle persone.
 
 Non serve applicare il modello alla lettera. Serve a ricordare che le persone scelgono e restano in un'azienda per un insieme di ragioni, e che la retribuzione ne è solo una.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Le componenti del total reward</caption>
+<thead><tr><th>Componente</th><th>Esempi</th><th>Spesso sottovalutata dai dipendenti?</th></tr></thead>
+<tbody>
+<tr><td>Retribuzione</td><td>Fisso, bonus, incentivi, LTI</td><td>No</td></tr>
+<tr><td>Benefit</td><td>Previdenza, assistenza sanitaria, auto aziendale, buoni pasto</td><td><span class="pill warn">Sì</span></td></tr>
+<tr><td>Benessere</td><td>Orari flessibili, smart working, permessi</td><td><span class="pill warn">A volte</span></td></tr>
+<tr><td>Sviluppo</td><td>Formazione, percorsi di carriera, mobilità</td><td><span class="pill warn">Sì</span></td></tr>
+<tr><td>Riconoscimento</td><td>Premi, visibilità, feedback</td><td><span class="pill info">Dipende dalla cultura</span></td></tr>
+</tbody></table></div></div>
 
 ## Il problema del valore percepito
 

@@ -4,6 +4,13 @@ description: "Quali sono i sette indicatori sul divario retributivo di genere pr
 tag: Pay Transparency
 date: 2026-12-01 11:00:00 +0100
 translation: /blog/seven-gender-pay-gap-indicators/
+rank: 4
+cluster: c1
+key_points:
+  - "Gli indicatori sono sette, non uno: il valore sta nel leggerli insieme."
+  - "Divario medio e mediano raccontano storie diverse su come è distribuita la retribuzione."
+  - "La quota di donne e uomini che ricevono il variabile spesso dice più dell'importo."
+  - "Il settimo indicatore, il divario per categoria di lavoratori, è quello che può far scattare la valutazione congiunta."
 ---
 
 Chi affronta per la prima volta la rendicontazione prevista dall'articolo 9 della Direttiva UE 2023/970 di solito pensa a un solo numero: il gender pay gap. Gli indicatori in realtà sono sette, e ognuno guarda il divario da un'angolazione diversa. Il valore sta nel leggerli insieme: è dal confronto tra uno e l'altro che si capisce se c'è un problema e dove si trova.
@@ -17,6 +24,19 @@ Chi affronta per la prima volta la rendicontazione prevista dall'articolo 9 dell
 5. La percentuale di donne e di uomini che ricevono componenti complementari o variabili.
 6. La percentuale di donne e di uomini in ciascun quartile retributivo.
 7. Il divario per categorie di lavoratori, distinto tra salario di base e componenti complementari o variabili.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>I sette indicatori dell'articolo 9</caption>
+<thead><tr><th class="n"></th><th>Indicatore</th><th>Cosa rivela</th></tr></thead>
+<tbody>
+<tr><td class="n">a</td><td>Divario retributivo medio</td><td>La differenza complessiva, sensibile agli stipendi alti</td></tr>
+<tr><td class="n">b</td><td>Divario medio nelle componenti complementari o variabili</td><td>Differenze su bonus ed extra</td></tr>
+<tr><td class="n">c</td><td>Divario retributivo mediano</td><td>La differenza per il dipendente tipico</td></tr>
+<tr><td class="n">d</td><td>Divario mediano nelle componenti complementari o variabili</td><td>La differenza tipica sui bonus</td></tr>
+<tr><td class="n">e</td><td>Quota di donne e uomini che ricevono il variabile</td><td>Accesso diseguale ai bonus</td></tr>
+<tr><td class="n">f</td><td>Quota di donne e uomini in ogni quartile</td><td>Dove si collocano donne e uomini nella distribuzione</td></tr>
+<tr class="hl"><td class="n">g</td><td>Divario per categoria di lavoratori, diviso tra base e variabile</td><td>Se il pari valore è pagato in modo uguale: la base della soglia del 5%</td></tr>
+</tbody></table></div></div>
 
 ## Media e mediana raccontano storie diverse
 

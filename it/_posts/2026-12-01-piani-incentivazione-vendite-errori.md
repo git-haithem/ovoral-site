@@ -4,9 +4,17 @@ description: "Come progettare un sales incentive plan efficace: pay mix, quote, 
 tag: Incentive Design
 date: 2026-12-01 10:00:00 +0100
 translation: /blog/sales-incentive-plan-mistakes/
+rank: 4
+interactive: true
+cluster: c4
+key_points:
+  - "Due o tre metriche sono il massimo che un venditore riesce a seguire."
+  - "Il pay mix deve riflettere quanto il risultato dipende dalla persona."
+  - "Gli acceleratori funzionano meglio dei tetti rigidi che bloccano le vendite."
+  - "Un piano che le persone non sanno calcolare da sole non cambia i comportamenti."
 ---
 
-Un piano di incentivazione commerciale è uno dei pochi strumenti aziendali che cambia il comportamento delle persone già dal mese successivo. Nel bene e nel male: i venditori fanno esattamente ciò che il piano premia, anche quando non è ciò che l'azienda voleva. Ecco gli errori che vediamo più spesso.
+Un piano di incentivazione commerciale è uno dei pochi strumenti aziendali che cambia il comportamento delle persone già dal mese successivo. Nel bene e nel male: i venditori fanno esattamente ciò che il piano premia, anche quando non è ciò che l'azienda voleva. Ecco gli errori più comuni.
 
 ## 1. Troppe metriche
 
@@ -15,6 +23,20 @@ Fatturato, margine, nuovi clienti, mix di prodotto, incassi, attività CRM. Ogni
 ## 2. Il pay mix sbagliato per il ruolo
 
 Il rapporto tra fisso e variabile deve riflettere quanto il risultato dipende dalla persona. Chi cerca nuovi clienti in modo autonomo può avere una quota variabile alta. Chi gestisce clienti esistenti, con cicli lunghi e decisioni di team, dovrebbe avere un variabile più contenuto. Applicare lo stesso mix a ruoli diversi significa pagare troppo la fortuna o troppo poco il merito.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Pay mix tipico per ruolo commerciale</caption>
+<thead><tr><th>Ruolo</th><th>Fisso / variabile</th><th>Perché</th></tr></thead>
+<tbody>
+<tr><td>Nuovi clienti (hunter)</td><td>Da 50/50 a 60/40</td><td>Il risultato dipende soprattutto dalla persona</td></tr>
+<tr class="hl"><td>Account manager</td><td>Da 70/30 a 80/20</td><td>Cicli lunghi, relazioni esistenti, decisioni di squadra</td></tr>
+<tr><td>Inside sales</td><td>70/30</td><td>Volumi alti, attività misurabile</td></tr>
+<tr><td>Pre-sales / vendita tecnica</td><td>Da 80/20 a 90/10</td><td>Influenza la trattativa ma non la chiude da solo</td></tr>
+</tbody></table></div><p class="tbl-note">Intervalli di prassi comune. Il mix giusto dipende dal vostro ciclo di vendita e dal mercato.</p></div>
+
+Ecco come funziona in pratica una curva di payout con soglia, target e acceleratori:
+
+<div class="wg" id="calc" data-wg="payout"></div>
 
 ## 3. Quote irraggiungibili o regalate
 

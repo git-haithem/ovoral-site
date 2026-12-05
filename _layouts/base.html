@@ -66,7 +66,7 @@
           </ul></div>
         </div></li>
       <li><a href="{{ blog }}">Insights</a></li>
-      <li><a href="{{ home }}#chi-siamo">Chi siamo</a></li>
+      <li><a href="{{ '/it/chi-siamo/' | relative_url }}">Chi siamo</a></li>
       <li class="lang-li"><span class="lang"><a href="{{ other }}" lang="en">EN</a><a href="{{ page.url | relative_url }}" class="on" lang="it">IT</a></span></li>
       <li><a href="{{ home }}#contatti" class="btn small">Contattaci</a></li>
     {%- else %}
@@ -85,7 +85,7 @@
           </ul></div>
         </div></li>
       <li><a href="{{ blog }}">Insights</a></li>
-      <li><a href="{{ home }}#about">About</a></li>
+      <li><a href="{{ '/about/' | relative_url }}">About</a></li>
       <li class="lang-li"><span class="lang"><a href="{{ page.url | relative_url }}" class="on" lang="en">EN</a><a href="{{ other }}" lang="it">IT</a></span></li>
       <li><a href="{{ home }}#contact" class="btn small">Contact us</a></li>
     {%- endif %}
@@ -104,7 +104,7 @@
       <a href="https://www.linkedin.com/company/ovoral" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
       <a href="mailto:hello@ovoral.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6l9 7 9-7"/></svg></a>
     </span>
-    <span>&copy; <span id="y">2026</span> Ovoral. {% if page.lang == "it" %}Tutti i diritti riservati.{% else %}All rights reserved.{% endif %} <a class="foot-link" href="{{ '/privacy/' | relative_url }}">Privacy</a></span>
+    <span>&copy; <span id="y">2026</span> Ovoral. {% if page.lang == "it" %}Tutti i diritti riservati.{% else %}All rights reserved.{% endif %} <a class="foot-link" href="{% if page.lang == "it" %}{{ '/it/faq/' | relative_url }}{% else %}{{ '/faq/' | relative_url }}{% endif %}">FAQ</a> <a class="foot-link" href="{{ '/privacy/' | relative_url }}">Privacy</a></span>
   </div>
 </footer>
 <script src="{{ '/main.js' | relative_url }}"></script>

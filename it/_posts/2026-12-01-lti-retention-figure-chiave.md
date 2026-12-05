@@ -4,6 +4,13 @@ description: "LTI, phantom stock, performance share e retention bonus: come prog
 tag: Executive Incentives
 date: 2026-12-01 09:30:00 +0100
 translation: /blog/long-term-incentives-retention/
+rank: 4
+cluster: c5
+key_points:
+  - "Gli incentivi di lungo termine legano parte della retribuzione al valore creato in più anni."
+  - "Le aziende non quotate possono usare phantom shares o LTI monetari senza diluire la proprietà."
+  - "Vesting, regole per chi lascia, malus e clawback decidono se il piano trattiene davvero le persone."
+  - "Gli LTI sono retribuzione: contano anche nell'analisi della trasparenza retributiva."
 ---
 
 Perdere una figura chiave costa molto più del suo stipendio: si perdono relazioni con i clienti, conoscenza dei processi, mesi di produttività. Gli incentivi di lungo termine, o LTI, servono a legare una parte della ricompensa al valore creato nel tempo e a rendere più costoso andarsene. Non sono uno strumento riservato alle grandi società quotate.
@@ -15,6 +22,17 @@ Perdere una figura chiave costa molto più del suo stipendio: si perdono relazio
 - **Phantom stock**: replicano il valore delle azioni senza assegnarle davvero. Alla scadenza si riceve un importo in denaro pari al valore, o all'incremento di valore, delle azioni virtuali.
 - **LTI monetario**: un premio in denaro legato a obiettivi pluriennali, per esempio l'EBITDA cumulato su tre anni.
 - **Retention bonus**: un importo riconosciuto a chi resta fino a una certa data, di solito in momenti specifici come un'acquisizione o una riorganizzazione.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Strumenti di incentivazione di lungo termine a confronto</caption>
+<thead><tr><th>Strumento</th><th>Cosa riceve il beneficiario</th><th>Diluizione</th><th>Adatto alle non quotate</th></tr></thead>
+<tbody>
+<tr><td>Stock option</td><td>Diritto di acquistare azioni a un prezzo fissato</td><td>Sì</td><td><span class="pill warn">Con attenzione</span></td></tr>
+<tr><td>Restricted / performance share</td><td>Azioni a fine periodo, eventualmente legate a obiettivi</td><td>Sì</td><td><span class="pill warn">Con attenzione</span></td></tr>
+<tr class="hl"><td>Phantom shares</td><td>Denaro pari al valore o alla crescita di azioni virtuali</td><td>No</td><td><span class="pill ok">Sì</span></td></tr>
+<tr><td>LTI monetario</td><td>Denaro legato a obiettivi pluriennali</td><td>No</td><td><span class="pill ok">Sì</span></td></tr>
+<tr><td>Retention bonus</td><td>Denaro se si resta fino a una data</td><td>No</td><td><span class="pill ok">Sì, per momenti specifici</span></td></tr>
+</tbody></table></div><p class="tbl-note">Il trattamento fiscale e legale varia da paese a paese e va verificato prima del lancio.</p></div>
 
 ## Per le aziende non quotate
 

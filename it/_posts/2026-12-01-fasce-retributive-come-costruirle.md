@@ -4,6 +4,13 @@ description: "Come costruire fasce retributive (salary bands) solide: punto medi
 tag: Job Architecture
 date: 2026-12-01 10:30:00 +0100
 translation: /blog/salary-bands-how-to-build-them/
+rank: 1
+cluster: c3
+key_points:
+  - "Una fascia ha un minimo, un punto medio ancorato al mercato e un massimo."
+  - "L'ampiezza cresce con il livello: più stretta per i ruoli d'ingresso, più larga per quelli senior."
+  - "Un po' di sovrapposizione tra livelli è normale; troppa rende inutili le promozioni."
+  - "Le fasce funzionano solo con regole chiare per chi ne resta fuori."
 ---
 
 Le fasce retributive sono il punto in cui la job architecture diventa concreta. Dicono quanto può guadagnare una persona in un certo livello, dal minimo al massimo, e permettono di prendere decisioni coerenti su assunzioni, aumenti e promozioni. Con la Direttiva UE 2023/970, che chiede di comunicare ai candidati la retribuzione iniziale o la fascia prevista, diventano anche un obbligo di fatto.
@@ -13,6 +20,17 @@ Le fasce retributive sono il punto in cui la job architecture diventa concreta. 
 - **Punto medio (midpoint)**: la retribuzione di riferimento per chi ricopre pienamente il ruolo. Di solito si ancora al mercato, per esempio alla mediana di un [benchmark]({{ '/it/blog/benchmark-retributivi-p25-p50-p75/' | relative_url }}).
 - **Minimo e massimo**: i limiti entro cui si muove la retribuzione nel livello.
 - **Ampiezza (range spread)**: la distanza tra minimo e massimo, espressa come percentuale del minimo.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Gli elementi di una fascia, con un esempio</caption>
+<thead><tr><th>Elemento</th><th>Definizione</th><th>Esempio</th></tr></thead>
+<tbody>
+<tr><td>Minimo</td><td>Retribuzione più bassa per chi ricopre pienamente il ruolo</td><td>40.000 €</td></tr>
+<tr class="hl"><td>Punto medio</td><td>Riferimento di mercato per una persona pienamente competente</td><td>48.000 €</td></tr>
+<tr><td>Massimo</td><td>Retribuzione più alta per il ruolo senza promozione</td><td>56.000 €</td></tr>
+<tr><td>Ampiezza</td><td>(massimo − minimo) ÷ minimo</td><td>40%</td></tr>
+<tr><td>Compa-ratio</td><td>Retribuzione ÷ punto medio</td><td>46.500 ÷ 48.000 = 0,97</td></tr>
+</tbody></table></div></div>
 
 ## Quanto deve essere ampia una fascia
 

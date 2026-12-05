@@ -4,6 +4,13 @@ description: "Quando un divario retributivo di genere supera il 5% scatta la val
 tag: Pay Transparency
 date: 2026-12-01 10:50:00 +0100
 translation: /blog/pay-gap-above-5-percent/
+rank: 5
+cluster: c1
+key_points:
+  - "La soglia del 5% si applica a ogni categoria di lavoratori, non al divario aziendale."
+  - "La valutazione congiunta richiede tre condizioni: divario del 5%+, nessuna giustificazione oggettiva, nessuna correzione entro sei mesi."
+  - "Un divario aziendale alto può andare bene; uno dello 0% può nascondere divari nelle categorie."
+  - "Usate i sei mesi dopo il report per spiegare o correggere."
 ---
 
 La soglia del 5% è la parte della Direttiva UE 2023/970 di cui si parla di più, e anche quella più fraintesa. Molti la leggono come "se il nostro gender pay gap supera il 5% abbiamo un problema". Non funziona così, e capire la differenza cambia completamente il modo di prepararsi.
@@ -17,6 +24,16 @@ L'articolo 10 prevede la valutazione congiunta delle retribuzioni quando si veri
 3. il divario non è stato corretto entro sei mesi dalla comunicazione dei dati.
 
 Il punto chiave è il primo: la soglia si misura categoria per categoria, non sull'azienda nel suo insieme.
+
+<div class="tbl"><div class="tbl-s"><table>
+<caption>Divario aziendale e divario di categoria: quando serve la valutazione congiunta</caption>
+<thead><tr><th>Situazione</th><th>Divario aziendale</th><th>Categoria peggiore</th><th>Valutazione congiunta?</th></tr></thead>
+<tbody>
+<tr><td>Donne concentrate nei ruoli meno pagati, parità dentro i ruoli</td><td>15%</td><td>2%</td><td><span class="pill ok">No</span></td></tr>
+<tr><td>Azienda equilibrata, una categoria con divario non spiegato, corretto in 4 mesi</td><td>0,5%</td><td>7%</td><td><span class="pill ok">No</span></td></tr>
+<tr class="hl"><td>Come sopra, non corretto entro sei mesi</td><td>0,5%</td><td>7%</td><td><span class="pill bad">Sì</span></td></tr>
+<tr><td>Divario di categoria del 6%, spiegato da un'indennità di turno documentata</td><td>4%</td><td>6%</td><td><span class="pill ok">No</span></td></tr>
+</tbody></table></div><p class="tbl-note">Situazioni illustrative.</p></div>
 
 ## Un'azienda con un gap del 15% può essere a posto, una con lo 0% no
 
