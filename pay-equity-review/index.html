@@ -1,0 +1,73 @@
+---
+layout: base
+lang: en
+permalink: /pay-equity-review/
+full_title: "Pay Equity Review Statement | Ovoral"
+description: "A dated statement that describes the scope, method and outcome of a pay equity review by Ovoral, which a company can choose to quote. Not a certification or a seal."
+meta_description: "The Ovoral Pay Equity Review Statement: a dated summary of scope, method and outcome of your pay equity review. Clear, honest, not a certification."
+translation: /it/pay-equity-review/
+---
+<section class="ptc-hero">
+  <div class="wrap pr-hero">
+    <div class="ptc-intro">
+      <span class="eyebrow">Pay Equity Review Statement</span>
+      <h1 class="sr-title">Show the work, <strong>not a badge.</strong></h1>
+      <p class="lead">When a review is complete, we issue a dated statement that says what was reviewed, how, and what came out of it. You decide whether to quote it on your careers page, in your ESG report or to investors.</p>
+      <p class="pr-hint">Below: an example statement for a fictional company. Switch between the two outcomes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap pr-wrap">
+    <div class="pr-toggle reveal" role="group" aria-label="Example outcome">
+      <button type="button" data-o="a" aria-pressed="true">No unexplained gap ≥ 5%</button>
+      <button type="button" data-o="b" aria-pressed="false">Gap found, plan in place</button>
+    </div>
+    <article class="pr-doc reveal" aria-live="polite">
+      <header><img src="/assets/logo-ovoral.png" alt="Ovoral" width="110" height="22"><span>Pay Equity Review Statement</span></header>
+      <dl>
+        <div><dt>Company</dt><dd>Example Manufacturing S.p.A. <em>(fictional)</em></dd></div>
+        <div><dt>Scope</dt><dd>All 412 employees of the Italian entity, pay year 2026</dd></div>
+        <div><dt>Method</dt><dd>Seven indicators of Article 9, Directive (EU) 2023/970; 9 categories of workers built from a gender-neutral job evaluation; analysis of objective factors</dd></div>
+        <div><dt>Data</dt><dd>Pseudonymised payroll extract, validated with the company's payroll team</dd></div>
+        <div class="pr-out" data-show="a"><dt>Outcome</dt><dd><b>No category shows an unexplained gender pay gap of 5% or more.</b> Two categories show raw gaps above 5%, fully explained by documented, objective factors.</dd></div>
+        <div class="pr-out" data-show="b" hidden><dt>Outcome</dt><dd><b>One category shows an unexplained gap of 6.4%.</b> A remediation plan was approved on 15 March 2027, with adjustments to be applied in the next pay review and a re-check by 30 September 2027.</dd></div>
+        <div><dt>Date</dt><dd>Issued 31 March 2027 · refers to 2026 data only</dd></div>
+      </dl>
+      <footer>This statement describes a review carried out by Ovoral on the data provided. It is not a certification, an accreditation or a legal opinion, and it does not replace any reporting required by law.</footer>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why a statement and not a seal</span>
+      <h2>Credible because it's <strong>specific.</strong></h2>
+    </div>
+    <div class="us-trust-g">
+      <div class="reveal"><h3>Dated and scoped</h3><p>It refers to one entity, one year and one data set. Nobody can stretch it to mean more than it says.</p></div>
+      <div class="reveal"><h3>Method in plain sight</h3><p>Anyone reading it sees how the review was done and against which rules.</p></div>
+      <div class="reveal"><h3>Honest about outcomes</h3><p>A gap with a credible plan is a valid result. Saying so builds more trust than a logo.</p></div>
+      <div class="reveal"><h3>Not a certification</h3><p>In Italy, gender equality certification under UNI/PdR 125 is issued by accredited bodies. This statement doesn't compete with it or imitate it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="us-endsec">
+  <div class="wrap"><div class="us-end reveal">
+    <div><h3>Planning a pay equity review?</h3><p>The statement comes with our pay equity audit. Ask us about scope and timing.</p></div>
+    <a class="btn" href="mailto:hello@ovoral.com?subject=Pay%20equity%20review">Contact us</a>
+  </div></div>
+</section>
+
+<script>
+(function () {
+  var bs = document.querySelectorAll('.pr-toggle button');
+  bs.forEach(function (b) { b.addEventListener('click', function () {
+    bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.querySelectorAll('.pr-out').forEach(function (o) { o.hidden = o.dataset.show !== b.dataset.o; });
+  }); });
+})();
+</script>
