@@ -2,16 +2,16 @@
 layout: base
 ---
 {%- if page.lang == "it" -%}
-  {%- assign cn = "Pay Transparency UE e divario retributivo|Regno Unito, UE e cross-border|Job architecture e fasce retributive|Benchmark, costo del lavoro e incentivi|Executive compensation" | split: "|" -%}
-  {%- assign cd = "Calcolo del divario, valutazione congiunta, annunci, richieste dei dipendenti, sanzioni: tutto ciò che serve per la Direttiva 2023/970.|Gender pay gap UK, equality action plan e gruppi con sedi su entrambi i fronti.|Pesatura dei ruoli, livelli, fasce e compa-ratio: come si costruisce una struttura retributiva che regge.|Percentili di mercato, costo reale del lavoro, MBO e incentivi commerciali che funzionano.|Pay mix, incentivi di lungo termine e say on pay: come si costruiscono e si governano i pacchetti dei manager." | split: "|" -%}
+  {%- assign cn = "Pay Transparency UE e divario retributivo|Regno Unito, UE e cross-border|Job architecture e fasce retributive|Benchmark, costo del lavoro e incentivi|Executive compensation|Aziende USA in Europa" | split: "|" -%}
+  {%- assign cd = "Calcolo del divario, valutazione congiunta, annunci, richieste dei dipendenti, sanzioni: tutto ciò che serve per la Direttiva 2023/970.|Gender pay gap UK, equality action plan e gruppi con sedi su entrambi i fronti.|Pesatura dei ruoli, livelli, fasce e compa-ratio: come si costruisce una struttura retributiva che regge.|Percentili di mercato, costo reale del lavoro, MBO e incentivi commerciali che funzionano.|Pay mix, incentivi di lungo termine e say on pay: come si costruiscono e si governano i pacchetti dei manager.|Leggi USA sulla trasparenza retributiva e Direttiva UE: cosa cambia per le aziende americane con team in Europa." | split: "|" -%}
   {%- assign all = "Tutti" -%}{%- assign ib = "Calcolo interattivo" -%}{%- assign rd = "Leggi l'articolo" -%}{%- assign art = "articoli" -%}{%- assign exp = "Esplora" -%}
 {%- else -%}
-  {%- assign cn = "EU Pay Transparency & Gender Pay Gap|UK vs EU & Cross-Border|Job Architecture & Salary Bands|Benchmarking, Labour Cost & Incentives|Executive Compensation" | split: "|" -%}
-  {%- assign cd = "Calculating the gap, joint pay assessments, job ads, employee requests, penalties: everything Directive 2023/970 asks for.|UK gender pay gap reporting, equality action plans and groups operating on both sides.|Job evaluation, levels, salary bands and compa-ratio: how to build a pay structure that holds up.|Market percentiles, the real cost of labour, MBO and sales incentives that work.|Pay mix, long-term incentives and say on pay: how executive packages are built and governed." | split: "|" -%}
+  {%- assign cn = "EU Pay Transparency & Gender Pay Gap|UK vs EU & Cross-Border|Job Architecture & Salary Bands|Benchmarking, Labour Cost & Incentives|Executive Compensation|US Employers in Europe" | split: "|" -%}
+  {%- assign cd = "Calculating the gap, joint pay assessments, job ads, employee requests, penalties: everything Directive 2023/970 asks for.|UK gender pay gap reporting, equality action plans and groups operating on both sides.|Job evaluation, levels, salary bands and compa-ratio: how to build a pay structure that holds up.|Market percentiles, the real cost of labour, MBO and sales incentives that work.|Pay mix, long-term incentives and say on pay: how executive packages are built and governed.|US salary transparency laws vs the EU Directive: what changes for US companies with teams in Europe and the UK." | split: "|" -%}
   {%- assign all = "All" -%}{%- assign ib = "Interactive calculator" -%}{%- assign rd = "Read the article" -%}{%- assign art = "articles" -%}{%- assign exp = "Explore" -%}
 {%- endif -%}
 {%- assign mine = site.posts | where: "lang", page.lang -%}
-{%- assign order = "1,3,4,5,2" | split: "," -%}
+{%- if page.lang == "it" -%}{%- assign order = "1,3,4,5,2" | split: "," -%}{%- else -%}{%- assign order = "1,3,4,5,2,6" | split: "," -%}{%- endif -%}
 <section class="blog-hero">
   <div class="wrap">
     <span class="eyebrow">Insights</span>
@@ -57,6 +57,6 @@ layout: base
   function show(f){ chips.forEach(function(c){c.classList.toggle('on',c.getAttribute('data-f')===f);}); secs.forEach(function(s){s.style.display=(f==='all'||s.getAttribute('data-c')===f)?'':'none';}); }
   chips.forEach(function(c){c.addEventListener('click',function(){var f=c.getAttribute('data-f'); show(f); history.replaceState(null,'',f==='all'?location.pathname:'#'+f);});});
   document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var f=a.getAttribute('data-go');show(f);history.replaceState(null,'','#'+f);document.querySelector('.cl-chips').scrollIntoView({behavior:'smooth',block:'start'});});});
-  var h=location.hash.replace('#',''); if(/^c[1-5]$/.test(h)) show(h);
+  var h=location.hash.replace('#',''); if(/^c[1-6]$/.test(h)) show(h);
 })();
 </script>

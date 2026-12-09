@@ -1,0 +1,73 @@
+---
+layout: base
+lang: it
+permalink: /it/pay-equity-review/
+full_title: "Pay Equity Review Statement: la dichiarazione sulla revisione retributiva | Ovoral"
+description: "Una dichiarazione datata che descrive perimetro, metodo ed esito della revisione sulla parità retributiva svolta da Ovoral, che l'azienda può scegliere di citare. Non è una certificazione né un sigillo."
+meta_description: "Pay Equity Review Statement di Ovoral: perimetro, metodo ed esito della revisione sulla parità retributiva. Chiara, verificabile, non è una certificazione."
+translation: /pay-equity-review/
+---
+<section class="ptc-hero">
+  <div class="wrap pr-hero">
+    <div class="ptc-intro">
+      <span class="eyebrow">Pay Equity Review Statement</span>
+      <h1 class="sr-title">Mostrare il lavoro, <strong>non un bollino.</strong></h1>
+      <p class="lead">A fine revisione rilasciamo una dichiarazione datata che dice cosa è stato analizzato, come, e con quale esito. Siete voi a decidere se citarla nella pagina Lavora con noi, nel report ESG o con gli investitori.</p>
+      <p class="pr-hint">Qui sotto: un esempio per un'azienda fittizia. Passate da un esito all'altro.</p>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap pr-wrap">
+    <div class="pr-toggle reveal" role="group" aria-label="Esito di esempio">
+      <button type="button" data-o="a" aria-pressed="true">Nessun divario non spiegato ≥ 5%</button>
+      <button type="button" data-o="b" aria-pressed="false">Divario trovato, piano avviato</button>
+    </div>
+    <article class="pr-doc reveal" aria-live="polite">
+      <header><img src="/assets/logo-ovoral.png" alt="Ovoral" width="110" height="22"><span>Pay Equity Review Statement</span></header>
+      <dl>
+        <div><dt>Azienda</dt><dd>Example Manufacturing S.p.A. <em>(fittizia)</em></dd></div>
+        <div><dt>Perimetro</dt><dd>Tutti i 412 dipendenti dell'entità italiana, anno retributivo 2026</dd></div>
+        <div><dt>Metodo</dt><dd>Sette indicatori dell'articolo 9 della Direttiva (UE) 2023/970; 9 categorie di lavoratori costruite su una pesatura neutra rispetto al genere; analisi dei fattori oggettivi</dd></div>
+        <div><dt>Dati</dt><dd>Estratto payroll pseudonimizzato, validato con il team payroll dell'azienda</dd></div>
+        <div class="pr-out" data-show="a"><dt>Esito</dt><dd><b>Nessuna categoria presenta un divario retributivo di genere non spiegato del 5% o più.</b> Due categorie hanno divari grezzi sopra il 5%, interamente spiegati da fattori oggettivi documentati.</dd></div>
+        <div class="pr-out" data-show="b" hidden><dt>Esito</dt><dd><b>Una categoria presenta un divario non spiegato del 6,4%.</b> Il 15 marzo 2027 è stato approvato un piano di rimedio, con adeguamenti nella prossima revisione salariale e nuova verifica entro il 30 settembre 2027.</dd></div>
+        <div><dt>Data</dt><dd>Rilasciata il 31 marzo 2027 · riferita solo ai dati 2026</dd></div>
+      </dl>
+      <footer>Questa dichiarazione descrive una revisione svolta da Ovoral sui dati forniti. Non è una certificazione, un accreditamento né un parere legale, e non sostituisce alcun report previsto dalla legge.</footer>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Perché una dichiarazione e non un sigillo</span>
+      <h2>Credibile perché <strong>precisa.</strong></h2>
+    </div>
+    <div class="us-trust-g">
+      <div class="reveal"><h3>Datata e circoscritta</h3><p>Riguarda un'entità, un anno e un insieme di dati. Nessuno può farle dire più di quello che dice.</p></div>
+      <div class="reveal"><h3>Metodo in chiaro</h3><p>Chi la legge vede come è stata fatta la revisione e rispetto a quali regole.</p></div>
+      <div class="reveal"><h3>Onesta sugli esiti</h3><p>Un divario con un piano credibile è un risultato valido. Dirlo crea più fiducia di un logo.</p></div>
+      <div class="reveal"><h3>Non è una certificazione</h3><p>In Italia la certificazione della parità di genere UNI/PdR 125 è rilasciata da organismi accreditati. Questa dichiarazione non la sostituisce e non la imita.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="us-endsec">
+  <div class="wrap"><div class="us-end reveal">
+    <div><h3>State pensando a una revisione retributiva?</h3><p>La dichiarazione è inclusa nel nostro audit sulla parità retributiva. Chiedeteci perimetro e tempi.</p></div>
+    <a class="btn" href="mailto:hello@ovoral.com?subject=Revisione%20parit%C3%A0%20retributiva">Contattaci</a>
+  </div></div>
+</section>
+
+<script>
+(function () {
+  var bs = document.querySelectorAll('.pr-toggle button');
+  bs.forEach(function (b) { b.addEventListener('click', function () {
+    bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    document.querySelectorAll('.pr-out').forEach(function (o) { o.hidden = o.dataset.show !== b.dataset.o; });
+  }); });
+})();
+</script>

@@ -5,7 +5,14 @@ burger.addEventListener('click', () => {
   const open = header.classList.toggle('open');
   burger.setAttribute('aria-expanded', open);
 });
-document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => {
+document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', e => {
+  if (a.classList.contains('dd-t') && window.matchMedia('(max-width: 820px)').matches) {
+    e.preventDefault();
+    const li = a.parentElement, open = !li.classList.contains('open');
+    document.querySelectorAll('.menu .dd.open').forEach(x => x.classList.remove('open'));
+    li.classList.toggle('open', open);
+    return;
+  }
   header.classList.remove('open');
   burger.setAttribute('aria-expanded', 'false');
 }));

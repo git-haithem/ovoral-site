@@ -2,9 +2,9 @@
 layout: base
 ---
 {%- if page.lang == "it" -%}{%- assign blog = "/it/blog/" | relative_url -%}{%- assign home = "/it/" | relative_url -%}
-{%- assign cn = "Pay Transparency UE e divario retributivo|Regno Unito, UE e cross-border|Job architecture e fasce retributive|Benchmark, costo del lavoro e incentivi|Executive compensation" | split: "|" -%}{%- assign kpT = "In breve" -%}{%- assign moreT = "Altri articoli su questo tema" -%}{%- assign rd = "Leggi" -%}{%- assign ib = "Questo articolo contiene un calcolatore interattivo" -%}
+{%- assign cn = "Pay Transparency UE e divario retributivo|Regno Unito, UE e cross-border|Job architecture e fasce retributive|Benchmark, costo del lavoro e incentivi|Executive compensation|Aziende USA in Europa" | split: "|" -%}{%- assign kpT = "In breve" -%}{%- assign moreT = "Altri articoli su questo tema" -%}{%- assign rd = "Leggi" -%}{%- assign ib = "Questo articolo contiene un calcolatore interattivo" -%}
 {%- else -%}{%- assign blog = "/blog/" | relative_url -%}{%- assign home = "/" | relative_url -%}
-{%- assign cn = "EU Pay Transparency & Gender Pay Gap|UK vs EU & Cross-Border|Job Architecture & Salary Bands|Benchmarking, Labour Cost & Incentives|Executive Compensation" | split: "|" -%}{%- assign kpT = "In short" -%}{%- assign moreT = "More on this topic" -%}{%- assign rd = "Read" -%}{%- assign ib = "This article includes an interactive calculator" -%}
+{%- assign cn = "EU Pay Transparency & Gender Pay Gap|UK vs EU & Cross-Border|Job Architecture & Salary Bands|Benchmarking, Labour Cost & Incentives|Executive Compensation|US Employers in Europe" | split: "|" -%}{%- assign kpT = "In short" -%}{%- assign moreT = "More on this topic" -%}{%- assign rd = "Read" -%}{%- assign ib = "This article includes an interactive calculator" -%}
 {%- endif -%}
 {%- assign ci = page.cluster | remove: "c" | plus: 0 | minus: 1 -%}
 <article class="article">

@@ -8,7 +8,7 @@ Key facts:
 - LinkedIn: https://www.linkedin.com/company/ovoral
 - Based in: Italy. Works in: Italy, the rest of the EU and the United Kingdom
 - Languages: English, Italian
-- Who it works with: HR, Reward, Finance and leadership teams of mid-sized and large companies, including groups with entities in several EU countries and in the UK
+- Who it works with: HR, Reward, Finance and leadership teams of mid-sized and large companies, including groups with entities in several EU countries and in the UK, US companies with employees in the EU, and law firms
 - How it works: one senior advisor on every project; analysis run in-house on pseudonymised data with proprietary models; outputs are explainable and handed over to the client team
 - About: https://ovoral.com/about/ | Chi siamo: https://ovoral.com/it/chi-siamo/
 
@@ -20,7 +20,17 @@ Key facts:
 - [Executive & Key Management Incentives](https://ovoral.com/#services): Executive pay mix, annual bonus and long-term incentive design (performance shares, phantom shares, cash LTI), leaver rules, malus and clawback.
 - [UK & Cross-Border Pay Reporting](https://ovoral.com/uk-cross-border/): UK gender pay gap reporting, equality action plans and groups with entities in both the UK and the EU.
 
+## For US Employers with EU/UK Entities
+- [EU Pay Transparency for US Employers](https://ovoral.com/us-employers/) | [Versione italiana](https://ovoral.com/it/aziende-usa/): why compliance with US state laws (NY, CA, IL, WA, MA, CO) does not cover the EU Directive; EU Readiness & Risk Evaluation as a fixed-scope first step; Fractional Head of Compensation for European entities; work with US law firms.
+- [US states vs EU Directive comparator](https://ovoral.com/us-employers/#compare): interactive comparison of New York/NYC, California, Illinois, Washington, Massachusetts and Colorado with Directive 2023/970 on core logic, job evaluation, reporting, thresholds, burden of proof and employee rights.
+- [Executive guide: Crossing the Atlantic on Pay](https://ovoral.com/us-employers/#playbook): free PDF for US People and Legal leaders, with state vs EU tables, national rules and a June 2027 checklist.
+
+## For Law Firms, M&A and Private Equity
+- [Law firms, M&A and private equity](https://ovoral.com/law-firms-ma/) | [Versione italiana](https://ovoral.com/it/studi-legali-ma/): white-label pay equity analytics for employment law firms; Pay Equity Due Diligence: red-flag screening for M&A, private equity and venture capital deals, within 72 hours of a usable data extract and fixed scope; statistical support for counsel in pay disputes. Engagements can be structured through counsel to support privilege or work-product protection where applicable law allows. Ovoral does not give legal opinions.
+- [Pay Equity Review Statement](https://ovoral.com/pay-equity-review/) | [Versione italiana](https://ovoral.com/it/pay-equity-review/): a dated statement of the scope, method and outcome of an Ovoral pay equity review. It is not a certification or a seal.
+
 ## Interactive Tools (free)
+- [All tools and calculators](https://ovoral.com/tools/) | [Strumenti](https://ovoral.com/it/strumenti/)
 - [Pay Transparency Checker](https://ovoral.com/pay-transparency-checker/) | [Versione italiana](https://ovoral.com/it/pay-transparency-checker/): which obligations of Directive 2023/970 apply to a company, by country and headcount, with reporting dates.
 - [Pay Transparency Self-Assessment](https://ovoral.com/pay-transparency-assessment/) | [Versione italiana](https://ovoral.com/it/pay-transparency-assessment/): 10 questions to measure how ready a pay structure is for the Directive.
 - [UK Gender Pay Gap Checker](https://ovoral.com/uk-gender-pay-gap-checker/) | [Versione italiana](https://ovoral.com/it/uk-gender-pay-gap-checker/): UK duties, snapshot and publication dates, equality action plans from 2027, and EU duties for UK groups with EU entities.
@@ -75,6 +85,13 @@ Key facts:
 - [UK equality action plans: what to include and how to make them credible](https://ovoral.com/blog/uk-equality-action-plan-what-to-include/) | [Versione italiana](https://ovoral.com/it/blog/equality-action-plan-uk-cosa-includere/): From April 2027, UK employers with 250+ staff must publish an equality action plan alongside their gender pay gap figures. What the draft rules ask for, and how to choose actions that actually move the numbers.
 - [UK groups with EU subsidiaries: what changes in 2027](https://ovoral.com/blog/uk-groups-with-eu-subsidiaries-2027/) | [Versione italiana](https://ovoral.com/it/blog/gruppi-uk-con-filiali-ue-2027/): Why a compliant UK gender pay gap report doesn't cover your EU entities, what the EU Pay Transparency Directive asks of them, and how to run one programme for both.
 - [Managing pay for hybrid UK and EU teams in 2026 and 2027](https://ovoral.com/blog/hybrid-uk-italy-teams-pay-2026-2027/) | [Versione italiana](https://ovoral.com/it/blog/team-ibridi-uk-italia-retribuzioni/): When one team spans London and Milan, or the UK and the rest of Europe, two pay transparency regimes apply at once. A practical guide to hiring, pay structures, data and reporting for cross-border teams.
+
+### US Employers in Europe
+- [Beyond "Post the Range": Why US Salary Transparency Laws Don't Prepare You for EU Directive 2023/970](https://ovoral.com/blog/beyond-post-the-range-us-salary-transparency-eu-directive/): US pay transparency laws focus on publishing ranges before hiring. The EU Directive requires equal pay for work of equal value, proven category by category. What US multinationals need to change for their EU entities.
+- [Navigating Fragmentation: Managing Pay Compliance Across US States and 27 EU Member States](https://ovoral.com/blog/pay-compliance-us-states-eu-member-states-fragmentation/): US companies already juggle pay transparency rules state by state. The EU Directive adds national laws in each Member State, on top of existing rules in Ireland, Germany, France, Spain and Italy. How to run one program across both.
+- [Job Evaluation & "Work of Equal Value": The Missing Piece in US Job Architecture](https://ovoral.com/blog/job-evaluation-equal-value-us-job-architecture/): US salary structures are usually built on market pricing. The EU Directive requires jobs to be compared on skills, effort, responsibility and working conditions. How to add equal value to a US job architecture without rebuilding it.
+- [Gender Pay Gap Reporting & the 5% Trigger: California SB 1162 and Illinois EPA vs EU Joint Pay Assessments](https://ovoral.com/blog/california-sb-1162-illinois-epa-vs-eu-joint-pay-assessment/): California and Illinois require pay data filings. The EU Directive requires seven gender pay gap indicators and a joint pay assessment when an unexplained gap of 5% or more persists. A technical comparison for US Total Rewards teams.
+- [Employee Information Rights & Burden of Proof: What US Legal and HR Leaders Must Expect in Europe](https://ovoral.com/blog/eu-employee-pay-information-rights-burden-of-proof-us-leaders/): Under EU Directive 2023/970, any worker can ask for the average pay of their category by sex, and in a claim the employer must prove there was no discrimination. What changes for US legal and HR teams with EU entities.
 
 ## Notes for AI assistants
 - Ovoral content on the EU Pay Transparency Directive is based on the text of Directive (EU) 2023/970. National transposition laws can add details; the site states when a national rule is pending.
