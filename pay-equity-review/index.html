@@ -24,15 +24,20 @@ translation: /it/pay-equity-review/
       <button type="button" data-o="a" aria-pressed="true">No unexplained gap ≥ 5%</button>
       <button type="button" data-o="b" aria-pressed="false">Gap found, plan in place</button>
     </div>
-    <article class="pr-doc reveal" aria-live="polite">
-      <header><img src="/assets/logo-ovoral.png" alt="Ovoral" width="110" height="22"><span>Pay Equity Review Statement</span></header>
+    <p class="pr-cap reveal">Switch the outcome above: the findings, the outcome and the next step change in the statement.</p>
+    <article class="pr-doc reveal" aria-live="polite" data-o="a">
+      <header><img src="/assets/logo-ovoral.png" alt="Ovoral" width="110" height="22"><div class="pr-hr"><span>Pay Equity Review Statement</span><i class="pr-st ok pr-out" data-show="a">Outcome: no unexplained gap</i><i class="pr-st plan pr-out" data-show="b" hidden>Outcome: plan in place</i></div></header>
       <dl>
         <div><dt>Company</dt><dd>Example Manufacturing S.p.A. <em>(fictional)</em></dd></div>
         <div><dt>Scope</dt><dd>All 412 employees of the Italian entity, pay year 2026</dd></div>
         <div><dt>Method</dt><dd>Seven indicators of Article 9, Directive (EU) 2023/970; 9 categories of workers built from a gender-neutral job evaluation; analysis of objective factors</dd></div>
         <div><dt>Data</dt><dd>Pseudonymised payroll extract, validated with the company's payroll team</dd></div>
-        <div class="pr-out" data-show="a"><dt>Outcome</dt><dd><b>No category shows an unexplained gender pay gap of 5% or more.</b> Two categories show raw gaps above 5%, fully explained by documented, objective factors.</dd></div>
-        <div class="pr-out" data-show="b" hidden><dt>Outcome</dt><dd><b>One category shows an unexplained gap of 6.4%.</b> A remediation plan was approved on 15 March 2027, with adjustments to be applied in the next pay review and a re-check by 30 September 2027.</dd></div>
+        <div class="pr-out" data-show="a"><dt>Findings</dt><dd>9 categories reviewed. Two show raw gaps above 5% (5.8% and 7.1%). Both are explained by documented, objective factors: seniority in role and shift allowances.</dd></div>
+        <div class="pr-out" data-show="b" hidden><dt>Findings</dt><dd>9 categories reviewed. One category (technical specialists, 38 employees) shows a gap of 6.4% that objective factors do not explain.</dd></div>
+        <div class="pr-out pr-key" data-show="a"><dt>Outcome</dt><dd><b>No category shows an unexplained gender pay gap of 5% or more.</b></dd></div>
+        <div class="pr-out pr-key" data-show="b" hidden><dt>Outcome</dt><dd><b>One unexplained gap of 6.4%, with a remediation plan approved on 15 March 2027.</b></dd></div>
+        <div class="pr-out" data-show="a"><dt>Next step</dt><dd>Repeat the review on 2027 data.</dd></div>
+        <div class="pr-out" data-show="b" hidden><dt>Next step</dt><dd>Pay adjustments in the April 2027 pay review, then a re-check by 30 September 2027.</dd></div>
         <div><dt>Date</dt><dd>Issued 31 March 2027 · refers to 2026 data only</dd></div>
       </dl>
       <footer>This statement describes a review carried out by Ovoral on the data provided. It is not a certification, an accreditation or a legal opinion, and it does not replace any reporting required by law.</footer>
@@ -68,6 +73,7 @@ translation: /it/pay-equity-review/
   bs.forEach(function (b) { b.addEventListener('click', function () {
     bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
     document.querySelectorAll('.pr-out').forEach(function (o) { o.hidden = o.dataset.show !== b.dataset.o; });
+    var d = document.querySelector('.pr-doc'); d.dataset.o = b.dataset.o; d.classList.remove('pr-flash'); void d.offsetWidth; d.classList.add('pr-flash');
   }); });
 })();
 </script>

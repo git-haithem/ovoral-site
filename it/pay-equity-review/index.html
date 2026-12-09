@@ -24,15 +24,20 @@ translation: /pay-equity-review/
       <button type="button" data-o="a" aria-pressed="true">Nessun divario non spiegato ≥ 5%</button>
       <button type="button" data-o="b" aria-pressed="false">Divario trovato, piano avviato</button>
     </div>
-    <article class="pr-doc reveal" aria-live="polite">
-      <header><img src="/assets/logo-ovoral.png" alt="Ovoral" width="110" height="22"><span>Pay Equity Review Statement</span></header>
+    <p class="pr-cap reveal">Cambia l'esito qui sopra: nella dichiarazione cambiano risultati, esito e prossimo passo.</p>
+    <article class="pr-doc reveal" aria-live="polite" data-o="a">
+      <header><img src="/assets/logo-ovoral.png" alt="Ovoral" width="110" height="22"><div class="pr-hr"><span>Pay Equity Review Statement</span><i class="pr-st ok pr-out" data-show="a">Esito: nessun divario non spiegato</i><i class="pr-st plan pr-out" data-show="b" hidden>Esito: piano avviato</i></div></header>
       <dl>
         <div><dt>Azienda</dt><dd>Example Manufacturing S.p.A. <em>(fittizia)</em></dd></div>
         <div><dt>Perimetro</dt><dd>Tutti i 412 dipendenti dell'entità italiana, anno retributivo 2026</dd></div>
         <div><dt>Metodo</dt><dd>Sette indicatori dell'articolo 9 della Direttiva (UE) 2023/970; 9 categorie di lavoratori costruite su una pesatura neutra rispetto al genere; analisi dei fattori oggettivi</dd></div>
         <div><dt>Dati</dt><dd>Estratto payroll pseudonimizzato, validato con il team payroll dell'azienda</dd></div>
-        <div class="pr-out" data-show="a"><dt>Esito</dt><dd><b>Nessuna categoria presenta un divario retributivo di genere non spiegato del 5% o più.</b> Due categorie hanno divari grezzi sopra il 5%, interamente spiegati da fattori oggettivi documentati.</dd></div>
-        <div class="pr-out" data-show="b" hidden><dt>Esito</dt><dd><b>Una categoria presenta un divario non spiegato del 6,4%.</b> Il 15 marzo 2027 è stato approvato un piano di rimedio, con adeguamenti nella prossima revisione salariale e nuova verifica entro il 30 settembre 2027.</dd></div>
+        <div class="pr-out" data-show="a"><dt>Risultati</dt><dd>9 categorie analizzate. Due hanno divari grezzi sopra il 5% (5,8% e 7,1%), entrambi spiegati da fattori oggettivi documentati: anzianità nel ruolo e indennità di turno.</dd></div>
+        <div class="pr-out" data-show="b" hidden><dt>Risultati</dt><dd>9 categorie analizzate. Una categoria (specialisti tecnici, 38 dipendenti) ha un divario del 6,4% che i fattori oggettivi non spiegano.</dd></div>
+        <div class="pr-out pr-key" data-show="a"><dt>Esito</dt><dd><b>Nessuna categoria presenta un divario retributivo di genere non spiegato del 5% o più.</b></dd></div>
+        <div class="pr-out pr-key" data-show="b" hidden><dt>Esito</dt><dd><b>Un divario non spiegato del 6,4%, con un piano di rimedio approvato il 15 marzo 2027.</b></dd></div>
+        <div class="pr-out" data-show="a"><dt>Prossimo passo</dt><dd>Nuova revisione sui dati 2027.</dd></div>
+        <div class="pr-out" data-show="b" hidden><dt>Prossimo passo</dt><dd>Adeguamenti nella revisione salariale di aprile 2027, poi nuova verifica entro il 30 settembre 2027.</dd></div>
         <div><dt>Data</dt><dd>Rilasciata il 31 marzo 2027 · riferita solo ai dati 2026</dd></div>
       </dl>
       <footer>Questa dichiarazione descrive una revisione svolta da Ovoral sui dati forniti. Non è una certificazione, un accreditamento né un parere legale, e non sostituisce alcun report previsto dalla legge.</footer>
@@ -68,6 +73,7 @@ translation: /pay-equity-review/
   bs.forEach(function (b) { b.addEventListener('click', function () {
     bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
     document.querySelectorAll('.pr-out').forEach(function (o) { o.hidden = o.dataset.show !== b.dataset.o; });
+    var d = document.querySelector('.pr-doc'); d.dataset.o = b.dataset.o; d.classList.remove('pr-flash'); void d.offsetWidth; d.classList.add('pr-flash');
   }); });
 })();
 </script>

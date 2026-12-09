@@ -1258,7 +1258,18 @@ section:not(.soft) .lf-card { background: var(--soft); border-color: transparent
 .pr-doc dd { font-size: 15.5px; line-height: 1.6; color: #3D414C; }
 .pr-doc dd em { font-style: normal; color: var(--grey); }
 .pr-doc .pr-out dd b { color: var(--ink); }
-.pr-doc footer { margin-top: 18px; font-size: 12.5px; line-height: 1.55; color: var(--grey); }
+.pr-out[hidden] { display: none !important; }
+.pr-cap { font-size: 13.5px; color: var(--grey); margin: -6px 0 16px; }
+.pr-hr { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
+.pr-st { font-style: normal; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px; letter-spacing: .2px; }
+.pr-st.ok { background: #E7F6EE; color: #17794A; }
+.pr-st.plan { background: #FFF4DE; color: #9A6200; }
+.pr-doc .pr-key dd b { font-size: 17px; }
+.pr-doc[data-o="a"] .pr-key dd b { color: #17794A; }
+.pr-doc[data-o="b"] .pr-key dd b { color: #9A6200; }
+@keyframes prf { from { opacity: .35; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.pr-doc.pr-flash .pr-out:not([hidden]) { animation: prf .35s ease; }
+.pr-doc footer { background: none; padding: 0; border: 0; } .pr-doc footer { margin-top: 18px; font-size: 12.5px; line-height: 1.55; color: var(--grey); }
 @media (max-width: 640px) { .pr-doc { padding: 24px 20px 24px 24px; } .pr-doc dl > div { grid-template-columns: 1fr; gap: 4px; } }
 
 /* ===== Tools hub ===== */
