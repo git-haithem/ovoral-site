@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-18",
  "directive_reporting": [
   {
    "min": 250,
@@ -106,12 +106,12 @@
    },
    "status": "bill",
    "note": {
-    "en": "The ban on pay secrecy clauses already applies. The Labour Code amendment has passed first and second readings; adoption by end-2026 is uncertain.",
-    "it": "Il divieto di clausole di riservatezza retributiva è già in vigore. La modifica al Codice del lavoro ha superato prima e seconda lettura; l'approvazione entro fine 2026 è incerta."
+    "en": "The ban on pay secrecy clauses already applies. The Chamber of Deputies approved the Labour Code amendment on 9 December 2026; the Senate will examine it in 2027, so the planned 1 January 2027 start will slip by at least a month. The right to pay information and gap reporting are planned from 1 January 2028.",
+    "it": "Il divieto delle clausole di riservatezza sulla retribuzione è già in vigore. La Camera dei deputati ha approvato la modifica del Codice del lavoro il 9 dicembre 2026; il Senato la esaminerà nel 2027, quindi l'avvio previsto per il 1° gennaio 2027 slitterà di almeno un mese. Il diritto all'informazione sulle retribuzioni e la rendicontazione dei divari sono previsti dal 1° gennaio 2028."
    },
    "expected": {
-    "en": "Third reading pending",
-    "it": "In attesa della terza lettura"
+    "en": "Senate vote pending",
+    "it": "In attesa del voto del Senato"
    }
   },
   {
@@ -158,14 +158,33 @@
     "en": "Finland",
     "it": "Finlandia"
    },
-   "status": "bill",
+   "status": "inforce",
+   "lawname": "Act 1165/2026 amending the Equality Act",
+   "since": "2027-01-01",
    "note": {
-    "en": "Parliament approved the law on 11 November 2026; presidential confirmation is pending. Target entry into force: 1 January 2027.",
-    "it": "Il Parlamento ha approvato la legge l'11 novembre 2026; manca la conferma presidenziale. Entrata in vigore prevista: 1° gennaio 2027."
+    "en": "The law was signed on 11 December 2026 and applies from 1 January 2027, except gender pay gap reporting. Employers with 150 or more employees send pay data through the Incomes Register, and Statistics Finland calculates the indicators: the first results, on 2027 data, are due by 7 June 2028. Employers with 100 to 149 employees follow from 2031.",
+    "it": "La legge è stata firmata l'11 dicembre 2026 e si applica dal 1° gennaio 2027, tranne la rendicontazione sul divario retributivo. I datori di lavoro con 150 o più dipendenti inviano i dati retributivi tramite l'Incomes Register e Statistics Finland calcola gli indicatori: i primi risultati, sui dati 2027, sono previsti entro il 7 giugno 2028. I datori di lavoro tra 100 e 149 dipendenti seguono dal 2031."
    },
-   "expected": {
-    "en": "Expected 1 January 2027",
-    "it": "Prevista 1° gennaio 2027"
+   "reporting": [
+    {
+     "min": 250,
+     "freq": "annual",
+     "first": "2028-06-07"
+    },
+    {
+     "min": 150,
+     "freq": "3y",
+     "first": "2028-06-07"
+    },
+    {
+     "min": 100,
+     "freq": "3y",
+     "first": "2031-06-07"
+    }
+   ],
+   "repby": {
+    "en": "First pay gap results, calculated by Statistics Finland from Incomes Register data, due by {d}.",
+    "it": "Primi risultati sul divario retributivo, calcolati da Statistics Finland sui dati dell'Incomes Register, entro il {d}."
    }
   },
   {
@@ -417,8 +436,8 @@
    "lawname": "Labour Code amendment (recruitment)",
    "since": "2025-12-24",
    "note": {
-    "en": "Recruitment transparency applies since 24 December 2025: pay or range before hiring and no questions on pay history. Reporting is still to be transposed.",
-    "it": "La trasparenza in fase di selezione vale dal 24 dicembre 2025: retribuzione o fascia prima dell'assunzione e divieto di chiedere le retribuzioni precedenti. La rendicontazione deve ancora essere recepita."
+    "en": "Recruitment transparency applies since 24 December 2025: pay or range before hiring and no questions on pay history. The other obligations, including reporting, are in a government draft law, last revised on 4 December 2026 and not yet adopted.",
+    "it": "La trasparenza in fase di selezione vale dal 24 dicembre 2025: retribuzione o fascia prima dell'assunzione e divieto di chiedere le retribuzioni precedenti. Gli altri obblighi, compresa la rendicontazione, sono in un disegno di legge del governo, aggiornato il 4 dicembre 2026 e non ancora approvato."
    },
    "inforce": [
     "range",
@@ -518,24 +537,24 @@
    "lawname": "Royal Decree-Law 39/2026",
    "since": "2026-11-19",
    "note": {
-    "en": "In force since 19 November 2026. Job ads must state initial pay and the collective agreement. Reporting starts at 50 employees. As a decree-law, it must be validated by Congress. For companies with 50 to 99 employees, unexplained differences must be justified from 25% instead of 5%.",
-    "it": "In vigore dal 19 novembre 2026. Gli annunci devono indicare retribuzione iniziale e contratto collettivo. La rendicontazione parte da 50 dipendenti. Essendo un decreto-legge, deve essere convalidato dal Congresso. Per le aziende tra 50 e 99 dipendenti, le differenze vanno giustificate a partire dal 25% invece che dal 5%."
+    "en": "In force since 19 November 2026 and validated by Congress on 26 November 2026. Job ads must state initial pay and the collective agreement. Reporting starts at 50 employees. For companies with 50 to 99 employees, unexplained differences must be justified from 25% instead of 5%.",
+    "it": "In vigore dal 19 novembre 2026 e convalidato dal Congresso il 26 novembre 2026. Gli annunci devono indicare retribuzione iniziale e contratto collettivo. La rendicontazione parte da 50 dipendenti. Per le aziende tra 50 e 99 dipendenti, le differenze vanno giustificate a partire dal 25% invece che dal 5%."
    },
    "reporting": [
     {
      "min": 250,
      "freq": "annual",
-     "first": "2027-06-08"
+     "first": "2027-06-07"
     },
     {
      "min": 150,
      "freq": "3y",
-     "first": "2027-06-08"
+     "first": "2027-06-07"
     },
     {
      "min": 50,
      "freq": "3y",
-     "first": "2031-06-08"
+     "first": "2031-06-07"
     }
    ]
   },

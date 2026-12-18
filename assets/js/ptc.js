@@ -8,11 +8,11 @@
 
   var T = {
     en: {
-      choose: 'Select a country', status: { inforce: 'In force', partial: 'Partly in force', bill: 'Bill in progress', notyet: 'Not yet transposed', paused: 'Paused' },
+      choose: 'Select a country', status: { inforce: 'In force', adopted: 'Adopted, not yet in force', partial: 'Partly in force', bill: 'Bill in progress', notyet: 'Not yet transposed', paused: 'Paused' },
       size: function (n) { return n + ' employees'; },
-      law: 'National law', since: 'Applies since', reviewed: 'Last reviewed',
+      law: 'National law', since: 'Applies since', from: 'Applies from', reviewed: 'Last reviewed',
       firstDeadline: 'Your first deadline', nextStep: 'Next milestone',
-      nowLabel: 'Already applicable', nowSub: function (d) { return 'National rules apply since ' + d + '.'; },
+      nowLabel: 'Already applicable', nowSub: function (d, f) { return 'National rules apply ' + (f ? 'from ' : 'since ') + d + '.'; },
       reportBy: function (d) { return 'First gender pay gap report due by ' + d + '.'; },
       noLaw: 'No national deadline yet', noLawSub: 'The Directive deadline passed on 7 June 2026. National rules can arrive at any time, so preparing now is the safer route.',
       dirRef: function (d) { return 'Directive reference for your size: first report by ' + d + '.'; },
@@ -43,9 +43,9 @@
       bad: 'Enter a number of employees between 1 and 1,000,000.', all: 'All', months: ['January','February','March','April','May','June','July','August','September','October','November','December']
     },
     it: {
-      choose: 'Seleziona un paese', status: { inforce: 'In vigore', partial: 'In vigore in parte', bill: 'Disegno di legge in corso', notyet: 'Non ancora recepita', paused: 'Sospeso' },
+      choose: 'Seleziona un paese', status: { inforce: 'In vigore', adopted: 'Approvata, non ancora in vigore', partial: 'In vigore in parte', bill: 'Disegno di legge in corso', notyet: 'Non ancora recepita', paused: 'Sospeso' },
       size: function (n) { return n + ' dipendenti'; },
-      law: 'Legge nazionale', since: 'In vigore dal', reviewed: 'Ultimo aggiornamento',
+      law: 'Legge nazionale', since: 'In vigore dal', from: 'In vigore dal', reviewed: 'Ultimo aggiornamento',
       firstDeadline: 'La tua prima scadenza', nextStep: 'Prossimo passaggio',
       nowLabel: 'Già in vigore', nowSub: function (d) { return 'Le regole nazionali si applicano dal ' + d + '.'; },
       reportBy: function (d) { return 'Primo report sul divario retributivo entro il ' + d + '.'; },
@@ -113,6 +113,7 @@
     var partial = (c.inforce || []);
     var tiers = c.reporting || DATA.directive_reporting;
     var tier = tierFor(tiers, n);
+    var fut = !!(c.since && c.since > today);
 
     function genChip(key) {
       if (inforce || partial.indexOf(key) > -1) {
@@ -139,9 +140,12 @@
 
     // headline
     var big, sub;
-    if (inforce) {
-      if (tier && tier.first > today) { big = fmt(tier.first); sub = T.reportBy(fmt(tier.first)) + ' ' + T.nowSub(fmt(c.since)); }
-      else { big = T.nowLabel; sub = T.nowSub(fmt(c.since)); }
+    var repTxt = function (t) { return c.repby ? c.repby[L].replace('{d}', fmt(t.first)) : T.reportBy(fmt(t.first)); };
+    if (inforce && fut) {
+      big = fmt(c.since); sub = T.nowSub(fmt(c.since), true) + (tier ? ' ' + repTxt(tier) : '');
+    } else if (inforce) {
+      if (tier && tier.first > today) { big = fmt(tier.first); sub = (c.repby ? c.repby[L].replace('{d}', fmt(tier.first)) : T.reportBy(fmt(tier.first))) + ' ' + T.nowSub(fmt(c.since), fut); }
+      else { big = fut ? fmt(c.since) : T.nowLabel; sub = T.nowSub(fmt(c.since), fut); }
     } else if (partial.length) {
       big = T.nowLabel; sub = T.nowSub(fmt(c.since)) + (tier ? ' ' + T.dirRef(fmt(tier.first)) : '');
     } else {
@@ -153,10 +157,10 @@
     ['range', 'history', 'criteria', 'rti'].forEach(function (k) { acts.push(T.act[k]); });
     if (tier) { acts.push(T.act.reporting); acts.push(T.act.jpa); }
 
-    var stLabel = T.status[c.status];
+    var stLabel = (c.status === 'inforce' && fut) ? T.status.adopted : T.status[c.status];
     var html = '';
     html += '<div class="ptc-head"><div><span class="ptc-st st-' + c.status + '">' + stLabel + '</span><h2>' + esc(c.name[L]) + ' · ' + T.size(n.toLocaleString(L === 'it' ? 'it-IT' : 'en-GB')) + '</h2>';
-    if (c.lawname) html += '<p class="ptc-law">' + T.law + ': <b>' + esc(c.lawname) + '</b>' + (c.since ? ' · ' + T.since + ' ' + fmt(c.since) : '') + '</p>';
+    if (c.lawname) html += '<p class="ptc-law">' + T.law + ': <b>' + esc(c.lawname) + '</b>' + (c.since ? ' · ' + (fut ? T.from : T.since) + ' ' + fmt(c.since) : '') + '</p>';
     else if (c.expected) html += '<p class="ptc-law">' + esc(c.expected[L]) + '</p>';
     html += '</div></div>';
     html += '<div class="ptc-grid2"><div class="ptc-dead"><span class="ptc-k">' + (inforce || partial.length ? T.firstDeadline : T.nextStep) + '</span><div class="ptc-big">' + big + '</div><p>' + sub + '</p></div>';
@@ -185,7 +189,7 @@
       return '<button type="button" data-f="' + k + '" class="' + (k === f ? 'on' : '') + '">' + (k === 'all' ? T.all : T.status[k]) + ' <i>' + counts[k] + '</i></button>';
     }).join('');
     grid.innerHTML = DATA.countries.filter(function (c) { return f === 'all' || c.status === f; }).map(function (c) {
-      return '<button type="button" class="cty" data-c="' + c.code + '"><span class="dot st-' + c.status + '"></span><b>' + esc(c.name[L]) + '</b><small>' + T.status[c.status] + '</small></button>';
+      return '<button type="button" class="cty" data-c="' + c.code + '"><span class="dot st-' + c.status + '"></span><b>' + esc(c.name[L]) + '</b><small>' + ((c.status === 'inforce' && c.since && c.since > today) ? T.status.adopted : T.status[c.status]) + '</small></button>';
     }).join('');
   }
 
