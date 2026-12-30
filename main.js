@@ -205,3 +205,15 @@ document.documentElement.classList.add('js');
   });
   show(0);
 })();
+// Copia indirizzo email
+(function () {
+  [].forEach.call(document.querySelectorAll('[data-copy]'), function (b) {
+    var lbl = b.querySelector('span'), orig = lbl ? lbl.textContent : '';
+    b.addEventListener('click', function () {
+      var v = b.getAttribute('data-copy');
+      function ok() { b.classList.add('done'); if (lbl) lbl.textContent = b.getAttribute('data-done'); setTimeout(function () { b.classList.remove('done'); if (lbl) lbl.textContent = orig; }, 1800); }
+      if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(v).then(ok, function () { location.href = 'mailto:' + v; }); }
+      else { var t = document.createElement('textarea'); t.value = v; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) { location.href = 'mailto:' + v; } document.body.removeChild(t); }
+    });
+  });
+})();
