@@ -182,3 +182,26 @@ document.documentElement.classList.add('js');
   });
   go(0);
 })();
+// Home: con chi lavoriamo (schede)
+(function () {
+  var wx = document.querySelector('[data-wx]'); if (!wx) return;
+  var tabs = [].slice.call(wx.querySelectorAll('[role=tab]'));
+  function show(k, focus) {
+    tabs.forEach(function (t, i) {
+      var on = i === k; t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on', on);
+      if (on && focus) t.focus();
+    });
+    wx.setAttribute('data-on', tabs[k].getAttribute('data-acc'));
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(i); });
+    t.addEventListener('keydown', function (e) {
+      var d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
+      if (e.key === 'Home') { e.preventDefault(); show(0, true); return; }
+      if (e.key === 'End') { e.preventDefault(); show(tabs.length - 1, true); return; }
+      if (!d) return; e.preventDefault(); show((i + d + tabs.length) % tabs.length, true);
+    });
+  });
+  show(0);
+})();
