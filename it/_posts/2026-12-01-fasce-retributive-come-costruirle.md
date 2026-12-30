@@ -60,4 +60,4 @@ Costruendo le fasce emergono sempre persone sotto il minimo o sopra il massimo.
 - Non aggiornarle: una fascia ferma da tre anni con un mercato in movimento perde credibilità in fretta.
 - Tenerle segrete anche internamente: con la Direttiva i criteri retributivi devono essere accessibili ai dipendenti, e fasce comprese aiutano manager e HR a decidere meglio.
 
-Le fasce sono uno degli strumenti centrali dei nostri progetti di [Job Architecture & Compensation Framework]({{ '/it/#servizi' | relative_url }}): costruite su una [pesatura dei ruoli]({{ '/it/blog/pesatura-posizioni-job-evaluation/' | relative_url }}) solida, rendono ogni decisione retributiva spiegabile.
+Le fasce sono uno degli strumenti centrali dei nostri progetti di [Job Architecture & Compensation Framework]({{ '/it/servizi/#job-architecture' | relative_url }}): costruite su una [pesatura dei ruoli]({{ '/it/blog/pesatura-posizioni-job-evaluation/' | relative_url }}) solida, rendono ogni decisione retributiva spiegabile.

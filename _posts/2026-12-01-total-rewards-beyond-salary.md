@@ -58,4 +58,4 @@ EU Directive 2023/970 uses a broad definition of pay that includes benefits in k
 4. **Simplify.** A few clear, well-communicated elements are worth more than a long list nobody uses.
 5. **Communicate and measure.** A reward strategy people do not know about has no effect.
 
-This is the path of our [Total Rewards Strategy & Transformation]({{ '/#services' | relative_url }}) projects, which always start from an analysis of [labour cost]({{ '/blog/true-cost-of-an-employee/' | relative_url }}) and existing pay data.
+This is the path of our [Total Rewards Strategy & Transformation]({{ '/services/#total-rewards' | relative_url }}) projects, which always start from an analysis of [labour cost]({{ '/blog/true-cost-of-an-employee/' | relative_url }}) and existing pay data.

@@ -78,4 +78,4 @@ Il pay mix è la ripartizione della TDC a target tra fisso, bonus annuale e LTI.
 
 I manager con un contratto di lavoro sono lavoratori ai sensi della Direttiva (UE) 2023/970. La loro retribuzione entra negli indicatori del divario retributivo, compreso il [divario nei bonus]({{ '/it/blog/divario-bonus-retribuzione-variabile/' | relative_url }}). Bonus elevati dei manager, se concentrati su un genere, possono spostare molto il divario medio nei bonus dell'azienda. Anche la struttura retributiva, compreso il modo in cui si decidono bonus e LTI, deve basarsi su criteri oggettivi e neutri rispetto al genere.
 
-Se state rivedendo il pacchetto di un executive o lo state costruendo da zero, è parte del nostro lavoro su [Executive & Key Management Incentives]({{ '/it/#servizi' | relative_url }}).
+Se state rivedendo il pacchetto di un executive o lo state costruendo da zero, è parte del nostro lavoro su [Executive & Key Management Incentives]({{ '/it/servizi/#executive' | relative_url }}).

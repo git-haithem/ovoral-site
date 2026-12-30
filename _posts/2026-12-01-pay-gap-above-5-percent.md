@@ -67,4 +67,4 @@ Six months to remedy sounds generous, but a pay review takes weeks and usually h
 - for each difference, check whether a documented justification exists;
 - estimate the cost of closing unjustified gaps and plan it in the budget.
 
-This is the work we do in our [pay transparency and pay equity]({{ '/#services' | relative_url }}) projects: reaching the reporting date already knowing what the numbers will say, and why.
+This is the work we do in our [pay transparency and pay equity]({{ '/services/#pay-transparency' | relative_url }}) projects: reaching the reporting date already knowing what the numbers will say, and why.

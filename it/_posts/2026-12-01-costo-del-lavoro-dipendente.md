@@ -60,4 +60,4 @@ Gli sgravi contributivi per alcune categorie di assunzioni riducono il costo per
 
 ## Dal costo alle decisioni
 
-Un'analisi del costo del lavoro fatta bene risponde a domande concrete: quanto costa davvero un punto di aumento generalizzato, quale reparto ha il costo orario più alto, quanto pesa il variabile sul totale. È il punto di partenza del nostro servizio di [Market Benchmarking, Labour Cost & Incentive Design]({{ '/it/#servizi' | relative_url }}), e si lega direttamente al confronto con il mercato descritto in [questo articolo sui benchmark]({{ '/it/blog/benchmark-retributivi-p25-p50-p75/' | relative_url }}).
+Un'analisi del costo del lavoro fatta bene risponde a domande concrete: quanto costa davvero un punto di aumento generalizzato, quale reparto ha il costo orario più alto, quanto pesa il variabile sul totale. È il punto di partenza del nostro servizio di [Market Benchmarking, Labour Cost & Incentive Design]({{ '/it/servizi/#benchmarking' | relative_url }}), e si lega direttamente al confronto con il mercato descritto in [questo articolo sui benchmark]({{ '/it/blog/benchmark-retributivi-p25-p50-p75/' | relative_url }}).

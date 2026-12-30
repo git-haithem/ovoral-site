@@ -59,4 +59,4 @@ Con la Direttiva UE 2023/970 le aziende devono comunicare ai candidati la retrib
 
 ## Dal dato alla decisione
 
-Il benchmark serve a fissare i punti medi delle [fasce retributive]({{ '/it/blog/fasce-retributive-come-costruirle/' | relative_url }}), a decidere gli aumenti e a costruire offerte competitive. È una delle componenti del nostro servizio di [Market Benchmarking, Labour Cost & Incentive Design]({{ '/it/#servizi' | relative_url }}).
+Il benchmark serve a fissare i punti medi delle [fasce retributive]({{ '/it/blog/fasce-retributive-come-costruirle/' | relative_url }}), a decidere gli aumenti e a costruire offerte competitive. È una delle componenti del nostro servizio di [Market Benchmarking, Labour Cost & Incentive Design]({{ '/it/servizi/#benchmarking' | relative_url }}).

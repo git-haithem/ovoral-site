@@ -59,4 +59,4 @@ Under EU Directive 2023/970, employers must tell candidates the starting pay or 
 
 ## From data to decisions
 
-Benchmarks are used to set the midpoints of [salary bands]({{ '/blog/salary-bands-how-to-build-them/' | relative_url }}), to decide pay rises and to build competitive offers. They are part of our [Market Benchmarking, Labour Cost & Incentive Design]({{ '/#services' | relative_url }}) service.
+Benchmarks are used to set the midpoints of [salary bands]({{ '/blog/salary-bands-how-to-build-them/' | relative_url }}), to decide pay rises and to build competitive offers. They are part of our [Market Benchmarking, Labour Cost & Incentive Design]({{ '/services/#benchmarking' | relative_url }}) service.

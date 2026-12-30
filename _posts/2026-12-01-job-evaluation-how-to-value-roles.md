@@ -57,4 +57,4 @@ In many European countries it is tempting to think the classification in the col
 
 ## Where to start
 
-Good job evaluation starts from concise but up-to-date role profiles, continues with a calibrated assessment and ends with a level structure that makes sense even to people who were not part of the project. It is the first step of our [Job Architecture & Compensation Framework]({{ '/#services' | relative_url }}) work, because everything else, from bands to transparency, rests on it.
+Good job evaluation starts from concise but up-to-date role profiles, continues with a calibrated assessment and ends with a level structure that makes sense even to people who were not part of the project. It is the first step of our [Job Architecture & Compensation Framework]({{ '/services/#job-architecture' | relative_url }}) work, because everything else, from bands to transparency, rests on it.

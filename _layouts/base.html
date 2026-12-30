@@ -43,6 +43,7 @@
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <link rel="preload" href="{{ '/assets/fonts/montserrat-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <header id="top"{% unless page.home %} class="scrolled"{% endunless %}>
@@ -51,95 +52,71 @@
     <button class="burger" aria-label="Menu" aria-expanded="false"><span></span></button>
     <ul class="menu">
     {%- if page.lang == "it" %}
-      <li class="dd"><a href="{{ home }}#servizi" class="dd-t">Servizi <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
-        <div class="dd-m dd-3">
-          <div class="dd-col"><span class="dd-h">Compensation e Direttiva UE</span><ul>
-            <li><a href="{{ home }}#servizi"><b>Compensation e parità retributiva</b><span>Job architecture e fasce, audit sui 7 indicatori, benchmark, incentivi e total rewards</span></a></li>
-            <li><a href="{{ home }}pay-equity-review/"><b>Pay Equity Review Statement</b><span>Una sintesi datata da poter citare</span></a></li>
+      <li class="dd"><a href="{{ '/it/servizi/' | relative_url }}" class="dd-t">Servizi <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-m dd-2 dd-sv">
+          <div class="dd-col"><span class="dd-h">Cosa facciamo</span><ul>
+            <li><a href="{{ '/it/servizi/#job-architecture' | relative_url }}"><b>Job Architecture &amp; Compensation Framework</b><span>Ruoli, livelli, fasce retributive, policy</span></a></li>
+            <li><a href="{{ '/it/servizi/#pay-transparency' | relative_url }}"><b>EU Pay Transparency &amp; Pay Equity</b><span>7 indicatori, divari, fattori oggettivi, rimedio</span></a></li>
+            <li><a href="{{ '/it/servizi/#benchmarking' | relative_url }}"><b>Benchmarking, costo del lavoro e incentivi</b><span>Posizionamento di mercato, costo del lavoro, MBO e incentivi</span></a></li>
+            <li><a href="{{ '/it/servizi/#total-rewards' | relative_url }}"><b>Total Rewards Strategy</b><span>Dal check-up al nuovo modello, fino alla governance</span></a></li>
           </ul></div>
-          <div class="dd-col"><span class="dd-h">Studi legali, M&amp;A e Private Equity</span><ul>
-            <li><a href="{{ home }}studi-legali-ma/#white-label"><b>Analisi white-label</b><span>Per studi giuslavoristi</span></a></li>
-            <li><a href="{{ home }}studi-legali-ma/#due-diligence"><b>Pay Equity Due Diligence</b><span>Screening dei red flag per operazioni M&amp;A e PE</span></a></li>
-            <li><a href="{{ home }}studi-legali-ma/#contenzioso"><b>Supporto statistico</b><span>Numeri per i legali</span></a></li>
-          </ul></div>
-          <div class="dd-col"><span class="dd-h">Cross-border: USA e UK</span><ul>
-            <li><a href="{{ home }}aziende-usa/#valutazione"><b>EU Readiness &amp; Risk Evaluation</b><span>Per aziende USA con dipendenti in UE</span></a></li>
-            <li><a href="{{ home }}uk-cross-border/"><b>Report retributivi UK e UE</b><span>Per gruppi presenti nel Regno Unito e in UE</span></a></li>
-            <li><a href="{{ home }}aziende-usa/#fractional"><b>Fractional Head of Compensation</b><span>Supporto reward senior, senza una nuova assunzione</span></a></li>
+          <div class="dd-col"><span class="dd-h">Soluzioni dedicate</span><ul>
+            <li><a href="{{ '/it/aziende-usa/' | relative_url }}"><b>Aziende USA con sedi in Europa</b><span>Conformi negli USA, esposte in UE</span></a></li>
+            <li><a href="{{ '/it/studi-legali/' | relative_url }}"><b>Studi legali giuslavoristi</b><span>Analisi white-label per i vostri clienti</span></a></li>
+            <li><a href="{{ '/it/private-equity-ma/' | relative_url }}"><b>Private Equity &amp; M&amp;A</b><span>Pay Equity Due Diligence prima del closing</span></a></li>
+            <li><a href="{{ '/it/pay-equity-review/' | relative_url }}"><b>Pay Equity Review Statement</b><span>Una dichiarazione datata, non un bollino</span></a></li>
           </ul></div>
         </div></li>
-      <li class="dd"><a href="{{ home }}#trasparenza" class="dd-t">Pay Transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
-        <div class="dd-m dd-3">
-          <div class="dd-col"><span class="dd-h">EU Pay Transparency</span><ul>
-            <li><a href="{{ home }}#trasparenza"><b>La Direttiva</b><span>Cosa cambia per le aziende</span></a></li>
-            <li><a href="{{ home }}pay-transparency-checker/"><b>Pay Transparency Checker</b><span>Cosa si applica alla tua azienda</span></a></li>
-            <li><a href="{{ home }}pay-transparency-assessment/"><b>Self-assessment</b><span>Quanto è pronta la tua azienda</span></a></li>
-            <li><a href="{{ '/sample-report/' | relative_url }}"><b>Report di esempio</b><span>Un'analisi completa, gratuita</span></a></li>
-          </ul></div>
-          <div class="dd-col"><span class="dd-h">UK &amp; Cross-Border</span><ul>
-            <li><a href="{{ home }}uk-cross-border/"><b>Regno Unito e UE</b><span>Due sistemi, regole diverse</span></a></li>
-            <li><a href="{{ home }}uk-gender-pay-gap-checker/"><b>UK Gender Pay Gap Checker</b><span>Obblighi, date e Action Plan 2027</span></a></li>
-          </ul></div>
-          <div class="dd-col"><span class="dd-h">Aziende USA in UE/UK</span><ul>
-            <li><a href="{{ home }}aziende-usa/"><b>Direttiva UE per aziende USA</b><span>Perché NY o CA non bastano</span></a></li>
-            <li><a href="/us-employers/#compare"><b>Comparatore USA vs UE</b><span>Il vostro stato contro la Direttiva (EN)</span></a></li>
-            <li><a href="/us-employers/#playbook"><b>Guida esecutiva (PDF)</b><span>Crossing the Atlantic on Pay (EN)</span></a></li>
-          </ul></div>
-        </div></li>
-      <li><a href="{{ home }}strumenti/">Strumenti</a></li>
-      <li class="dd"><a href="{{ blog }}" class="dd-t">Insights <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+      <li class="dd"><a href="{{ '/it/pay-transparency/' | relative_url }}" class="dd-t">Pay Transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
         <div class="dd-m dd-1"><div class="dd-col"><ul>
-            <li><a href="{{ blog }}"><b>Articoli</b><span>34 guide su retribuzione e trasparenza</span></a></li>
-            <li><a href="{{ home }}faq/"><b>FAQ</b><span>41 risposte brevi e documentate</span></a></li>
+            <li><a href="{{ '/it/pay-transparency/#eu' | relative_url }}"><b>Unione Europea</b><span>La Direttiva 2023/970 in sintesi</span></a></li>
+            <li><a href="{{ '/it/pay-transparency/#uk' | relative_url }}"><b>Regno Unito</b><span>Gender pay gap e gruppi cross-border</span></a></li>
+            <li><a href="{{ '/it/pay-transparency/#us' | relative_url }}"><b>Aziende USA in Europa</b><span>Leggi degli stati USA e Direttiva</span></a></li>
+            <li><a href="{{ '/it/pay-transparency-checker/' | relative_url }}"><b>Pay Transparency Checker</b><span>Cosa si applica alla vostra azienda</span></a></li>
+        </ul></div></div></li>
+      <li class="dd"><a href="{{ '/it/strumenti/' | relative_url }}" class="dd-t">Risorse <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-m dd-1"><div class="dd-col"><ul>
+            <li><a href="{{ '/it/strumenti/' | relative_url }}"><b>Strumenti gratuiti</b><span>Checker, self-assessment e calcolatori</span></a></li>
+            <li><a href="{{ '/it/blog/' | relative_url }}"><b>Insights</b><span>Articoli su retribuzione e trasparenza</span></a></li>
+            <li><a href="{{ '/it/faq/' | relative_url }}"><b>FAQ</b><span>Risposte brevi e documentate</span></a></li>
+            <li><a href="{{ '/sample-report/' | relative_url }}"><b>Report di esempio</b><span>Un'analisi completa, gratuita (EN)</span></a></li>
         </ul></div></div></li>
       <li><a href="{{ '/it/chi-siamo/' | relative_url }}">Chi siamo</a></li>
       <li class="lang-li"><span class="lang"><a href="{{ other }}" lang="en">EN</a><a href="{{ page.url | relative_url }}" class="on" lang="it">IT</a></span></li>
-      <li><a href="{{ home }}#contatti" class="btn small">Contattaci</a></li>
+      <li><a href="{{ '/it/contatti/' | relative_url }}" class="btn small">Contattaci</a></li>
     {%- else %}
-      <li class="dd"><a href="{{ home }}#services" class="dd-t">Services <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
-        <div class="dd-m dd-3">
-          <div class="dd-col"><span class="dd-h">Compensation &amp; EU Directive</span><ul>
-            <li><a href="{{ home }}#services"><b>Compensation &amp; pay equity</b><span>Job architecture and salary bands, audit on the 7 indicators, benchmarking, incentives and total rewards</span></a></li>
-            <li><a href="{{ home }}pay-equity-review/"><b>Pay Equity Review Statement</b><span>A dated summary you can quote</span></a></li>
+      <li class="dd"><a href="{{ '/services/' | relative_url }}" class="dd-t">Services <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-m dd-2 dd-sv">
+          <div class="dd-col"><span class="dd-h">What we do</span><ul>
+            <li><a href="{{ '/services/#job-architecture' | relative_url }}"><b>Job Architecture &amp; Compensation Framework</b><span>Roles, levels, salary bands, pay policy</span></a></li>
+            <li><a href="{{ '/services/#pay-transparency' | relative_url }}"><b>EU Pay Transparency &amp; Pay Equity</b><span>7 indicators, gaps, objective factors, remediation</span></a></li>
+            <li><a href="{{ '/services/#benchmarking' | relative_url }}"><b>Benchmarking, Labour Cost &amp; Incentives</b><span>Market position, labour cost, MBO and incentives</span></a></li>
+            <li><a href="{{ '/services/#total-rewards' | relative_url }}"><b>Total Rewards Strategy</b><span>From review to new model, through to governance</span></a></li>
           </ul></div>
-          <div class="dd-col"><span class="dd-h">Law Firms, M&amp;A &amp; Private Equity</span><ul>
-            <li><a href="{{ home }}law-firms-ma/#white-label"><b>White-label analytics</b><span>For employment law firms</span></a></li>
-            <li><a href="{{ home }}law-firms-ma/#due-diligence"><b>Pay Equity Due Diligence</b><span>Red-flag screening for M&amp;A and PE deals</span></a></li>
-            <li><a href="{{ home }}law-firms-ma/#litigation"><b>Statistical support</b><span>Numbers for counsel</span></a></li>
-          </ul></div>
-          <div class="dd-col"><span class="dd-h">Cross-Border: US &amp; UK</span><ul>
-            <li><a href="{{ home }}us-employers/#readiness"><b>EU Readiness &amp; Risk Evaluation</b><span>For US employers with staff in the EU</span></a></li>
-            <li><a href="{{ home }}uk-cross-border/"><b>UK &amp; EU pay reporting</b><span>For groups in both the UK and the EU</span></a></li>
-            <li><a href="{{ home }}us-employers/#fractional"><b>Fractional Head of Compensation</b><span>Senior reward support, without a new hire</span></a></li>
+          <div class="dd-col"><span class="dd-h">Dedicated solutions</span><ul>
+            <li><a href="{{ '/us-employers/' | relative_url }}"><b>US employers in Europe</b><span>Compliant in the US, exposed in the EU</span></a></li>
+            <li><a href="{{ '/law-firms/' | relative_url }}"><b>Employment law firms</b><span>White-label analytics for your clients</span></a></li>
+            <li><a href="{{ '/private-equity-ma/' | relative_url }}"><b>Private Equity &amp; M&amp;A</b><span>Pay Equity Due Diligence before closing</span></a></li>
+            <li><a href="{{ '/pay-equity-review/' | relative_url }}"><b>Pay Equity Review Statement</b><span>A dated statement, not a badge</span></a></li>
           </ul></div>
         </div></li>
-      <li class="dd"><a href="{{ home }}#transparency" class="dd-t">Pay Transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
-        <div class="dd-m dd-3">
-          <div class="dd-col"><span class="dd-h">EU Pay Transparency</span><ul>
-            <li><a href="{{ home }}#transparency"><b>The Directive</b><span>What changes for employers</span></a></li>
-            <li><a href="{{ home }}pay-transparency-checker/"><b>Pay Transparency Checker</b><span>What applies to your company</span></a></li>
-            <li><a href="{{ home }}pay-transparency-assessment/"><b>Self-assessment</b><span>How ready is your company</span></a></li>
-            <li><a href="{{ home }}sample-report/"><b>Sample report</b><span>A complete analysis, free</span></a></li>
-          </ul></div>
-          <div class="dd-col"><span class="dd-h">UK &amp; Cross-Border</span><ul>
-            <li><a href="{{ home }}uk-cross-border/"><b>UK vs EU</b><span>Two regimes, different rules</span></a></li>
-            <li><a href="{{ home }}uk-gender-pay-gap-checker/"><b>UK Gender Pay Gap Checker</b><span>Duties, dates and the 2027 Action Plan</span></a></li>
-          </ul></div>
-          <div class="dd-col"><span class="dd-h">US Employers in EU/UK</span><ul>
-            <li><a href="{{ home }}us-employers/"><b>EU Pay Transparency for US Employers</b><span>Why NY or CA compliance isn't enough</span></a></li>
-            <li><a href="{{ home }}us-employers/#compare"><b>US vs EU comparator</b><span>Your state against the Directive</span></a></li>
-            <li><a href="{{ home }}us-employers/#playbook"><b>Executive guide (PDF)</b><span>Crossing the Atlantic on Pay</span></a></li>
-          </ul></div>
-        </div></li>
-      <li><a href="{{ home }}tools/">Tools</a></li>
-      <li class="dd"><a href="{{ blog }}" class="dd-t">Insights <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+      <li class="dd"><a href="{{ '/pay-transparency/' | relative_url }}" class="dd-t">Pay Transparency <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
         <div class="dd-m dd-1"><div class="dd-col"><ul>
-            <li><a href="{{ blog }}"><b>Articles</b><span>39 guides on pay and transparency</span></a></li>
-            <li><a href="{{ home }}faq/"><b>FAQ</b><span>41 short, sourced answers</span></a></li>
+            <li><a href="{{ '/pay-transparency/#eu' | relative_url }}"><b>European Union</b><span>Directive 2023/970 in brief</span></a></li>
+            <li><a href="{{ '/pay-transparency/#uk' | relative_url }}"><b>United Kingdom</b><span>Gender pay gap and cross-border groups</span></a></li>
+            <li><a href="{{ '/pay-transparency/#us' | relative_url }}"><b>US employers in Europe</b><span>US state laws vs the Directive</span></a></li>
+            <li><a href="{{ '/pay-transparency-checker/' | relative_url }}"><b>Pay Transparency Checker</b><span>What applies to your company</span></a></li>
+        </ul></div></div></li>
+      <li class="dd"><a href="{{ '/tools/' | relative_url }}" class="dd-t">Resources <svg class="dd-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+        <div class="dd-m dd-1"><div class="dd-col"><ul>
+            <li><a href="{{ '/tools/' | relative_url }}"><b>Free tools</b><span>Checkers, self-assessment and calculators</span></a></li>
+            <li><a href="{{ '/blog/' | relative_url }}"><b>Insights</b><span>Articles on pay and transparency</span></a></li>
+            <li><a href="{{ '/faq/' | relative_url }}"><b>FAQ</b><span>Short, sourced answers</span></a></li>
+            <li><a href="{{ '/sample-report/' | relative_url }}"><b>Sample report</b><span>A complete analysis, free</span></a></li>
         </ul></div></div></li>
       <li><a href="{{ '/about/' | relative_url }}">About</a></li>
       <li class="lang-li"><span class="lang"><a href="{{ page.url | relative_url }}" class="on" lang="en">EN</a><a href="{{ other }}" lang="it">IT</a></span></li>
-      <li><a href="{{ home }}#contact" class="btn small">Contact us</a></li>
+      <li><a href="{{ '/contact/' | relative_url }}" class="btn small">Contact us</a></li>
     {%- endif %}
     </ul>
   </div>
@@ -150,14 +127,11 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <span class="logo"><img src="{{ '/assets/logo-ovoral-white.png' | relative_url }}" alt="Ovoral" width="118" height="24"></span>
-    <span class="social">
-      <a href="https://www.linkedin.com/company/ovoral" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
-      <a href="mailto:hello@ovoral.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6l9 7 9-7"/></svg></a>
-    </span>
-    <span>&copy; <span id="y">2026</span> Ovoral. {% if page.lang == "it" %}Tutti i diritti riservati.{% else %}All rights reserved.{% endif %} <a class="foot-link" href="{% if page.lang == "it" %}{{ '/it/faq/' | relative_url }}{% else %}{{ '/faq/' | relative_url }}{% endif %}">FAQ</a> <a class="foot-link" href="{{ '/privacy/' | relative_url }}">Privacy</a></span>
+  <div class="wrap fmap">
+    <div class="fbrand"><img src="{{ '/assets/logo-ovoral-white.png' | relative_url }}" alt="Ovoral" width="118" height="24"><p>{% if page.lang == "it" %}Consulenza in compensation e pay transparency. Base in Italia, lavoro in UE e Regno Unito.{% else %}Compensation and pay transparency consultancy. Based in Italy, working across the EU and the UK.{% endif %}</p><span class="social"><a href="https://www.linkedin.com/company/ovoral" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="mailto:hello@ovoral.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3 6l9 7 9-7"/></svg></a></span></div>
+    {%- if page.lang == "it" %}<div class="fcol"><b>Servizi</b><a href="{{ '/it/servizi/#job-architecture' | relative_url }}">Job Architecture</a><a href="{{ '/it/servizi/#pay-transparency' | relative_url }}">Pay Transparency &amp; Pay Equity</a><a href="{{ '/it/servizi/#benchmarking' | relative_url }}">Benchmarking e incentivi</a><a href="{{ '/it/servizi/#total-rewards' | relative_url }}">Total Rewards</a><a href="{{ '/it/pay-equity-review/' | relative_url }}">Pay Equity Review Statement</a></div><div class="fcol"><b>Soluzioni</b><a href="{{ '/it/aziende-usa/' | relative_url }}">Aziende USA in Europa</a><a href="{{ '/it/studi-legali/' | relative_url }}">Studi legali</a><a href="{{ '/it/private-equity-ma/' | relative_url }}">Private Equity &amp; M&amp;A</a><a href="{{ '/it/pay-transparency/' | relative_url }}">Pay Transparency: UE, UK, USA</a><a href="{{ '/it/uk-cross-border/' | relative_url }}">Regno Unito e UE</a></div><div class="fcol"><b>Risorse</b><a href="{{ '/it/strumenti/' | relative_url }}">Strumenti gratuiti</a><a href="{{ '/it/pay-transparency-checker/' | relative_url }}">Pay Transparency Checker</a><a href="{{ '/it/pay-transparency-assessment/' | relative_url }}">Self-assessment</a><a href="{{ '/sample-report/' | relative_url }}">Report di esempio</a><a href="{{ '/it/blog/' | relative_url }}">Insights</a><a href="{{ '/it/faq/' | relative_url }}">FAQ</a></div><div class="fcol"><b>Ovoral</b><a href="{{ '/it/chi-siamo/' | relative_url }}">Chi siamo e metodo</a><a href="{{ '/assets/downloads/Ovoral-Scheda-Sicurezza-Dati-GDPR.pdf' | relative_url }}">Scheda sicurezza dati (DPO)</a><a href="{{ '/it/contatti/' | relative_url }}">Contatti</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a></div>{%- else %}<div class="fcol"><b>Services</b><a href="{{ '/services/#job-architecture' | relative_url }}">Job Architecture</a><a href="{{ '/services/#pay-transparency' | relative_url }}">Pay Transparency &amp; Pay Equity</a><a href="{{ '/services/#benchmarking' | relative_url }}">Benchmarking &amp; Incentives</a><a href="{{ '/services/#total-rewards' | relative_url }}">Total Rewards</a><a href="{{ '/pay-equity-review/' | relative_url }}">Pay Equity Review Statement</a></div><div class="fcol"><b>Solutions</b><a href="{{ '/us-employers/' | relative_url }}">US employers in Europe</a><a href="{{ '/law-firms/' | relative_url }}">Employment law firms</a><a href="{{ '/private-equity-ma/' | relative_url }}">Private Equity &amp; M&amp;A</a><a href="{{ '/pay-transparency/' | relative_url }}">Pay Transparency: EU, UK, US</a><a href="{{ '/uk-cross-border/' | relative_url }}">UK vs EU</a></div><div class="fcol"><b>Resources</b><a href="{{ '/tools/' | relative_url }}">Free tools</a><a href="{{ '/pay-transparency-checker/' | relative_url }}">Pay Transparency Checker</a><a href="{{ '/pay-transparency-assessment/' | relative_url }}">Self-assessment</a><a href="{{ '/sample-report/' | relative_url }}">Sample report</a><a href="{{ '/blog/' | relative_url }}">Insights</a><a href="{{ '/faq/' | relative_url }}">FAQ</a></div><div class="fcol"><b>Ovoral</b><a href="{{ '/about/' | relative_url }}">About &amp; method</a><a href="{{ '/assets/downloads/Ovoral-Data-Security-GDPR-Brief.pdf' | relative_url }}">Data security brief (DPO)</a><a href="{{ '/contact/' | relative_url }}">Contact</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a></div>{%- endif %}
   </div>
+  <div class="wrap fbot"><span>&copy; <span id="y">2026</span> Ovoral. {% if page.lang == "it" %}Tutti i diritti riservati.{% else %}All rights reserved.{% endif %}</span><a href="mailto:hello@ovoral.com">hello@ovoral.com</a></div>
 </footer>
 <script src="{{ '/main.js' | relative_url }}"></script>
 {%- for s in page.scripts %}

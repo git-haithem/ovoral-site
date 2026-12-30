@@ -68,4 +68,4 @@ La Direttiva UE 2023/970 richiede che i criteri retributivi, variabile compreso,
 
 ## Prima simulare, poi comunicare
 
-Come per i [piani commerciali]({{ '/it/blog/piani-incentivazione-vendite-errori/' | relative_url }}), un MBO va simulato prima di essere lanciato: quanto costa nello scenario base, in quello pessimistico e in quello ottimistico. È parte del nostro lavoro di [Incentive Design]({{ '/it/#servizi' | relative_url }}), insieme all'analisi del [costo del lavoro]({{ '/it/blog/costo-del-lavoro-dipendente/' | relative_url }}).
+Come per i [piani commerciali]({{ '/it/blog/piani-incentivazione-vendite-errori/' | relative_url }}), un MBO va simulato prima di essere lanciato: quanto costa nello scenario base, in quello pessimistico e in quello ottimistico. È parte del nostro lavoro di [Incentive Design]({{ '/it/servizi/#benchmarking' | relative_url }}), insieme all'analisi del [costo del lavoro]({{ '/it/blog/costo-del-lavoro-dipendente/' | relative_url }}).

@@ -67,4 +67,4 @@ I sei mesi per correggere sembrano tanti, ma un ciclo di revisione salariale dur
 - per ogni differenza, verificare se esiste una giustificazione documentabile;
 - stimare quanto costa colmare le differenze non giustificate e pianificarlo nel budget.
 
-È il lavoro che facciamo nei progetti di [pay transparency e pay equity]({{ '/it/#servizi' | relative_url }}): arrivare alla comunicazione sapendo già cosa diranno i numeri, e perché.
+È il lavoro che facciamo nei progetti di [pay transparency e pay equity]({{ '/it/servizi/#pay-transparency' | relative_url }}): arrivare alla comunicazione sapendo già cosa diranno i numeri, e perché.

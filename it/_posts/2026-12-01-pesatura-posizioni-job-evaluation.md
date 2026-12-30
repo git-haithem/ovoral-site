@@ -57,4 +57,4 @@ In Italia è frequente pensare che l'inquadramento contrattuale basti. Il livell
 
 ## Da dove partire
 
-Una buona pesatura parte da descrizioni dei ruoli essenziali ma aggiornate, prosegue con una valutazione calibrata e si chiude con una struttura di livelli comprensibile anche a chi non ha partecipato al progetto. È il primo passo dei nostri progetti di [Job Architecture & Compensation Framework]({{ '/it/#servizi' | relative_url }}), perché tutto il resto, dalle fasce alla trasparenza, poggia su questo.
+Una buona pesatura parte da descrizioni dei ruoli essenziali ma aggiornate, prosegue con una valutazione calibrata e si chiude con una struttura di livelli comprensibile anche a chi non ha partecipato al progetto. È il primo passo dei nostri progetti di [Job Architecture & Compensation Framework]({{ '/it/servizi/#job-architecture' | relative_url }}), perché tutto il resto, dalle fasce alla trasparenza, poggia su questo.

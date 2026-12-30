@@ -58,4 +58,4 @@ La Direttiva UE 2023/970 adotta una definizione ampia di retribuzione, che compr
 4. **Semplificare.** Pochi elementi chiari e comunicati bene valgono più di un elenco lungo che nessuno usa.
 5. **Comunicare e misurare.** Una strategia di ricompensa che le persone non conoscono non produce effetti.
 
-È il percorso dei nostri progetti di [Total Rewards Strategy & Transformation]({{ '/it/#servizi' | relative_url }}), che partono sempre da un'analisi del [costo del lavoro]({{ '/it/blog/costo-del-lavoro-dipendente/' | relative_url }}) e dei dati retributivi esistenti.
+È il percorso dei nostri progetti di [Total Rewards Strategy & Transformation]({{ '/it/servizi/#total-rewards' | relative_url }}), che partono sempre da un'analisi del [costo del lavoro]({{ '/it/blog/costo-del-lavoro-dipendente/' | relative_url }}) e dei dati retributivi esistenti.

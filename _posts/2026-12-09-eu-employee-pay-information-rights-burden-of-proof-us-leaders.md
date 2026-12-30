@@ -78,4 +78,4 @@ The EU Directive goes further in three ways:
 5. **Remove gag clauses** from EU contracts and policies.
 6. **Document objective reasons** for pay differences within each category, so the burden of proof can be met.
 
-For more on the EU mechanics, see our guide to [employee pay information requests](/blog/employee-pay-information-requests/) and to [penalties and compensation](/blog/pay-transparency-penalties-compensation/). US law firms advising on these cases can [work with us](/law-firms-ma/) as their technical and statistical arm.
+For more on the EU mechanics, see our guide to [employee pay information requests](/blog/employee-pay-information-requests/) and to [penalties and compensation](/blog/pay-transparency-penalties-compensation/). US law firms advising on these cases can [work with us](/law-firms/) as their technical and statistical arm.

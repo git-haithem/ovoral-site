@@ -65,4 +65,4 @@ Con la Direttiva UE 2023/970 le componenti variabili entrano a pieno titolo negl
 
 ## Prima di lanciare il piano, simulatelo
 
-Simulare il piano sui risultati degli anni precedenti mostra quanto sarebbe costato, chi avrebbe guadagnato di più e dove si creano effetti indesiderati. È un passaggio che inseriamo sempre nei progetti di [Incentive Design]({{ '/it/#servizi' | relative_url }}), insieme alla verifica della coerenza con gli [MBO]({{ '/it/blog/mbo-obiettivi-che-funzionano/' | relative_url }}) degli altri ruoli.
+Simulare il piano sui risultati degli anni precedenti mostra quanto sarebbe costato, chi avrebbe guadagnato di più e dove si creano effetti indesiderati. È un passaggio che inseriamo sempre nei progetti di [Incentive Design]({{ '/it/servizi/#benchmarking' | relative_url }}), insieme alla verifica della coerenza con gli [MBO]({{ '/it/blog/mbo-obiettivi-che-funzionano/' | relative_url }}) degli altri ruoli.

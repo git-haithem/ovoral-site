@@ -68,4 +68,4 @@ EU Directive 2023/970 requires pay criteria, variable pay included, to be object
 
 ## Simulate first, then communicate
 
-As with [sales plans]({{ '/blog/sales-incentive-plan-mistakes/' | relative_url }}), an MBO plan should be simulated before launch: what it costs in the base case, the downside and the upside. It is part of our [Incentive Design]({{ '/#services' | relative_url }}) work, together with [labour cost analysis]({{ '/blog/true-cost-of-an-employee/' | relative_url }}).
+As with [sales plans]({{ '/blog/sales-incentive-plan-mistakes/' | relative_url }}), an MBO plan should be simulated before launch: what it costs in the base case, the downside and the upside. It is part of our [Incentive Design]({{ '/services/#benchmarking' | relative_url }}) work, together with [labour cost analysis]({{ '/blog/true-cost-of-an-employee/' | relative_url }}).

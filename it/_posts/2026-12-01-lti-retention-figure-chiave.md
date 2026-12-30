@@ -59,4 +59,4 @@ In Italia le società quotate pubblicano ogni anno la relazione sulla politica d
 
 ## Chi sono le figure chiave
 
-Non coincidono sempre con il top management. Un tecnico che conosce un processo produttivo unico o un responsabile commerciale con relazioni decisive possono essere più difficili da sostituire di un dirigente. Individuarli con criterio è il primo passo, e fa parte del nostro lavoro sugli [Executive & Key Management Incentives]({{ '/it/#servizi' | relative_url }}), insieme alla progettazione dei piani di [MBO]({{ '/it/blog/mbo-obiettivi-che-funzionano/' | relative_url }}) di breve periodo.
+Non coincidono sempre con il top management. Un tecnico che conosce un processo produttivo unico o un responsabile commerciale con relazioni decisive possono essere più difficili da sostituire di un dirigente. Individuarli con criterio è il primo passo, e fa parte del nostro lavoro sugli [Executive & Key Management Incentives]({{ '/it/servizi/#executive' | relative_url }}), insieme alla progettazione dei piani di [MBO]({{ '/it/blog/mbo-obiettivi-che-funzionano/' | relative_url }}) di breve periodo.

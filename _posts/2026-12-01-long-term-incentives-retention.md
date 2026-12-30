@@ -59,4 +59,4 @@ Listed companies in the EU publish a remuneration report under the Shareholder R
 
 ## Who your key people are
 
-They do not always coincide with senior leadership. A technician who knows a unique production process, or a sales lead with decisive client relationships, can be harder to replace than an executive. Identifying them with clear criteria is the first step, and part of our [Executive & Key Management Incentives]({{ '/#services' | relative_url }}) work, together with designing short-term [MBO plans]({{ '/blog/mbo-plans-that-work/' | relative_url }}).
+They do not always coincide with senior leadership. A technician who knows a unique production process, or a sales lead with decisive client relationships, can be harder to replace than an executive. Identifying them with clear criteria is the first step, and part of our [Executive & Key Management Incentives]({{ '/services/#executive' | relative_url }}) work, together with designing short-term [MBO plans]({{ '/blog/mbo-plans-that-work/' | relative_url }}).

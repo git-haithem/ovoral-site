@@ -59,4 +59,4 @@ Contribution relief for certain categories of hires reduces cost for a limited p
 
 ## From cost to decisions
 
-A well-built labour cost analysis answers concrete questions: what one point of across-the-board increase really costs, which department has the highest hourly cost, how much variable pay weighs on the total. It is the starting point of our [Market Benchmarking, Labour Cost & Incentive Design]({{ '/#services' | relative_url }}) service and links directly to the market comparison described in [this article on benchmarking]({{ '/blog/salary-benchmarking-p25-p50-p75/' | relative_url }}).
+A well-built labour cost analysis answers concrete questions: what one point of across-the-board increase really costs, which department has the highest hourly cost, how much variable pay weighs on the total. It is the starting point of our [Market Benchmarking, Labour Cost & Incentive Design]({{ '/services/#benchmarking' | relative_url }}) service and links directly to the market comparison described in [this article on benchmarking]({{ '/blog/salary-benchmarking-p25-p50-p75/' | relative_url }}).

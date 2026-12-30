@@ -64,4 +64,4 @@ Under EU Directive 2023/970, variable components are fully part of the gender pa
 
 ## Before launching the plan, simulate it
 
-Running the plan on previous years' results shows what it would have cost, who would have earned most and where unintended effects appear. It is a step we always include in our [Incentive Design]({{ '/#services' | relative_url }}) work, together with checking consistency with the [MBO plans]({{ '/blog/mbo-plans-that-work/' | relative_url }}) of other roles.
+Running the plan on previous years' results shows what it would have cost, who would have earned most and where unintended effects appear. It is a step we always include in our [Incentive Design]({{ '/services/#benchmarking' | relative_url }}) work, together with checking consistency with the [MBO plans]({{ '/blog/mbo-plans-that-work/' | relative_url }}) of other roles.

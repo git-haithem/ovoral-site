@@ -1,0 +1,125 @@
+{%- if page.lang == "it" -%}
+<div class="dx" data-dx data-lang="it">
+  <div class="dx-prog" aria-hidden="true"><i></i><i></i><i></i></div>
+  <fieldset class="dx-step on" data-step="1">
+    <legend><small>Domanda 1 di 3</small>Quanti dipendenti ha la vostra azienda in Europa?</legend>
+    <div class="dx-opts">
+      <button type="button" data-v="lt100">Meno di 100</button>
+      <button type="button" data-v="100">100 · 149</button>
+      <button type="button" data-v="150">150 · 249</button>
+      <button type="button" data-v="250">250 o più</button>
+    </div>
+    <p class="dx-hint">Se siete un gruppo, contate i dipendenti di ogni società: le soglie valgono per singolo datore di lavoro. Il Regno Unito ha regole proprie: <a href="{{ '/it/uk-gender-pay-gap-checker/' | relative_url }}">UK Gender Pay Gap Checker</a>.</p>
+  </fieldset>
+  <fieldset class="dx-step" data-step="2">
+    <legend><small>Domanda 2 di 3</small>Avete fasce retributive formalizzate?</legend>
+    <div class="dx-opts">
+      <button type="button" data-v="yes">Sì, per tutti i ruoli</button>
+      <button type="button" data-v="some">Solo per alcuni ruoli</button>
+      <button type="button" data-v="no">No</button>
+    </div>
+    <button type="button" class="dx-back">&larr; Indietro</button>
+  </fieldset>
+  <fieldset class="dx-step" data-step="3">
+    <legend><small>Domanda 3 di 3</small>Quando vi serve una risposta?</legend>
+    <div class="dx-opts">
+      <button type="button" data-v="report">Entro il primo report</button>
+      <button type="button" data-v="year">Nei prossimi 12 mesi</button>
+      <button type="button" data-v="explore">Stiamo solo valutando</button>
+    </div>
+    <button type="button" class="dx-back">&larr; Indietro</button>
+  </fieldset>
+  <div class="dx-res" hidden>
+    <div class="dx-out">
+      <small>Il vostro punto di partenza</small>
+      <h3 data-dx-title></h3>
+      <p data-dx-why></p>
+      <p class="dx-when" data-dx-when></p>
+      <a class="dx-link" data-dx-link href="#">Scopri il servizio &rarr;</a>
+      <p class="dx-disc">È un'indicazione, non un preventivo né un parere legale. Le date dipendono dal Paese: <a href="{{ '/it/pay-transparency-checker/' | relative_url }}">verificatele nel checker</a>.</p>
+      <button type="button" class="dx-again">Ricomincia</button>
+    </div>
+    <form class="dx-form" action="https://formspree.io/f/xvkrypod" method="POST">
+      <!-- FORMSPREE: form "Contatti" -->
+      <input type="hidden" name="_subject" value="Nuova richiesta dal percorso guidato">
+      <input type="hidden" name="form" value="Percorso guidato (IT)">
+      <input type="hidden" name="dipendenti" data-dx-f="n">
+      <input type="hidden" name="fasce" data-dx-f="b">
+      <input type="hidden" name="tempi" data-dx-f="u">
+      <input type="hidden" name="punto_di_partenza" data-dx-f="r">
+      <input type="text" name="_gotcha" class="dx-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <h4>Inviatecelo, vi rispondiamo noi</h4>
+      <div class="dx-row"><label>Nome<input type="text" name="nome" required autocomplete="name"></label><label>Email di lavoro<input type="email" name="email" required autocomplete="email"></label></div>
+      <label>Azienda<input type="text" name="azienda" required autocomplete="organization"></label>
+      <label>Messaggio<textarea name="messaggio" rows="4" data-dx-msg></textarea></label>
+      <label class="dx-chk"><input type="checkbox" name="consenso_privacy" value="sì" required><span>Ho letto l'<a href="{{ '/privacy/' | relative_url }}" target="_blank">informativa privacy</a> e acconsento a essere ricontattato su questa richiesta. Nessuna newsletter.</span></label>
+      <button class="btn" type="submit">Invia e fissiamo una call</button>
+      <p class="dx-ok" hidden>Grazie, abbiamo ricevuto la vostra richiesta. Vi rispondiamo a breve.</p>
+      <p class="dx-err" hidden>Invio non riuscito. Scriveteci a <a href="mailto:hello@ovoral.com">hello@ovoral.com</a>.</p>
+    </form>
+  </div>
+  <p class="dx-alt">Siete uno studio legale, un fondo o un'azienda USA? <a href="{{ '/it/studi-legali/' | relative_url }}">Studi legali</a> · <a href="{{ '/it/private-equity-ma/' | relative_url }}">Private Equity &amp; M&amp;A</a> · <a href="{{ '/it/aziende-usa/' | relative_url }}">Aziende USA</a> · Oppure scriveteci: <a href="mailto:hello@ovoral.com">hello@ovoral.com</a></p>
+</div>
+{%- else -%}
+<div class="dx" data-dx data-lang="en">
+  <div class="dx-prog" aria-hidden="true"><i></i><i></i><i></i></div>
+  <fieldset class="dx-step on" data-step="1">
+    <legend><small>Question 1 of 3</small>How many employees does your company have in Europe?</legend>
+    <div class="dx-opts">
+      <button type="button" data-v="lt100">Fewer than 100</button>
+      <button type="button" data-v="100">100 · 149</button>
+      <button type="button" data-v="150">150 · 249</button>
+      <button type="button" data-v="250">250 or more</button>
+    </div>
+    <p class="dx-hint">If you are a group, count each company: thresholds apply per employer. The UK has its own rules: <a href="{{ '/uk-gender-pay-gap-checker/' | relative_url }}">UK Gender Pay Gap Checker</a>.</p>
+  </fieldset>
+  <fieldset class="dx-step" data-step="2">
+    <legend><small>Question 2 of 3</small>Do you have formal salary bands?</legend>
+    <div class="dx-opts">
+      <button type="button" data-v="yes">Yes, for all roles</button>
+      <button type="button" data-v="some">Only for some roles</button>
+      <button type="button" data-v="no">No</button>
+    </div>
+    <button type="button" class="dx-back">&larr; Back</button>
+  </fieldset>
+  <fieldset class="dx-step" data-step="3">
+    <legend><small>Question 3 of 3</small>When do you need an answer?</legend>
+    <div class="dx-opts">
+      <button type="button" data-v="report">Before our first report</button>
+      <button type="button" data-v="year">Within the next 12 months</button>
+      <button type="button" data-v="explore">We are just exploring</button>
+    </div>
+    <button type="button" class="dx-back">&larr; Back</button>
+  </fieldset>
+  <div class="dx-res" hidden>
+    <div class="dx-out">
+      <small>Your starting point</small>
+      <h3 data-dx-title></h3>
+      <p data-dx-why></p>
+      <p class="dx-when" data-dx-when></p>
+      <a class="dx-link" data-dx-link href="#">See the service &rarr;</a>
+      <p class="dx-disc">This is a pointer, not a quote or legal advice. Dates depend on the country: <a href="{{ '/pay-transparency-checker/' | relative_url }}">check yours in the checker</a>.</p>
+      <button type="button" class="dx-again">Start again</button>
+    </div>
+    <form class="dx-form" action="https://formspree.io/f/xvkrypod" method="POST">
+      <!-- FORMSPREE: form "Contatti" -->
+      <input type="hidden" name="_subject" value="New request from the guided path">
+      <input type="hidden" name="form" value="Guided path (EN)">
+      <input type="hidden" name="employees" data-dx-f="n">
+      <input type="hidden" name="salary_bands" data-dx-f="b">
+      <input type="hidden" name="timing" data-dx-f="u">
+      <input type="hidden" name="starting_point" data-dx-f="r">
+      <input type="text" name="_gotcha" class="dx-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <h4>Send it to us, we'll take it from here</h4>
+      <div class="dx-row"><label>Name<input type="text" name="name" required autocomplete="name"></label><label>Work email<input type="email" name="email" required autocomplete="email"></label></div>
+      <label>Company<input type="text" name="company" required autocomplete="organization"></label>
+      <label>Message<textarea name="message" rows="4" data-dx-msg></textarea></label>
+      <label class="dx-chk"><input type="checkbox" name="privacy_consent" value="yes" required><span>I have read the <a href="{{ '/privacy/' | relative_url }}" target="_blank">privacy notice</a> and agree to be contacted about this request. No newsletter.</span></label>
+      <button class="btn" type="submit">Send and book a call</button>
+      <p class="dx-ok" hidden>Thank you, we have received your request. We'll get back to you shortly.</p>
+      <p class="dx-err" hidden>Sending failed. Please email us at <a href="mailto:hello@ovoral.com">hello@ovoral.com</a>.</p>
+    </form>
+  </div>
+  <p class="dx-alt">A law firm, a fund or a US company? <a href="{{ '/law-firms/' | relative_url }}">Law firms</a> · <a href="{{ '/private-equity-ma/' | relative_url }}">Private Equity &amp; M&amp;A</a> · <a href="{{ '/us-employers/' | relative_url }}">US employers</a> · Or email us: <a href="mailto:hello@ovoral.com">hello@ovoral.com</a></p>
+</div>
+{%- endif -%}

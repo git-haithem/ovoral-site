@@ -66,4 +66,4 @@ Member States may set stricter rules, so national legislation should always be c
 
 It is the only one that requires defining "categories of workers": groups doing the same work or work of equal value. If categories are too broad, or simply mirror collective agreement grades, the result will not hold up to scrutiny. And this is the indicator to which the 5% threshold applies, the one that can trigger a joint pay assessment, covered in [this article]({{ '/blog/pay-gap-above-5-percent/' | relative_url }}).
 
-That is why, before calculating anything, roles and their value need to be defined with a clear method. It is where every one of our [pay transparency projects]({{ '/#services' | relative_url }}) starts: a number calculated on the wrong categories is worse than no number at all, because it creates false confidence.
+That is why, before calculating anything, roles and their value need to be defined with a clear method. It is where every one of our [pay transparency projects]({{ '/services/#pay-transparency' | relative_url }}) starts: a number calculated on the wrong categories is worse than no number at all, because it creates false confidence.

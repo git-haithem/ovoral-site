@@ -19,6 +19,10 @@ defaults:
   # pagine di reindirizzamento dai vecchi indirizzi: fuori dalla sitemap
   - scope: { path: "en" }
     values: { sitemap: false }
+  - scope: { path: "law-firms-ma" }
+    values: { sitemap: false }
+  - scope: { path: "it/studi-legali-ma" }
+    values: { sitemap: false }
   # PDF scaricabili (bloccati in robots.txt): fuori dalla sitemap
   - scope: { path: "assets/downloads" }
     values: { sitemap: false }

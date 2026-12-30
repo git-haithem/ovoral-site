@@ -59,4 +59,4 @@ Building bands always reveals people below the minimum or above the maximum.
 - Not updating them: a band unchanged for three years in a moving market loses credibility fast.
 - Keeping them secret even internally: under the Directive, pay criteria must be accessible to employees, and well-understood bands help managers and HR take better decisions.
 
-Bands are a core tool in our [Job Architecture & Compensation Framework]({{ '/#services' | relative_url }}) projects. Built on solid [job evaluation]({{ '/blog/job-evaluation-how-to-value-roles/' | relative_url }}), they make every pay decision explainable.
+Bands are a core tool in our [Job Architecture & Compensation Framework]({{ '/services/#job-architecture' | relative_url }}) projects. Built on solid [job evaluation]({{ '/blog/job-evaluation-how-to-value-roles/' | relative_url }}), they make every pay decision explainable.

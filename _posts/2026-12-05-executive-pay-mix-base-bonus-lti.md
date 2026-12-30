@@ -78,4 +78,4 @@ Pay mix is the split of TDC at target between base, annual bonus and LTI. It say
 
 Executives with an employment contract are workers under Directive (EU) 2023/970. Their pay counts in the gender pay gap indicators, including the [bonus gap]({{ '/blog/bonus-gap-variable-pay/' | relative_url }}). Large executive bonuses, if held mostly by one gender, can move the company's mean bonus gap a lot. The pay structure, including how bonus and LTI are decided, must also be based on objective, gender-neutral criteria.
 
-If you are reviewing an executive package or building one from scratch, this is part of our [Executive & Key Management Incentives]({{ '/#services' | relative_url }}) work.
+If you are reviewing an executive package or building one from scratch, this is part of our [Executive & Key Management Incentives]({{ '/services/#executive' | relative_url }}) work.

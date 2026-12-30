@@ -4,11 +4,11 @@ layout: base
 {%- if page.lang == "it" -%}
   {%- assign cn = "Pay Transparency UE e divario retributivo|Regno Unito, UE e cross-border|Job architecture e fasce retributive|Benchmark, costo del lavoro e incentivi|Executive compensation|Aziende USA in Europa" | split: "|" -%}
   {%- assign cd = "Calcolo del divario, valutazione congiunta, annunci, richieste dei dipendenti, sanzioni: tutto ciò che serve per la Direttiva 2023/970.|Gender pay gap UK, equality action plan e gruppi con sedi su entrambi i fronti.|Pesatura dei ruoli, livelli, fasce e compa-ratio: come si costruisce una struttura retributiva che regge.|Percentili di mercato, costo reale del lavoro, MBO e incentivi commerciali che funzionano.|Pay mix, incentivi di lungo termine e say on pay: come si costruiscono e si governano i pacchetti dei manager.|Leggi USA sulla trasparenza retributiva e Direttiva UE: cosa cambia per le aziende americane con team in Europa." | split: "|" -%}
-  {%- assign all = "Tutti" -%}{%- assign ib = "Calcolo interattivo" -%}{%- assign rd = "Leggi l'articolo" -%}{%- assign art = "articoli" -%}{%- assign exp = "Esplora" -%}
+  {%- assign all = "Tutti" -%}{%- assign gn = "Direttiva UE|Fasce retributive|Incentivi ed executive|Regno Unito e cross-border" | split: "|" -%}{%- assign ph = "Cerca un argomento, es. «fasce» o «5%»" -%}{%- assign nores = "Nessun articolo trovato. Non trovate la risposta?" -%}{%- assign ask = "Scriveteci la domanda" -%}{%- assign ib = "Calcolo interattivo" -%}{%- assign rd = "Leggi l'articolo" -%}{%- assign art = "articoli" -%}{%- assign exp = "Esplora" -%}
 {%- else -%}
   {%- assign cn = "EU Pay Transparency & Gender Pay Gap|UK vs EU & Cross-Border|Job Architecture & Salary Bands|Benchmarking, Labour Cost & Incentives|Executive Compensation|US Employers in Europe" | split: "|" -%}
   {%- assign cd = "Calculating the gap, joint pay assessments, job ads, employee requests, penalties: everything Directive 2023/970 asks for.|UK gender pay gap reporting, equality action plans and groups operating on both sides.|Job evaluation, levels, salary bands and compa-ratio: how to build a pay structure that holds up.|Market percentiles, the real cost of labour, MBO and sales incentives that work.|Pay mix, long-term incentives and say on pay: how executive packages are built and governed.|US salary transparency laws vs the EU Directive: what changes for US companies with teams in Europe and the UK." | split: "|" -%}
-  {%- assign all = "All" -%}{%- assign ib = "Interactive calculator" -%}{%- assign rd = "Read the article" -%}{%- assign art = "articles" -%}{%- assign exp = "Explore" -%}
+  {%- assign all = "All" -%}{%- assign gn = "EU Directive|Salary bands|Incentives &amp; executive|UK, US &amp; cross-border" | split: "|" -%}{%- assign ph = "Search a topic, e.g. “bands” or “5%”" -%}{%- assign nores = "No articles found. Can’t find your answer?" -%}{%- assign ask = "Send us your question" -%}{%- assign ib = "Interactive calculator" -%}{%- assign rd = "Read the article" -%}{%- assign art = "articles" -%}{%- assign exp = "Explore" -%}
 {%- endif -%}
 {%- assign mine = site.posts | where: "lang", page.lang -%}
 {%- if page.lang == "it" -%}{%- assign order = "1,3,4,5,2" | split: "," -%}{%- else -%}{%- assign order = "1,3,4,5,2,6" | split: "," -%}{%- endif -%}
@@ -17,28 +17,27 @@ layout: base
     <span class="eyebrow">Insights</span>
     <h1 class="blog-title">{{ page.heading }}</h1>
     <p class="lead">{{ page.intro }}</p>
-    <div class="cl-cards">
-      {%- for i in order -%}{%- assign k = "c" | append: i -%}{%- assign n = mine | where: "cluster", k -%}{%- assign j = i | plus: 0 | minus: 1 %}
-      <a class="cl-card" href="#{{ k }}" data-go="{{ k }}"><span class="cl-n">0{{ forloop.index }}</span><b>{{ cn[j] }}</b><span class="cl-d">{{ cd[j] }}</span><span class="cl-c">{{ n.size }} {{ art }} &rarr;</span></a>
-      {%- endfor %}
-    </div>
+    <label class="faq-search bl-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" id="bl-q" placeholder="{{ ph }}" autocomplete="off" aria-label="{{ ph }}"><span class="faq-total">{{ mine.size }} {{ art }}</span></label>
   </div>
 </section>
 <section class="blog-list">
   <div class="wrap">
-    <div class="cl-chips" role="tablist">
-      <button type="button" class="on" data-f="all">{{ all }} <i>{{ mine.size }}</i></button>
-      {%- for i in order -%}{%- assign k = "c" | append: i -%}{%- assign n = mine | where: "cluster", k -%}{%- assign j = i | plus: 0 | minus: 1 %}
-      <button type="button" data-f="{{ k }}">{{ cn[j] }} <i>{{ n.size }}</i></button>
-      {%- endfor %}
+    <div class="cl-chips" role="group">
+      <button type="button" class="on" data-f="all" aria-pressed="true">{{ all }}</button>
+      <button type="button" data-f="directive" aria-pressed="false">{{ gn[0] }}</button>
+      <button type="button" data-f="bands" aria-pressed="false">{{ gn[1] }}</button>
+      <button type="button" data-f="incentives" aria-pressed="false">{{ gn[2] }}</button>
+      <button type="button" data-f="cross-border" aria-pressed="false">{{ gn[3] }}</button>
     </div>
+    <p class="bl-none" id="bl-none" hidden>{{ nores }} <a href="mailto:hello@ovoral.com?subject=Question">{{ ask }}</a></p>
     {%- for i in order -%}{%- assign k = "c" | append: i -%}{%- assign ps = mine | where: "cluster", k | sort: "rank" -%}{%- assign j = i | plus: 0 | minus: 1 -%}
     {%- if ps.size > 0 %}
-    <div class="cl-sec" id="{{ k }}" data-c="{{ k }}">
+    {%- case k -%}{%- when "c1" -%}{%- assign g = "directive" -%}{%- when "c3" -%}{%- assign g = "bands" -%}{%- when "c4" or "c5" -%}{%- assign g = "incentives" -%}{%- else -%}{%- assign g = "cross-border" -%}{%- endcase %}
+    <div class="cl-sec" id="{{ k }}" data-c="{{ k }}" data-g="{{ g }}">
       <div class="cl-head"><span class="cl-n">0{{ forloop.index }}</span><h2>{{ cn[j] }}</h2><span class="cl-cnt">{{ ps.size }} {{ art }}</span></div>
       <div class="posts">
         {%- for post in ps %}
-        <a class="post-card" href="{{ post.url | relative_url }}">
+        <a class="post-card" href="{{ post.url | relative_url }}" data-s="{{ post.title | escape }} {{ post.description | escape }} {{ post.tag | escape }} {% if post.key_points %}{{ post.key_points | join: ' ' | escape }}{% endif %}">
           <span class="post-top">{%- if post.tag %}<span class="post-meta">{{ post.tag }}</span>{% endif %}{%- if post.interactive %}<span class="ix-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"/></svg>{{ ib }}</span>{% endif %}</span>
           <h2>{{ post.title }}</h2>
           <p>{{ post.description | default: post.excerpt | strip_html | truncate: 170 }}</p>
@@ -53,10 +52,26 @@ layout: base
 </section>
 <script>
 (function(){
-  var chips=document.querySelectorAll('.cl-chips button'), secs=document.querySelectorAll('.cl-sec');
-  function show(f){ chips.forEach(function(c){c.classList.toggle('on',c.getAttribute('data-f')===f);}); secs.forEach(function(s){s.style.display=(f==='all'||s.getAttribute('data-c')===f)?'':'none';}); }
-  chips.forEach(function(c){c.addEventListener('click',function(){var f=c.getAttribute('data-f'); show(f); history.replaceState(null,'',f==='all'?location.pathname:'#'+f);});});
-  document.querySelectorAll('[data-go]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var f=a.getAttribute('data-go');show(f);history.replaceState(null,'','#'+f);document.querySelector('.cl-chips').scrollIntoView({behavior:'smooth',block:'start'});});});
-  var h=location.hash.replace('#',''); if(/^c[1-6]$/.test(h)) show(h);
+  var chips=[].slice.call(document.querySelectorAll('.cl-chips button')), secs=[].slice.call(document.querySelectorAll('.cl-sec')), q=document.getElementById('bl-q'), none=document.getElementById('bl-none'), f='all';
+  var cards=[].slice.call(document.querySelectorAll('.post-card'));
+  function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  cards.forEach(function(c){c._t=norm(c.getAttribute('data-s')+' '+c.textContent);});
+  var cmap={c1:'directive',c3:'bands',c4:'incentives',c5:'incentives',c2:'cross-border',c6:'cross-border'};
+  function apply(){
+    var v=norm(q.value.trim()), any=false;
+    secs.forEach(function(s){
+      var okSec=f==='all'||s.getAttribute('data-g')===f, vis=0;
+      [].forEach.call(s.querySelectorAll('.post-card'),function(c){var ok=okSec&&(!v||c._t.indexOf(v)>-1); c.style.display=ok?'':'none'; if(ok) vis++;});
+      s.style.display=vis?'':'none'; if(vis) any=true;
+    });
+    none.hidden=any;
+  }
+  function set(n,push){ f=n; chips.forEach(function(c){var on=c.getAttribute('data-f')===n; c.classList.toggle('on',on); c.setAttribute('aria-pressed',on?'true':'false');}); apply(); if(push) history.replaceState(null,'',n==='all'?location.pathname:'#'+n); }
+  chips.forEach(function(c){c.addEventListener('click',function(){set(c.getAttribute('data-f'),true);});});
+  q.addEventListener('input',apply);
+  function oh(){ var h=location.hash.replace('#','');
+    if(cmap[h]){ q.value=''; set(cmap[h],false); var el=document.getElementById(h); if(el) setTimeout(function(){el.scrollIntoView({block:'start'});},60); }
+    else if(['directive','bands','incentives','cross-border'].indexOf(h)>-1){ q.value=''; set(h,false); } }
+  oh(); window.addEventListener('hashchange',oh);
 })();
 </script>

@@ -9,15 +9,18 @@ Key facts:
 - Based in: Italy. Works in: Italy, the rest of the EU and the United Kingdom
 - Languages: English, Italian
 - Who it works with: HR, Reward, Finance and leadership teams of mid-sized and large companies, including groups with entities in several EU countries and in the UK, US companies with employees in the EU, and law firms
-- How it works: one senior advisor on every project; analysis run in-house on pseudonymised data with proprietary models; outputs are explainable and handed over to the client team
-- About: https://ovoral.com/about/ | Chi siamo: https://ovoral.com/it/chi-siamo/
+- How it works: one advisor from analysis to decision; analysis run in-house on pseudonymised data with proprietary models; outputs are explainable and handed over to the client team
+- About & method: https://ovoral.com/about/ | Chi siamo e metodo: https://ovoral.com/it/chi-siamo/
+- Services: https://ovoral.com/services/ | Servizi: https://ovoral.com/it/servizi/
+- Contact and guided path: https://ovoral.com/contact/ | Contatti: https://ovoral.com/it/contatti/
+- Data security & GDPR brief (PDF): https://ovoral.com/assets/downloads/Ovoral-Data-Security-GDPR-Brief.pdf
 
 ## Core Services
-- [Job Architecture & Compensation Framework](https://ovoral.com/#services): Role mapping and job evaluation, levels and job families, salary bands, compa-ratio analysis and a formal compensation policy.
-- [EU Pay Transparency & Pay Equity](https://ovoral.com/#services): Alignment with Directive (EU) 2023/970: calculation of the gender pay gap indicators (Article 9), categories of workers and work of equal value, analysis of objective factors, joint pay assessment support and remediation plans.
-- [Market Benchmarking, Labour Cost & Incentive Design](https://ovoral.com/#services): P25/P50/P75 salary benchmarking, total labour cost analysis, MBO/STI plans, sales incentive plans and payout simulation.
-- [Total Rewards Strategy & Transformation](https://ovoral.com/#services): Total rewards audit, compensation strategy, transformation roadmap, implementation support and ongoing governance.
-- [Executive & Key Management Incentives](https://ovoral.com/#services): Executive pay mix, annual bonus and long-term incentive design (performance shares, phantom shares, cash LTI), leaver rules, malus and clawback.
+- [Job Architecture & Compensation Framework](https://ovoral.com/services/#job-architecture): Role mapping and job evaluation, levels and job families, salary bands, compa-ratio analysis and a formal compensation policy.
+- [EU Pay Transparency & Pay Equity](https://ovoral.com/services/#pay-transparency): Alignment with Directive (EU) 2023/970: calculation of the gender pay gap indicators (Article 9), categories of workers and work of equal value, analysis of objective factors, joint pay assessment support and remediation plans.
+- [Market Benchmarking, Labour Cost & Incentive Design](https://ovoral.com/services/#benchmarking): P25/P50/P75 salary benchmarking, total labour cost analysis, MBO/STI plans, sales incentive plans and payout simulation.
+- [Total Rewards Strategy & Transformation](https://ovoral.com/services/#total-rewards): Total rewards audit, compensation strategy, transformation roadmap, implementation support and ongoing governance.
+- [Executive & Key Management Incentives](https://ovoral.com/services/#executive): Executive pay mix, annual bonus and long-term incentive design (performance shares, phantom shares, cash LTI), leaver rules, malus and clawback.
 - [UK & Cross-Border Pay Reporting](https://ovoral.com/uk-cross-border/): UK gender pay gap reporting, equality action plans and groups with entities in both the UK and the EU.
 
 ## For US Employers with EU/UK Entities
@@ -26,8 +29,12 @@ Key facts:
 - [Executive guide: Crossing the Atlantic on Pay](https://ovoral.com/us-employers/#playbook): free PDF for US People and Legal leaders, with state vs EU tables, national rules and a June 2027 checklist.
 
 ## For Law Firms, M&A and Private Equity
-- [Law firms, M&A and private equity](https://ovoral.com/law-firms-ma/) | [Versione italiana](https://ovoral.com/it/studi-legali-ma/): white-label pay equity analytics for employment law firms; Pay Equity Due Diligence: red-flag screening for M&A, private equity and venture capital deals, within 72 hours of a usable data extract and fixed scope; statistical support for counsel in pay disputes. Engagements can be structured through counsel to support privilege or work-product protection where applicable law allows. Ovoral does not give legal opinions.
+- [Employment law firms](https://ovoral.com/law-firms/) | [Versione italiana](https://ovoral.com/it/studi-legali/): white-label pay equity analytics for employment law firms, and statistical support for counsel in pay disputes. Engagements can be structured through counsel to support privilege or work-product protection where applicable law allows. Ovoral does not give legal opinions.
+- [Private equity and M&A](https://ovoral.com/private-equity-ma/) | [Versione italiana](https://ovoral.com/it/private-equity-ma/): Pay Equity Due Diligence, a red-flag screening of pay equity and pay transparency exposure for M&A, private equity and venture capital deals, within 72 hours of a usable data extract and fixed scope; the same screen can run across several portfolio companies before an exit or an add-on.
 - [Pay Equity Review Statement](https://ovoral.com/pay-equity-review/) | [Versione italiana](https://ovoral.com/it/pay-equity-review/): a dated statement of the scope, method and outcome of an Ovoral pay equity review. It is not a certification or a seal.
+
+## Pay Transparency Hub
+- [Pay Transparency: EU, UK and US](https://ovoral.com/pay-transparency/) | [Versione italiana](https://ovoral.com/it/pay-transparency/): one page with the EU Directive, UK gender pay gap reporting and US state laws, with links to tools and guides.
 
 ## Interactive Tools (free)
 - [All tools and calculators](https://ovoral.com/tools/) | [Strumenti](https://ovoral.com/it/strumenti/)
