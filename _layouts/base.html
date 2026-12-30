@@ -42,7 +42,7 @@
   <link rel="icon" href="{{ '/assets/favicon-48.png' | relative_url }}" type="image/png">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <link rel="preload" href="{{ '/assets/fonts/montserrat-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -133,7 +133,7 @@
   </div>
   <div class="wrap fbot"><span>&copy; <span id="y">2026</span> Ovoral. {% if page.lang == "it" %}Tutti i diritti riservati.{% else %}All rights reserved.{% endif %}</span><a href="mailto:hello@ovoral.com">hello@ovoral.com</a></div>
 </footer>
-<script src="{{ '/main.js' | relative_url }}"></script>
+<script src="{{ '/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {%- for s in page.scripts %}
 <script src="{{ s | relative_url }}"></script>
 {%- endfor %}
