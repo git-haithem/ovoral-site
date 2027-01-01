@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2027-01-01",
  "directive_reporting": [
   {
    "min": 250,
@@ -26,8 +26,8 @@
    },
    "status": "partial",
    "note": {
-    "en": "Only the City of Vienna has transposed the Directive, for its own employees. Private employers are waiting for federal law. Job ads already have to show minimum pay.",
-    "it": "Solo la Città di Vienna ha recepito la Direttiva, per i propri dipendenti. I datori privati attendono la legge federale. Gli annunci devono già indicare la retribuzione minima."
+    "en": "Several Länder, including Vienna, Upper Austria and Styria, have transposed the Directive for their own public employees. Private employers are waiting for federal law. Job ads already have to show minimum pay.",
+    "it": "Diversi Länder, tra cui Vienna, Alta Austria e Stiria, hanno recepito la Direttiva per i propri dipendenti pubblici. I datori privati attendono la legge federale. Gli annunci devono già indicare la retribuzione minima."
    },
    "expected": {
     "en": "Federal law pending",
@@ -58,12 +58,12 @@
    },
    "status": "bill",
    "note": {
-    "en": "A revised draft law was submitted to the National Assembly in September 2026, targeting 1 January 2027.",
-    "it": "Un disegno di legge rivisto è stato presentato all'Assemblea nazionale a settembre 2026, con obiettivo 1° gennaio 2027."
+    "en": "A revised draft law was submitted to the National Assembly in September 2026. It had not been adopted by the end of 2026, so the 1 January 2027 target was missed.",
+    "it": "Un disegno di legge rivisto è stato presentato all'Assemblea nazionale a settembre 2026. A fine 2026 non era ancora stato approvato, quindi l'obiettivo del 1° gennaio 2027 è saltato."
    },
    "expected": {
-    "en": "Target 1 January 2027",
-    "it": "Obiettivo 1° gennaio 2027"
+    "en": "Bill in Parliament",
+    "it": "Disegno di legge in Parlamento"
    }
   },
   {
@@ -90,12 +90,12 @@
    },
    "status": "bill",
    "note": {
-    "en": "Draft bill foresees entry into force on 1 January 2027, with first reporting in 2028.",
-    "it": "Il disegno di legge prevede l'entrata in vigore il 1° gennaio 2027 e la prima rendicontazione nel 2028."
+    "en": "The draft bill, with first reporting planned in 2028, had not been adopted by the end of 2026, so the planned 1 January 2027 start was missed.",
+    "it": "Il disegno di legge, che prevede la prima rendicontazione nel 2028, a fine 2026 non era ancora stato approvato, quindi l'avvio previsto per il 1° gennaio 2027 è saltato."
    },
    "expected": {
-    "en": "Target 1 January 2027",
-    "it": "Obiettivo 1° gennaio 2027"
+    "en": "Bill pending",
+    "it": "Disegno di legge in attesa"
    }
   },
   {
@@ -472,12 +472,12 @@
    },
    "status": "bill",
    "note": {
-    "en": "Bill in progress.",
-    "it": "Disegno di legge in corso."
+    "en": "The Chamber of Deputies, the deciding chamber, adopted the law on 29 December 2026. It now awaits promulgation and publication. Reporting is planned from 100 employees.",
+    "it": "La Camera dei Deputati, camera decisionale, ha approvato la legge il 29 dicembre 2026. Ora attende la promulgazione e la pubblicazione. La rendicontazione è prevista da 100 dipendenti."
    },
    "expected": {
-    "en": "Bill in progress",
-    "it": "Disegno di legge in corso"
+    "en": "Awaiting promulgation",
+    "it": "In attesa di promulgazione"
    }
   },
   {
